@@ -11,9 +11,9 @@
 | 2 | past | would + V1 | şimdi ya da gelecekte hayali, zor |
 | 3 | had + V3 | would have + V3 | geçmişte olmadı |
 
-If I **had studied**, I **would have passed**. = Çalışmadım, geçemedim.
+If I **had studied**, I **would have passed**. = Çalışmış olsaydım geçerdim. (Çalışmadım, geçemedim.)
 
-**wish:** şimdi için wish + past (I wish I **had** a car), geçmiş için wish + had V3 (I wish I **had studied**).
+**wish:** şimdi için wish + past (I wish I **had** a car — Keşke bir arabam olsa.), geçmiş için wish + had V3 (I wish I **had studied** — Keşke çalışsaydım.)
 
 ## Passive
 
@@ -43,7 +43,7 @@ Sor: özne işi yapıyor mu, yoksa iş ona **başkası tarafından** mı yapıl�
 | whose | sahiplik, sonra isim gelir | the girl whose bag was lost |
 | where | yer, sonra tam cümle gelir | the town where I live |
 
-Virgülden sonra **that** gelmez. where'den hemen sonra fiil gelmez: the town **which** is famous.
+Virgüllerle ayrılan ve ek bilgi veren relative clause içinde **that** kullanılmaz. Yer adı yan cümlenin öznesiyse **which** kullanabilirsin. Örneğin “the town **which** is famous” ünlü kasabayı, “the town **where** I live” yaşadığım kasabayı anlatır.
 
 ## Dolaylı anlatım
 
@@ -51,6 +51,8 @@ Virgülden sonra **that** gelmez. where'den hemen sonra fiil gelmez: the town **
 - Soruda düz cümle düzeni: She asked where **I lived**.
 
 ## Test
+
+Boşluk olmayan soruda anlamca en yakın cümleyi seç.
 
 <!-- test:yapilar -->
 
@@ -70,7 +72,7 @@ D) hadn't missed
 
 **3.** If water \_\_\_\_ to 100 °C at sea level, it boils.
 
-A) has heated  
+A) would heat  
 B) will be heated  
 C) would be heated  
 D) is heated
@@ -157,18 +159,18 @@ D) He grew up
 
 1. **A** · Type 2 (hayali şimdi): If + past, would + V1. "If I were you" kalıptır.<br>*Türkçesi:* Senin yerinde olsam teklifi kabul ederdim.
 2. **C** · Type 3 (geçmişte olmadı): If + had V3, would have + V3.<br>*Türkçesi:* Evden daha erken çıkmış olsaydı treni kaçırmazdı.
-3. **D** · Type 0 (genel doğru): iki taraf da present. Su ısıtılır, bu yüzden passive.<br>*Türkçesi:* Su deniz seviyesinde 100 °C'ye ısıtılırsa kaynar.
+3. **D** · Bu genel kuralda iki taraf da present simple. Tekil “water” için edilgen yapı “is heated” olur.<br>*Türkçesi:* Su deniz seviyesinde 100 °C'ye ısıtılırsa kaynar.
 4. **B** · Şimdiki durum için dilek: wish + past simple.<br>*Türkçesi:* Keşke okumak için daha çok vaktim olsa ama her gün çalışıyorum.
 5. **C** · Köprü yapmaz, yapılır: passive. "in 1890" belli tarih: past simple passive.<br>*Türkçesi:* Eski köprü 1890'da bir Fransız mühendis tarafından inşa edildi.
 6. **D** · Şu anda yapılıyor: am/is/are being + V3.<br>*Türkçesi:* Rapor şu anda yazılıyor, bu yüzden henüz okuyamazsın.
 7. **C** · Boşluktan sonra ona ait bir isim (car) var: whose.<br>*Türkçesi:* Arabası çalınan kadın polisi aradı.
-8. **A** · Virgüllü (ek bilgi) cümlede "that" kullanılmaz. Hemen fiil geldiği için "where" de olmaz.<br>*Türkçesi:* Kalesiyle ünlü olan memleketim çok sayıda turist çeker.
+8. **A** · Virgüller arasındaki ek bilgide “that” kullanılmaz. “Is famous” için bir özne gerekir. “Which” bu görevi üstlenir.<br>*Türkçesi:* Kalesiyle ünlü olan memleketim çok sayıda turist çeker.
 9. **D** · Yer + tam cümle (we first met): where.<br>*Türkçesi:* Burası ilk tanıştığımız kafe.
 10. **C** · Dolaylı soruda soru düzeni kalkar: özne + fiil.<br>*Türkçesi:* Bana nerede yaşadığımı sordu.
 11. **D** · Dolaylı anlatımda zaman genellikle bir geri gider: sent → had sent. "yesterday" → "the day before".<br>*Türkçesi:* Bana e-postayı bir önceki gün gönderdiğini söyledi.
 12. **C** · Başkasına yaptırmak: have + nesne + V3.<br>*Türkçesi:* Bilgisayarı kendim tamir edemiyorum, bu yüzden tamir ettireceğim.
-13. **D** · People say that he is... = He is said to be... Zaman aynı kalır; "was said to have been" geçmişi anlatır.<br>*Türkçesi:* İnsanlar onun çok zengin olduğunu söylüyor.
-14. **B** · Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).<br>*Türkçesi:* Küçük bir köyde büyüdüğü için şehrin gürültüsüne alışık değildi.
+13. **D** · People say that he is... = He is said to be... Zaman aynı kalır; "was said to have been" geçmişi anlatır.<br>*Türkçesi:* İnsanlar onun çok zengin olduğunu söylüyor. → Onun çok zengin olduğu söyleniyor.
+14. **B** · Büyüme daha önce gerçekleşti. İki eylemin öznesi de aynı kişi olduğu için “Having grown up” kullanılabilir.<br>*Türkçesi:* Küçük bir köyde büyüdüğü için şehrin gürültüsüne alışık değildi.
 
 </details>
 

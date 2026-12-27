@@ -37,13 +37,15 @@ Yani tek tek gramer sorusu az, **cümlenin anlamını** ölçen soru çok. Kural
 | Reading | 40 dk (metin başına 13 dk) |
 | Listening | Kaydın süresi kadar |
 
-## Sınavda uyman gereken kurallar
+## Güz 2026 sınav kuralları
+
+Aşağıdaki bilgiler [Eylül 2026 duyurusundaki İngilizce yönergesine](https://ydil.marmara.edu.tr/notice/2026-2027-muyyes-guz-sinav-yerleri) dayanıyor. Kış 2027 için aynı kuralların geçerli olduğu doğrulanamadı. Güncel yönergeyi ve gözetmenin talimatlarını izle.
 
 - Yanlış doğruyu götürmez: **hiçbir soruyu boş bırakma.**
-- Kitapçığa değil optik forma işaretlediğin sayılır. Her bölüm bitince hemen aktar, ek süre yok.
+- Kitapçığa değil optik forma işaretlediğin sayılır. Her bölüm bitince hemen aktar, Use of English ve Reading için ek süre yok. Dinleme cevaplarını aktarmak için kaydın sonunda iki dakika ayrılmıştı.
 - Listening başlayınca Use of English ve Reading'e **dönemezsin**.
 - Kitapçık türünü (A/B) kodla.
-- Writing kâğıdına adını yazma, Exam Code ve öğrenci numaranı yaz.
+- Writing kâğıdına adını yazma. Sınav kodunu (Exam Code) ve öğrenci numaranı yaz, intihal beyanını imzala. Çoktan seçmeli sınav kitapçığına ise adını, soyadını ve öğrenci numaranı yaz.
 - 30 dakikadan fazla gecikirsen Writing'e giremezsin.
 - Derslikten çıkarsan geri giremezsin.
 - Telefon elinde görülürse sınavın sıfır sayılır.
@@ -56,6 +58,6 @@ Dört bölümün toplamı en az 240 olmalı. Örnek bir yol:
 |---|---|---|---|---|
 | 65 | 65 | 70 | 60 | **65** |
 
-Bir bölümden 45 alsan bile diğerleri onu kapatabilir. Bu yüzden en zayıf bölümüne saplanma, en çabuk artacak bölüme çalış. Çoğu kişi için bunlar Reading ve Writing'dir.
+Bir bölümden 45 alsan bile diğerleri onu kapatabilir. Bu yüzden en zayıf bölümüne saplanma, en çabuk artacak bölüme çalış. İlk denemendeki hatalarına bakarak hangi bölümde daha hızlı ilerleyebileceğine karar ver.
 
 **Bugünün işi:** `Deneme.pdf` ve `Writing.pdf` ile ilk denemeyi süreli çöz, dört puanını not et.

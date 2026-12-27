@@ -2,7 +2,7 @@
 // Örnek cümle yoksa üçüncü alan boş kalır, dördüncü alan ne yapacağını söyler.
 ## writing | Writing
 ! 5 dakika plan, 38 dakika yazı, 7 dakika kontrol. En az 250 kelime.
-! Giriş, 2 gelişme, karşı görüş, sonuç. Her gelişmede bir neden ve bir örnek.
+! Görüş yazısında iki gerekçe ve karşı görüşü ele al. Neden–sonuç yazısında sorunun istediği nedenlere veya sonuçlara odaklan.
 ! Aşağıdaki kalıplardan 8 tanesini ezbere bil, aralarını kendi cümlelerinle doldur.
 In my opinion, ... | Bence ... | In my opinion, students should wear a uniform. | Bence öğrenciler üniforma giymeli.
 I strongly believe that ... | ... olduğuna kesinlikle inanıyorum | I strongly believe that everyone should learn a language. | Herkesin bir dil öğrenmesi gerektiğine kesinlikle inanıyorum.
@@ -23,7 +23,7 @@ In addition, ... | Ayrıca ... | In addition, online lessons are cheaper. | Ayr�
 On the other hand, ... | Öte yandan ... | On the other hand, living alone can be difficult. | Öte yandan yalnız yaşamak zor olabilir.
 Some people think that ... However, ... | Bazı insanlar ... düşünüyor. Ancak ... | Some people think that exams are unfair. However, they are necessary. | Bazı insanlar sınavların adil olmadığını düşünüyor. Ancak sınavlar gerekli.
 It is true that ..., but ... | ... doğru, ama ... | It is true that cars are fast, but they cause pollution. | Arabaların hızlı olduğu doğru, ama kirliliğe yol açıyorlar.
-allow somebody to do something | birinin bir şey yapmasını sağlamak | The internet allows us to work from home. | İnternet evden çalışmamızı sağlıyor.
+allow somebody to do something | birinin bir şey yapmasına izin vermek veya olanak sağlamak | The internet allows us to work from home. | İnternet evden çalışmamızı sağlıyor.
 It is important to ... | ... önemlidir | It is important to sleep well before an exam. | Sınavdan önce iyi uyumak önemlidir.
 instead of + Ving | -mek yerine | We should walk instead of driving. | Araba kullanmak yerine yürümeliyiz.
 In order to solve this problem, ... | Bu sorunu çözmek için ... | In order to solve this problem, the government should build parks. | Bu sorunu çözmek için hükümet park yapmalı.
@@ -52,7 +52,7 @@ hardly | neredeyse hiç | I hardly know him. | Onu neredeyse hiç tanımıyorum.
 no longer | artık ... değil | She no longer lives here. | Artık burada yaşamıyor.
 must have + V3 | -miş olmalı | You must have left your keys at home. | Anahtarlarını evde bırakmış olmalısın.
 can't have + V3 | -miş olamaz | He can't have finished already. | Şimdiden bitirmiş olamaz.
-should have + V3 | -meliydi (yapmadı) | You should have told me. | Bana söylemeliydin.
+should have + V3 | -meliydi (burada geçmişe yönelik eleştiri) | You should have told me. | Bana söylemeliydin.
 needn't have + V3 | gerek yoktu (ama yaptı) | You needn't have cooked. | Yemek yapmana gerek yoktu.
 had better + V1 | -se iyi olur | We had better take a taxi. | Taksiye binsek iyi olur.
 would rather + V1 | -meyi tercih etmek | I'd rather stay at home. | Evde kalmayı tercih ederim.
@@ -68,7 +68,7 @@ put off = postpone | ertelemek | They put off the meeting. | Toplantıyı ertele
 call off = cancel | iptal etmek | The match was called off. | Maç iptal edildi.
 ## reading | Reading
 ! Örnek sınavda 3 metin, 20 soru. Hedefin 40 dakika, metin başına 13.
-! Önce soruları oku, sonra metni. Doğru şık aynı şeyi başka kelimelerle söyler.
+! Başlığa ve paragraf girişlerine göz at. Soruları okuduktan sonra metni ayrıntılı oku. Doğru şık aynı şeyi başka kelimelerle söyler.
 ! all, only, always, never geçen şıktan şüphelen.
 What is the main idea of the text? | Metnin ana fikri nedir? | | Bütün paragrafları kapsayan şıkkı seç. En sona bırak.
 What is the main purpose of the text? | Metnin ana amacı nedir? | | Yazar ne yapıyor: anlatıyor mu, uyarıyor mu, karşılaştırıyor mu?
@@ -108,7 +108,7 @@ What does she want to do next? | Bundan sonra ne yapmak istiyor? | | "I'd like t
 be best known for | en çok ... ile tanınmak | She is best known for her comedies. | En çok komedileriyle tanınıyor.
 Actually, ... | Aslında ... (önceki bilgiyi düzeltebilir) | People think I'm shy. Actually, I love parties. | İnsanlar utangaç olduğumu sanıyor. Aslında partileri çok severim.
 Not at all. | Hiç de değil. | Was it difficult? Not at all. | Zor muydu? Hiç de değil.
-at first | ilk başta (sonra değişti) | At first I hated the job. | İlk başta işten nefret ettim.
+at first | ilk başta (sonrasında ne değiştiğine bak) | At first I hated the job. | İlk başta işten nefret ettim.
 in the end | sonunda | In the end, we took the train. | Sonunda trene bindik.
 above all | hepsinden önemlisi | Above all, be honest. | Hepsinden önemlisi, dürüst ol.
 I'd like to ... instead | onun yerine ... isterim | I don't want coffee. I'd like to have tea instead. | Kahve istemiyorum. Onun yerine çay içmek isterim.

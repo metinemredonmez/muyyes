@@ -27,7 +27,7 @@
 A) as soon as I will arrive at the hotel  
 B) when I arrived at the hotel  
 C) as soon as I arrive at the hotel  
-D) until I arrive at the hotel
+D) since I arrive at the hotel
 
 **2.** The film was so boring \_\_\_\_.
 
@@ -41,7 +41,7 @@ D) which nobody liked it
 A) Although the pain in his knee  
 B) Despite the pain in his knee  
 C) However his knee was painful  
-D) Because his knee was hurting
+D) Because of his knee was hurting
 
 **4.** Not only does she speak three languages, \_\_\_\_.
 
@@ -95,9 +95,9 @@ D) when they get married
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **C** · Zaman cümleciğinde "will" gelmez: as soon as I arrive.<br>*Türkçesi:* Güvende olduğumu haber vermek için seni ... arayacağım. → otele varır varmaz
+1. **C** · Burada “as soon as” ile gelecekteki bir an anlatılıyor. Bu yüzden “as soon as I arrive” kullanılır.<br>*Türkçesi:* Güvende olduğumu haber vermek için seni ... arayacağım. → otele varır varmaz
 2. **C** · so + sıfat + that + sonuç.<br>*Türkçesi:* Film o kadar sıkıcıydı ... → ki seyircilerin yarısı çıktı.
-3. **B** · Zıtlık + isim grubu: despite.<br>*Türkçesi:* ... maratonu bitirmeyi başardı. → Dizindeki ağrıya rağmen
+3. **B** · Ağrıya rağmen yarışı bitiriyor. “Despite” isim grubuyla kullanılır. “Because of” sonrasında tam cümle gelmez.<br>*Türkçesi:* ... maratonu bitirmeyi başardı. → Dizindeki ağrıya rağmen
 4. **C** · Not only ..., but (özne) also ...<br>*Türkçesi:* Yalnızca üç dil konuşmakla kalmıyor, ... → aynı zamanda roman da yazıyor.
 5. **C** · Hırsızlar polis gelmeden önce kaçmış. Önce olan iş past perfect olur.<br>*Türkçesi:* Polis gelene kadar ... → hırsızlar pencereden kaçmıştı.
 6. **B** · The more ..., the more ...: ne kadar ... o kadar ...<br>*Türkçesi:* Ne kadar çok pratik yaparsan ... → o kadar özgüvenli olursun.
@@ -112,7 +112,7 @@ D) when they get married
 
 ## Diyalog tamamlama
 
-**Boşluğun üstüne değil altına bak.** Cevabı çoğu zaman bir sonraki cümle verir.
+**Boşluğun hem öncesini hem sonrasını oku.** Cevabı çoğu zaman bir sonraki cümle verir.
 
 | Sonraki cümle | Boşlukta ne vardı |
 |---|---|
@@ -125,7 +125,7 @@ D) when they get married
 
 Zamirlere dikkat et: sonraki cümlede *it, them, there* varsa neyi gösterdiğini bul. Önceki cümlelerde yoksa adı boşlukta geçmelidir. *It is raining*, *there is* gibi kalıplar hiçbir şeyi göstermez.
 
-**Would you mind + Ving?** sorusuna kabul cevabı **"Not at all."** olur.
+**Would you mind + Ving?** sorusuna kabul cevabı **"Not at all."** olabilir. Türkçede “Hiç sakıncası yok.” anlamına gelir.
 
 ### Test
 

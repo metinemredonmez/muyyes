@@ -19,7 +19,7 @@
 | NOT true | Üç şık metne uyar, metinle çelişen cevaptır. |
 | "it / they / that" refers to | Önce aynı cümleye, sonra önceki cümlelere bak. Şıkkı zamirin yerine koyup oku. |
 | Closest in meaning | Kelimeyi bilmesen de cümledeki sebep–sonuçtan çıkar. |
-| Inferred | Metinde yazmaz ama yazandan **kesin** çıkar. Fazla ileri giden şık yanlıştır. |
+| Inferred | Metnin doğrudan söylemediği ama ipuçlarının en güçlü biçimde desteklediği sonucu seç. |
 | Why does the writer mention | Örneğin kendisi değil, örnekten önceki ya da sonraki fikir cevaptır. |
 
 ## Tuzak işaretleri
@@ -47,7 +47,7 @@ Süre: 13 dakika.
 
 (1) Bir ekmek kızartma makinesi bozulunca çoğu insan onu atıp yenisini alır. Tamir ettirmek çoğu zaman yenisini almaktan pahalıdır ve birçok dükkân artık hiç tamir yapmıyor. Ancak 2009'da Martine Postma adlı Hollandalı bir gazeteci bu konuda bir şey yapmaya karar verdi. Amsterdam'da, gönüllülerin ziyaretçilere bozuk eşyalarını ücretsiz tamir etmede yardım ettiği bir etkinlik düzenledi. Adını "tamir kafesi" koydu. Bugün dünyada binlerce benzer etkinlik var.
 
-(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Eli alet tutan gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.
+(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Alet kullanmayı iyi bilen gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.
 
 (3) Her şey kurtarılamaz. Bazı modern ürünler yapıştırılmıştır, bu yüzden kırılmadan açılamaz. Yedek parça bulmak zor ya da şaşırtıcı derecede pahalı olabilir. Hatırı sayılır miktarda eşya kafeden geldiği gibi ayrılır. Yine de çok az ziyaretçi eve hayal kırıklığıyla döner, çünkü en azından eşyanın neden bozulduğunu öğrenmişlerdir.
 
@@ -110,10 +110,10 @@ D) a larger number of repair cafés
 <summary>Cevaplar ve nedenleri</summary>
 
 1. **C** · Metin hem yararlarını (2. ve 4. paragraf) hem sınırlarını (3. ve 5.) anlatıyor. Diğer şıklar ya çok dar ya da metinde yok.<br>*Türkçesi:* Metnin ana amacı nedir? → Bir tamir hareketini, neyi başarıp neyi başaramayacağını anlatmak
-2. **A** · "Repairing it often costs more than replacing it."<br>*Türkçesi:* 1. paragrafa göre insanlar bozuk eşyaları neden genellikle yeniler? → Çoğu zaman tamirden ucuzdur.
+2. **A** · "Repairing it often costs more than replacing it."<br>*Türkçesi:* 1. paragrafa göre insanlar bozuk eşyaları neden genellikle yenileriyle değiştirir? → Yenisini almak çoğu zaman tamir ettirmekten daha ucuzdur.
 3. **A** · "expected to watch, ask questions and, if possible, do part of the work themselves."<br>*Türkçesi:* Ziyaretçilerden ne beklenir? → Ellerinden geldiğince tamire katılmaları
 4. **A** · Gönüllüler kiminle oturuyor? Eşya getiren kişilerle.<br>*Türkçesi:* "sit down with them" ifadesindeki "them" (2. paragraf) kimi gösterir? → Bozuk eşya getiren insanları
-5. **C** · "they have at least learned why the object failed."<br>*Türkçesi:* Bir eşya tamir edilemediğinde neden az ziyaretçi hayal kırıklığına uğrar? → Eşyanın nesi olduğunu anlarlar.
+5. **C** · "they have at least learned why the object failed."<br>*Türkçesi:* Bir eşya tamir edilemediğinde neden çok az ziyaretçi hayal kırıklığına uğrar? → Eşyanın neden bozulduğunu anlarlar.
 6. **A** · Eskiden değeri bilinmeyen beceriler (taken for granted) şimdi gençlerin öğrenmek istediği şey.<br>*Türkçesi:* 4. paragraftan emekli mühendisler ve terziler hakkında ne çıkarılabilir? → Bilgilerine artık değer verildiğini hissederler.
 7. **B** · Bir önceki cümle: "products that last longer and can be opened with an ordinary screwdriver."<br>*Türkçesi:* Metnin sonundaki "that" neyi gösterir? → Daha uzun ömürlü ve kolay açılabilen ürünleri
 

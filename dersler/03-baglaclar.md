@@ -14,16 +14,16 @@
 | Önlem | in case | in case of | |
 | Ekleme | | as well as, in addition to | In addition, Moreover |
 
-Amaç için **to / in order to** + V1 kullanılır: She left early **in order to** catch the bus.
+Amaç için **to / in order to** + V1 kullanılır: She left early **in order to** catch the bus. (Otobüse yetişmek için erken çıktı.)
 
 ## Karıştırılanlar
 
-- **unless = if not.** You'll be late unless you hurry. (Acele etmezsen)
-- **in case** olur da diye önlem, **if** koşul. Take water in case you get thirsty.
+- **unless = if not.** You'll be late unless you hurry. (Acele etmezsen geç kalırsın.)
+- **in case** olur da diye önlem, **if** koşul. Take water in case you get thirsty. (Susarsın diye yanına su al.)
 - **so ... that** sıfat ya da zarfla, **such ... that** isimle (miktarda: **so many / so much** + isim):
-  - The film was **so** good that I watched it twice.
-  - It was **such** a good film that I watched it twice.
-- **too** olumsuz sonuç verir: too heavy to carry (taşınamayacak kadar ağır).
+  - The film was **so** good that I watched it twice. (Film o kadar güzeldi ki iki kez izledim.)
+  - It was **such** a good film that I watched it twice. (Film o kadar güzeldi ki iki kez izledim.)
+- **too + sıfat + to** bir işin yapılmasına engel olan aşırılığı anlatabilir. too heavy to carry (taşınamayacak kadar ağır).
 - **although** cümleciğinden sonraki ana cümle **but** ile başlamaz.
 
 ## Test
@@ -69,7 +69,7 @@ D) unless
 
 A) in order to  
 B) therefore  
-C) because  
+C) because of  
 D) so that
 
 **7.** The city is expensive to live in. \_\_\_\_, it offers excellent job opportunities.
@@ -84,7 +84,7 @@ D) For example
 A) whereas  
 B) so that  
 C) unless  
-D) since
+D) due to
 
 **9.** He had \_\_\_\_ a bad headache that he couldn't concentrate.
 
@@ -126,7 +126,7 @@ D) as well as
 7. **C** · İki ayrı cümle arasında zıtlık: However + virgül.<br>*Türkçesi:* Şehirde yaşamak pahalı. Ancak şehir mükemmel iş fırsatları sunuyor.
 8. **A** · whereas / while: iki kişiyi ya da şeyi karşılaştırır.<br>*Türkçesi:* Erkek kardeşim kalabalık yerleri çok sever, bense sakin yerleri tercih ederim.
 9. **D** · such + (a/an) + sıfat + isim + that.<br>*Türkçesi:* Başı o kadar kötü ağrıyordu ki dikkatini toplayamadı.
-10. **D** · so + sıfat + that. İsim yoksa such kullanılmaz.<br>*Türkçesi:* Çorba o kadar tuzluydu ki kimse içemedi.
+10. **D** · Burada “salty” tek başına sıfat. Derece ve sonucu so + sıfat + that ile bağlıyoruz.<br>*Türkçesi:* Çorba o kadar tuzluydu ki kimse içemedi.
 11. **C** · İkinci cümle birincinin sonucu: as a result / therefore / consequently.<br>*Türkçesi:* Fiyatlar arttı; bunun sonucunda birçok aile harcamalarını kıstı.
 12. **A** · as long as / provided that: şartıyla.<br>*Türkçesi:* Altıdan önce geri getirmen şartıyla arabamı ödünç alabilirsin.
 

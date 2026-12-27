@@ -16,7 +16,7 @@ const SETLER = [
      "will already start"
     ],
     "dogru": 2,
-    "neden": "\"By the time + past simple\" varsa önce biten iş past perfect olur (had + V3).",
+    "neden": "Sinemaya varmak geçmişteki referans noktası. Ondan önce başlayan film için past perfect (had + V3) kullanılır.",
     "tr": "Biz sinemaya varana kadar film çoktan başlamıştı."
    },
    {
@@ -124,7 +124,7 @@ const SETLER = [
      "get"
     ],
     "dogru": 3,
-    "neden": "Zaman cümleciğinde (when, as soon as, until, before, after) gelecek anlamında bile \"will\" gelmez.",
+    "neden": "Burada “as soon as” gelecekteki bir olayın zamanını gösterir. Bu yan cümlede present simple kullanılır.",
     "tr": "Sonuçları alır almaz lütfen beni ara."
    },
    {
@@ -148,7 +148,7 @@ const SETLER = [
      "travelled"
     ],
     "dogru": 1,
-    "neden": "\"It is the first time...\" kalıbı present perfect ister. \"It was the first time...\" olsaydı past perfect olurdu.",
+    "neden": "İlk kez şimdi yaşanan bir deneyim için “It is the first time” ile present perfect yaygındır.",
     "tr": "Bu, onun yurt dışına ilk kez tek başına çıkışı."
    }
   ]
@@ -225,7 +225,7 @@ const SETLER = [
     "siklar": [
      "in order to",
      "therefore",
-     "because",
+     "because of",
      "so that"
     ],
     "dogru": 3,
@@ -250,7 +250,7 @@ const SETLER = [
      "whereas",
      "so that",
      "unless",
-     "since"
+     "due to"
     ],
     "dogru": 0,
     "neden": "whereas / while: iki kişiyi ya da şeyi karşılaştırır.",
@@ -277,7 +277,7 @@ const SETLER = [
      "so"
     ],
     "dogru": 3,
-    "neden": "so + sıfat + that. İsim yoksa such kullanılmaz.",
+    "neden": "Burada “salty” tek başına sıfat. Derece ve sonucu so + sıfat + that ile bağlıyoruz.",
     "tr": "Çorba o kadar tuzluydu ki kimse içemedi."
    },
    {
@@ -322,7 +322,7 @@ const SETLER = [
      "should"
     ],
     "dogru": 0,
-    "neden": "Olumsuz kesin tahmin \"mustn't\" değil \"can't\" ile yapılır.",
+    "neden": "Bu soruda konuşmacı kanıtlardan olumsuz bir sonuç çıkarıyor. Bu anlamı “can’t be” verir.",
     "tr": "Işıklar kapalı ve kapıya kimse bakmıyor, yani evde olamazlar."
    },
    {
@@ -346,7 +346,7 @@ const SETLER = [
      "needn't have studied"
     ],
     "dogru": 1,
-    "neden": "should have + V3: yapmalıydım ama yapmadım (pişmanlık).",
+    "neden": "Burada should have + V3 pişmanlık anlatır. Konuşan kişi yeterince çalışmamış.",
     "tr": "Sınavda kaldım. Daha çok çalışmalıydım."
    },
    {
@@ -359,7 +359,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "needn't have + V3: gereksizdi ama yapıldı.",
-    "tr": "Beni beklemene gerek yoktu (ama bekledin)."
+    "tr": "Beni beklemene gerek yoktu (ama bekledin). → Beni beklemen gerekmiyordu ama bekledin."
    },
    {
     "kok": "Tom must have missed the bus.",
@@ -371,7 +371,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Burada must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.",
-    "tr": "Tom otobüsü kaçırmış olmalı."
+    "tr": "Tom otobüsü kaçırmış olmalı. → Tom’un otobüsü kaçırdığından neredeyse eminim."
    },
    {
     "kok": "You had better see a doctor.",
@@ -382,8 +382,8 @@ const SETLER = [
      "You are feeling better after seeing a doctor."
     ],
     "dogru": 0,
-    "neden": "had better = güçlü tavsiye. \"daha iyi\" anlamıyla ilgisi yoktur.",
-    "tr": "Bir doktora görünsen iyi olur."
+    "neden": "“Had better” güçlü bir tavsiye verir. “Would prefer” ise tercih bildirir.",
+    "tr": "Bir doktora görünsen iyi olur. → Bir doktora görünmeni önemle tavsiye ederim."
    },
    {
     "kok": "It is possible that she forgot about the meeting.",
@@ -394,8 +394,8 @@ const SETLER = [
      "She may have forgotten about the meeting."
     ],
     "dogru": 3,
-    "neden": "possible = may / might / could have + V3.",
-    "tr": "Toplantıyı unutmuş olabilir."
+    "neden": "Geçmişe dair olasılık için may / might / could have + V3 kullanılır.",
+    "tr": "Toplantıyı unutmuş olması mümkün. → Toplantıyı unutmuş olabilir."
    },
    {
     "kok": "The test was too difficult for me to finish.",
@@ -407,7 +407,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "too + sıfat + to V1 = so + sıfat + that + can't/couldn't.",
-    "tr": "Sınav benim için bitiremeyeceğim kadar zordu."
+    "tr": "Sınav benim için bitiremeyeceğim kadar zordu. → Sınav o kadar zordu ki bitiremedim."
    },
    {
     "kok": "I haven't seen Ali for two years.",
@@ -418,8 +418,8 @@ const SETLER = [
      "Ali and I first met two years ago."
     ],
     "dogru": 1,
-    "neden": "\"haven't ... for\" = \"the last time ... ago\".",
-    "tr": "Ali'yi iki yıldır görmedim."
+    "neden": "Son görüşmeden bu yana geçen süre iki yıl. “The last time” ile o görüşmenin zamanını belirtiriz.",
+    "tr": "Ali'yi iki yıldır görmedim. → Ali’yi en son iki yıl önce gördüm."
    },
    {
     "kok": "She regrets not accepting the job offer.",
@@ -431,7 +431,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Geçmiş pişmanlık: wish + past perfect. \"not accepting\" olduğuna dikkat: işi kabul etmedi.",
-    "tr": "İş teklifini kabul etmediğine pişman."
+    "tr": "İş teklifini kabul etmediğine pişman. → “Keşke iş teklifini kabul etseydim” diye düşünüyor."
    },
    {
     "kok": "No other student in the class is as hardworking as Elif.",
@@ -443,7 +443,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "No other ... as ... as = en üstünlük (the most).",
-    "tr": "Sınıfta başka hiçbir öğrenci Elif kadar çalışkan değil."
+    "tr": "Sınıfta başka hiçbir öğrenci Elif kadar çalışkan değil. → Elif sınıfın en çalışkan öğrencisidir."
    },
    {
     "kok": "Students are not allowed to use their phones during the exam.",
@@ -455,7 +455,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "not allowed = yasak = mustn't.",
-    "tr": "Öğrencilerin sınav sırasında telefon kullanmasına izin verilmez."
+    "tr": "Öğrencilerin sınav sırasında telefon kullanmasına izin verilmez. → Öğrencilerin sınav sırasında telefon kullanması yasaktır."
    }
   ]
  },
@@ -493,13 +493,13 @@ const SETLER = [
    {
     "kok": "If water ____ to 100 °C at sea level, it boils.",
     "siklar": [
-     "has heated",
+     "would heat",
      "will be heated",
      "would be heated",
      "is heated"
     ],
     "dogru": 3,
-    "neden": "Type 0 (genel doğru): iki taraf da present. Su ısıtılır, bu yüzden passive.",
+    "neden": "Bu genel kuralda iki taraf da present simple. Tekil “water” için edilgen yapı “is heated” olur.",
     "tr": "Su deniz seviyesinde 100 °C'ye ısıtılırsa kaynar."
    },
    {
@@ -559,7 +559,7 @@ const SETLER = [
      "who"
     ],
     "dogru": 0,
-    "neden": "Virgüllü (ek bilgi) cümlede \"that\" kullanılmaz. Hemen fiil geldiği için \"where\" de olmaz.",
+    "neden": "Virgüller arasındaki ek bilgide “that” kullanılmaz. “Is famous” için bir özne gerekir. “Which” bu görevi üstlenir.",
     "tr": "Kalesiyle ünlü olan memleketim çok sayıda turist çeker."
    },
    {
@@ -620,7 +620,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "People say that he is... = He is said to be... Zaman aynı kalır; \"was said to have been\" geçmişi anlatır.",
-    "tr": "İnsanlar onun çok zengin olduğunu söylüyor."
+    "tr": "İnsanlar onun çok zengin olduğunu söylüyor. → Onun çok zengin olduğu söyleniyor."
    },
    {
     "kok": "____ in a small village, he wasn't used to the noise of the city.",
@@ -631,7 +631,7 @@ const SETLER = [
      "He grew up"
     ],
     "dogru": 1,
-    "neden": "Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).",
+    "neden": "Büyüme daha önce gerçekleşti. İki eylemin öznesi de aynı kişi olduğu için “Having grown up” kullanılabilir.",
     "tr": "Küçük bir köyde büyüdüğü için şehrin gürültüsüne alışık değildi."
    }
   ]
@@ -784,12 +784,12 @@ const SETLER = [
     "kok": "(1)",
     "siklar": [
      "have become",
-     "are become",
-     "became",
+     "will become",
+     "has become",
      "had become"
     ],
     "dogru": 0,
-    "neden": "\"In recent years\" → present perfect.",
+    "neden": "Geçmişten bugüne uzanan değişim için present perfect uygun. “Urban gardens” çoğul olduğu için “have” gerekir.",
     "tr": "have become popular = popüler oldu"
    },
    {
@@ -801,7 +801,7 @@ const SETLER = [
      "always"
     ],
     "dogru": 0,
-    "neden": "Bahçeleri olmadığı için ortak alan kullanıyorlar: rarely (nadiren).",
+    "neden": "Kendi bahçelerinin nadiren olması ortak arazi kullanmalarını açıklıyor.",
     "tr": "rarely = nadiren"
    },
    {
@@ -837,7 +837,7 @@ const SETLER = [
      "provided"
     ],
     "dogru": 1,
-    "neden": "do more than + V1: yapmaktan fazlasını yapmak.",
+    "neden": "“Do more than” ifadesinde “do”nun anlattığı işi burada yalın fiille belirtiriz.",
     "tr": "do more than provide = sağlamaktan fazlasını yapmak"
    },
    {
@@ -998,11 +998,11 @@ const SETLER = [
     "siklar": [
      "down",
      "in",
-     "off",
-     "up"
+     "apart",
+     "away"
     ],
     "dogru": 1,
-    "neden": "hand in: teslim etmek.",
+    "neden": "Ödevi değerlendirilmek üzere teslim etmek için “hand in” kullanılır.",
     "tr": "Öğretmen kompozisyonlarımızı cumaya kadar teslim etmemizi istedi."
    },
    {
@@ -1044,10 +1044,10 @@ const SETLER = [
      "as soon as I will arrive at the hotel",
      "when I arrived at the hotel",
      "as soon as I arrive at the hotel",
-     "until I arrive at the hotel"
+     "since I arrive at the hotel"
     ],
     "dogru": 2,
-    "neden": "Zaman cümleciğinde \"will\" gelmez: as soon as I arrive.",
+    "neden": "Burada “as soon as” ile gelecekteki bir an anlatılıyor. Bu yüzden “as soon as I arrive” kullanılır.",
     "tr": "Güvende olduğumu haber vermek için seni ... arayacağım. → otele varır varmaz"
    },
    {
@@ -1068,10 +1068,10 @@ const SETLER = [
      "Although the pain in his knee",
      "Despite the pain in his knee",
      "However his knee was painful",
-     "Because his knee was hurting"
+     "Because of his knee was hurting"
     ],
     "dogru": 1,
-    "neden": "Zıtlık + isim grubu: despite.",
+    "neden": "Ağrıya rağmen yarışı bitiriyor. “Despite” isim grubuyla kullanılır. “Because of” sonrasında tam cümle gelmez.",
     "tr": "... maratonu bitirmeyi başardı. → Dizindeki ağrıya rağmen"
    },
    {
@@ -1278,7 +1278,7 @@ const SETLER = [
   "dinle": [],
   "ceviri": [
    "(1) Bir ekmek kızartma makinesi bozulunca çoğu insan onu atıp yenisini alır. Tamir ettirmek çoğu zaman yenisini almaktan pahalıdır ve birçok dükkân artık hiç tamir yapmıyor. Ancak 2009'da Martine Postma adlı Hollandalı bir gazeteci bu konuda bir şey yapmaya karar verdi. Amsterdam'da, gönüllülerin ziyaretçilere bozuk eşyalarını ücretsiz tamir etmede yardım ettiği bir etkinlik düzenledi. Adını \"tamir kafesi\" koydu. Bugün dünyada binlerce benzer etkinlik var.",
-   "(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Eli alet tutan gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.",
+   "(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Alet kullanmayı iyi bilen gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.",
    "(3) Her şey kurtarılamaz. Bazı modern ürünler yapıştırılmıştır, bu yüzden kırılmadan açılamaz. Yedek parça bulmak zor ya da şaşırtıcı derecede pahalı olabilir. Hatırı sayılır miktarda eşya kafeden geldiği gibi ayrılır. Yine de çok az ziyaretçi eve hayal kırıklığıyla döner, çünkü en azından eşyanın neden bozulduğunu öğrenmişlerdir.",
    "(4) Destekçiler, en büyük faydanın insanların tasarruf ettiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerilerinin değeri bir zamanlar bilinmeyen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.",
    "(5) Eleştirenler, bu tür etkinliklerin elektronik atık sorununu çözemeyecek kadar küçük olduğuna dikkat çeker. Bu muhtemelen doğru. Gerçek değişim, şirketlerin daha uzun ömürlü ve sıradan bir tornavidayla açılabilen ürünler tasarlamasını gerektirecek. Yine de daha çok insan tamirin mümkün olduğunu keşfettikçe tam da bunu talep etmeye başlayabilir."
@@ -1306,7 +1306,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"Repairing it often costs more than replacing it.\"",
-    "tr": "1. paragrafa göre insanlar bozuk eşyaları neden genellikle yeniler? → Çoğu zaman tamirden ucuzdur."
+    "tr": "1. paragrafa göre insanlar bozuk eşyaları neden genellikle yenileriyle değiştirir? → Yenisini almak çoğu zaman tamir ettirmekten daha ucuzdur."
    },
    {
     "kok": "What is expected of the visitors?",
@@ -1342,7 +1342,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"they have at least learned why the object failed.\"",
-    "tr": "Bir eşya tamir edilemediğinde neden az ziyaretçi hayal kırıklığına uğrar? → Eşyanın nesi olduğunu anlarlar."
+    "tr": "Bir eşya tamir edilemediğinde neden çok az ziyaretçi hayal kırıklığına uğrar? → Eşyanın neden bozulduğunu anlarlar."
    },
    {
     "kok": "It can be inferred from paragraph 4 that retired engineers and tailors ____.",
@@ -1378,7 +1378,7 @@ const SETLER = [
   ],
   "dinle": [],
   "ceviri": [
-   "Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeği ziyaret ettiğinde bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkede çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit, hepsi rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa."
+   "Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeğe konduğunda bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkedeki çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit bu kayıplarda rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa."
   ],
   "sorular": [
    {
@@ -1410,11 +1410,11 @@ const SETLER = [
     "siklar": [
      "another",
      "other",
-     "every other",
+     "every",
      "each other"
     ],
     "dogru": 0,
-    "neden": "from one plant to another: birinden ötekine. \"other\" tek başına kullanılmaz.",
+    "neden": "“From one plant to another” bir bitkiden diğerine demektir. “Another” burada başka bir tekil bitkinin yerini tutar.",
     "tr": "from one plant to another = bir bitkiden diğerine"
    },
    {
@@ -1426,14 +1426,14 @@ const SETLER = [
      "need"
     ],
     "dogru": 0,
-    "neden": "Without ... = if we didn't have ...: would + V1.",
+    "neden": "Arıların bu işi yapmadığı varsayımsal durumda ne olacağını “would + V1” ile anlatıyoruz.",
     "tr": "would disappear = kaybolurdu"
    },
    {
     "kok": "(5)",
     "siklar": [
      "notice",
-     "were noticing",
+     "was noticing",
      "have noticed",
      "had noticed"
     ],
@@ -1861,7 +1861,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"In fact, it is a fairly recent invention.\"",
-    "tr": "1. paragrafta yazar beş günlük hafta hakkında ne düşündürüyor? → İnsanların sandığı kadar eski değil."
+    "tr": "Yazar 1. paragrafta beş günlük çalışma haftası hakkında ne ima ediyor? → İnsanların sandığı kadar eski olmadığını."
    },
    {
     "kok": "During the experiment, employees generally ____.",
@@ -1945,9 +1945,9 @@ const SETLER = [
    "Host: Welcome back to City Voices. My guest today is Laura Bennett, who gave up a career in law to bake bread. Laura, was baking always your dream?",
    "Laura: Not at all. As a child, I wanted to be a vet. I only started baking at university, because the bread in our student kitchen was awful.",
    "Host: So why did you leave your job as a lawyer?",
-   "Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.",
+   "Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I rarely saw the results of my work right away. A case could take four years. With bread, you know by lunchtime whether you have done a good job.",
    "Host: How did your family react?",
-   "Laura: My mother was surprisingly calm. My father didn't speak to me about it for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!",
+   "Laura: My mother was surprisingly calm. My father was upset and wouldn’t discuss it with me for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!",
    "Host: What was the hardest part of the first year?",
    "Laura: Everyone warns you about getting up at three in the morning, but I got used to that quickly. What really surprised me was the paperwork. I thought I had left that behind. Luckily, my legal training helped, so I didn't have to pay anyone to do it.",
    "Host: And you deliver your bread by bicycle?",
@@ -1961,9 +1961,9 @@ const SETLER = [
    "Sunucu: City Voices'a yeniden hoş geldiniz. Bugünkü konuğum, ekmek yapmak için hukuk kariyerini bırakan Laura Bennett. Laura, fırıncılık hep hayalin miydi?",
    "Laura: Hiç de değil. Çocukken veteriner olmak istiyordum. Fırıncılığa ancak üniversitede başladım, çünkü öğrenci mutfağımızdaki ekmek berbattı.",
    "Sunucu: Peki avukatlığı neden bıraktın?",
-   "Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.",
+   "Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonuçlarını hemen görebildiğim durumların çok az olmasıydı. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.",
    "Sunucu: Ailen nasıl tepki verdi?",
-   "Laura: Annem şaşırtıcı derecede sakindi. Babam haftalarca bu konuda benimle konuşmadı. Eğitimimin parasını o ödemişti, anlarsın. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!",
+   "Laura: Annem şaşırtıcı derecede sakindi. Babam üzüldü ve haftalarca benimle bu konuyu konuşmak istemedi. Ne de olsa eğitim masraflarımı o karşılamıştı. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!",
    "Sunucu: İlk yılın en zor kısmı neydi?",
    "Laura: Herkes seni sabahın üçünde kalkmak konusunda uyarır ama ben buna çabuk alıştım. Beni asıl şaşırtan evrak işiydi. Onu geride bıraktığımı sanıyordum. Neyse ki hukuk eğitimim işe yaradı, böylece bunu yapması için kimseye para ödemek zorunda kalmadım.",
    "Sunucu: Ekmeklerini de bisikletle mi dağıtıyorsun?",
@@ -2047,7 +2047,7 @@ const SETLER = [
   "baslik": "Deneme 2 · Listening · Part B: Belgesel",
   "metin": [],
   "dinle": [
-   "Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance comes out of the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.",
+   "Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance projects from the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.",
    "Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.",
    "Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the rock around the storage rooms stays frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.",
    "Narrator: The vault opened in 2008. Today it holds more than one million samples from almost every country. The seeds do not belong to Norway, however. Each box remains the property of the country or organisation that sent it, and no one else is allowed to open it.",
@@ -2055,7 +2055,7 @@ const SETLER = [
    "Narrator: The vault itself has had problems, too. In 2016, unusually warm weather caused water to run into the entrance tunnel. No seeds were damaged, but engineers rebuilt the tunnel to make it waterproof. It was a useful reminder: even one of the safest places on earth is not completely safe from a changing climate."
   ],
   "ceviri": [
-   "Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacından dar bir beton giriş çıkar. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.",
+   "Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacında dışarı doğru uzanan dar, beton bir giriş var. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.",
    "Anlatıcı: Dünyada birçok tohum bankası var. Bilim insanları hastalığa ya da kurak havaya dayanan bitkiler geliştirebilsin diye örnekler saklarlar. Ama bu bankaların birçoğu risk altında. Bazıları savaşta, bazıları sel ya da yangında yok oldu; kimi zaman neden, bozulan bir dondurucu kadar basit. Svalbard bir yedek olarak kuruldu. Bir tohum bankası koleksiyonunu kaybederse kendi örneklerini geri isteyebilir.",
    "Anlatıcı: Neden burası? Ada çoğu çatışmadan uzak ve depo deniz seviyesinin epey üstünde. Hepsinden önemlisi, depo odalarının çevresindeki kaya bütün yıl donmuş kalıyor. Tohumlar elektrikli soğutmayla eksi on sekiz derecede tutulur, ama elektrik kesilse kaya onları uzun süre soğuk tutar.",
    "Anlatıcı: Depo 2008'de açıldı. Bugün hemen her ülkeden bir milyondan fazla örnek barındırıyor. Ancak tohumlar Norveç'in değil. Her kutu, onu gönderen ülkenin ya da kuruluşun malı olarak kalır ve başka kimsenin açmasına izin verilmez.",
@@ -2167,7 +2167,7 @@ const SETLER = [
   "ceviri": [
    "Eleştirmen: İyi akşamlar, Screen Time'a hoş geldiniz. Bu hafta iki yeni dizi başladı ve birbirlerinden daha farklı olamazlardı. The Last Ferry ile başlayalım; küçük bir İskoç adasında geçen bir gizem. Fırtınalı bir gecede, içinde kimse olmayan bir feribot gelir. Sıradan bir hayalet hikâyesi gibi duruyor ama değil. Yazar Helen Marsh, fikri bazı sitelerin iddia ettiği gibi bir rüyadan değil, tatilde okuduğu bir gazete haberinden aldığını söylüyor.",
    "Eleştirmen: Hikâye yavaş ilerliyor ve ilk iki bölümde sabırlı olmanız gerekecek. Ama ondan sonra izlemeyi bir türlü bırakamadım. Onu özel yapan şey sesi: rüzgâr, dalgalar, uzun sessizlikler. Mümkünse iyi bir kulaklıkla izleyin. Tek zayıf yanı sonu, çünkü fazla açıklıyor. Biraz gizem kalmasını tercih ederdim.",
-   "Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Şakalar hızlı geliyor ve her bölüm yalnızca yirmi beş dakika.",
+   "Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Espriler peş peşe geliyor ve her bölüm yalnızca yirmi beş dakika.",
    "Eleştirmen: Eleştirmenler hikâyenin pek özgün olmadığından yakındı ve haklılar: öfkeli aşçıları hepimiz daha önce gördük. Ama aile gerçek gibi, muhtemelen oyuncuların üçü gerçekten kardeş olduğu için. Çocuklarım bayıldı, annem de öyle; bu neredeyse hiç olmaz.",
    "Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi seçin."
   ],

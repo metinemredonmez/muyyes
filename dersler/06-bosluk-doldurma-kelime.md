@@ -95,7 +95,7 @@ Son yıllarda şehir bahçeleri birçok büyük şehirde popüler oldu. Apartman
 
 </details>
 
-**1.** A) have become · B) are become · C) became · D) had become
+**1.** A) have become · B) will become · C) has become · D) had become
 
 **2.** A) rarely · B) already · C) yet · D) always
 
@@ -118,11 +118,11 @@ Son yıllarda şehir bahçeleri birçok büyük şehirde popüler oldu. Apartman
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **A** · "In recent years" → present perfect.<br>*Türkçesi:* have become popular = popüler oldu
-2. **A** · Bahçeleri olmadığı için ortak alan kullanıyorlar: rarely (nadiren).<br>*Türkçesi:* rarely = nadiren
+1. **A** · Geçmişten bugüne uzanan değişim için present perfect uygun. “Urban gardens” çoğul olduğu için “have” gerekir.<br>*Türkçesi:* have become popular = popüler oldu
+2. **A** · Kendi bahçelerinin nadiren olması ortak arazi kullanmalarını açıklıyor.<br>*Türkçesi:* rarely = nadiren
 3. **A** · responsible for: -den sorumlu.<br>*Türkçesi:* responsible for = -den sorumlu
 4. **D** · Yer + tam cümle: where.<br>*Türkçesi:* where = (yer için) orada, -dığı yer
-5. **B** · do more than + V1: yapmaktan fazlasını yapmak.<br>*Türkçesi:* do more than provide = sağlamaktan fazlasını yapmak
+5. **B** · “Do more than” ifadesinde “do”nun anlattığı işi burada yalın fiille belirtiriz.<br>*Türkçesi:* do more than provide = sağlamaktan fazlasını yapmak
 6. **A** · otherwise: başka türlü, yoksa.<br>*Türkçesi:* otherwise = başka türlü, yoksa
 7. **B** · grow up: büyümek. bring up: büyütmek (nesne ister).<br>*Türkçesi:* grow up = büyümek
 8. **C** · Boşluktan sonra "to" var: have had to. must, should, can'den sonra "to" gelmez.<br>*Türkçesi:* have had to close = kapanmak zorunda kaldı
@@ -190,8 +190,8 @@ D) to
 
 A) down  
 B) in  
-C) off  
-D) up
+C) apart  
+D) away
 
 **9.** Our town depends \_\_\_\_ tourism.
 
@@ -217,7 +217,7 @@ D) interest
 5. **B** · run out of: bitmek, tükenmek.<br>*Türkçesi:* Sütümüz bitti, bu yüzden markete gidiyorum.
 6. **D** · take measures: önlem almak.<br>*Türkçesi:* Hükümet trafiği azaltmak için yeni önlemler aldı.
 7. **C** · apologise for + Ving (neden), apologise to + kişi.<br>*Türkçesi:* Geç kaldığı için özür diledi.
-8. **B** · hand in: teslim etmek.<br>*Türkçesi:* Öğretmen kompozisyonlarımızı cumaya kadar teslim etmemizi istedi.
+8. **B** · Ödevi değerlendirilmek üzere teslim etmek için “hand in” kullanılır.<br>*Türkçesi:* Öğretmen kompozisyonlarımızı cumaya kadar teslim etmemizi istedi.
 9. **B** · depend on: -e bağlı olmak.<br>*Türkçesi:* Kasabamız turizme bağlı.
 10. **A** · pay attention to: dikkat etmek. (take care, take notice)<br>*Türkçesi:* Trafik levhalarına dikkat etmelisin.
 

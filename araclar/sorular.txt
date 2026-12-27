@@ -8,7 +8,7 @@ By the time we got to the cinema, the film ____.
 - has already started
 - already starts
 - will already start
-> "By the time + past simple" varsa önce biten iş past perfect olur (had + V3).
+> Sinemaya varmak geçmişteki referans noktası. Ondan önce başlayan film için past perfect (had + V3) kullanılır.
 = Biz sinemaya varana kadar film çoktan başlamıştı.
 
 For three weeks now, I ____ this book every evening, and I still haven't finished it.
@@ -80,7 +80,7 @@ As soon as you ____ the results, please give me a call.
 - will get
 - got
 - would get
-> Zaman cümleciğinde (when, as soon as, until, before, after) gelecek anlamında bile "will" gelmez.
+> Burada “as soon as” gelecekteki bir olayın zamanını gösterir. Bu yan cümlede present simple kullanılır.
 = Sonuçları alır almaz lütfen beni ara.
 
 My grandfather ____ to work by bicycle when he was young, but now he takes the bus.
@@ -96,7 +96,7 @@ It is the first time she ____ abroad on her own.
 - travels
 - travelled
 - had travelled
-> "It is the first time..." kalıbı present perfect ister. "It was the first time..." olsaydı past perfect olurdu.
+> İlk kez şimdi yaşanan bir deneyim için “It is the first time” ile present perfect yaygındır.
 = Bu, onun yurt dışına ilk kez tek başına çıkışı.
 
 ## baglaclar | Bağlaçlar
@@ -143,7 +143,7 @@ Take an umbrella ____ it rains later.
 She spoke quietly ____ she wouldn't wake the baby.
 * so that
 - in order to
-- because
+- because of
 - therefore
 > Amaç + özne + modal: so that. "in order to"dan sonra V1 gelir.
 = Bebeği uyandırmamak için alçak sesle konuştu.
@@ -159,7 +159,7 @@ The city is expensive to live in. ____, it offers excellent job opportunities.
 My brother loves crowded places, ____ I prefer quiet ones.
 * whereas
 - so that
-- since
+- due to
 - unless
 > whereas / while: iki kişiyi ya da şeyi karşılaştırır.
 = Erkek kardeşim kalabalık yerleri çok sever, bense sakin yerleri tercih ederim.
@@ -177,7 +177,7 @@ The soup was ____ salty that nobody could eat it.
 - such
 - too
 - enough
-> so + sıfat + that. İsim yoksa such kullanılmaz.
+> Burada “salty” tek başına sıfat. Derece ve sonucu so + sıfat + that ile bağlıyoruz.
 = Çorba o kadar tuzluydu ki kimse içemedi.
 
 Prices have gone up; ____, many families have cut their spending.
@@ -202,7 +202,7 @@ The lights are off and nobody is answering the door, so they ____ be at home.
 - must
 - should
 - needn't
-> Olumsuz kesin tahmin "mustn't" değil "can't" ile yapılır.
+> Bu soruda konuşmacı kanıtlardan olumsuz bir sonuç çıkarıyor. Bu anlamı “can’t be” verir.
 = Işıklar kapalı ve kapıya kimse bakmıyor, yani evde olamazlar.
 
 You ____ bring any food, but you can if you like.
@@ -218,7 +218,7 @@ I failed the exam. I ____ harder.
 - must have studied
 - may have studied
 - needn't have studied
-> should have + V3: yapmalıydım ama yapmadım (pişmanlık).
+> Burada should have + V3 pişmanlık anlatır. Konuşan kişi yeterince çalışmamış.
 = Sınavda kaldım. Daha çok çalışmalıydım.
 
 You needn't have waited for me.
@@ -227,7 +227,7 @@ You needn't have waited for me.
 - You didn't wait for me because it wasn't necessary.
 - You shouldn't wait for me next time.
 > needn't have + V3: gereksizdi ama yapıldı.
-= Beni beklemene gerek yoktu (ama bekledin).
+= Beni beklemene gerek yoktu (ama bekledin). → Beni beklemen gerekmiyordu ama bekledin.
 
 Tom must have missed the bus.
 * I'm almost sure that Tom missed the bus.
@@ -235,23 +235,23 @@ Tom must have missed the bus.
 - It was necessary for Tom to catch the bus.
 - Tom may miss the bus.
 > Burada must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.
-= Tom otobüsü kaçırmış olmalı.
+= Tom otobüsü kaçırmış olmalı. → Tom’un otobüsü kaçırdığından neredeyse eminim.
 
 You had better see a doctor.
 * I strongly advise you to see a doctor.
 - You are feeling better after seeing a doctor.
 - You used to see a doctor more often.
 - You would prefer to see a doctor.
-> had better = güçlü tavsiye. "daha iyi" anlamıyla ilgisi yoktur.
-= Bir doktora görünsen iyi olur.
+> “Had better” güçlü bir tavsiye verir. “Would prefer” ise tercih bildirir.
+= Bir doktora görünsen iyi olur. → Bir doktora görünmeni önemle tavsiye ederim.
 
 It is possible that she forgot about the meeting.
 * She may have forgotten about the meeting.
 - She must have forgotten about the meeting.
 - She can't have forgotten about the meeting.
 - She should have forgotten about the meeting.
-> possible = may / might / could have + V3.
-= Toplantıyı unutmuş olabilir.
+> Geçmişe dair olasılık için may / might / could have + V3 kullanılır.
+= Toplantıyı unutmuş olması mümkün. → Toplantıyı unutmuş olabilir.
 
 The test was too difficult for me to finish.
 * The test was so difficult that I couldn't finish it.
@@ -259,15 +259,15 @@ The test was too difficult for me to finish.
 - The test was not difficult enough for me.
 - I finished the test although it was difficult.
 > too + sıfat + to V1 = so + sıfat + that + can't/couldn't.
-= Sınav benim için bitiremeyeceğim kadar zordu.
+= Sınav benim için bitiremeyeceğim kadar zordu. → Sınav o kadar zordu ki bitiremedim.
 
 I haven't seen Ali for two years.
 * The last time I saw Ali was two years ago.
 - I saw Ali regularly for two years.
 - Ali and I first met two years ago.
 - It took me two years to find Ali.
-> "haven't ... for" = "the last time ... ago".
-= Ali'yi iki yıldır görmedim.
+> Son görüşmeden bu yana geçen süre iki yıl. “The last time” ile o görüşmenin zamanını belirtiriz.
+= Ali'yi iki yıldır görmedim. → Ali’yi en son iki yıl önce gördüm.
 
 She regrets not accepting the job offer.
 * She wishes she had accepted the job offer.
@@ -275,7 +275,7 @@ She regrets not accepting the job offer.
 - She will accept the job offer if they repeat it.
 - She accepted the job offer, but now she regrets it.
 > Geçmiş pişmanlık: wish + past perfect. "not accepting" olduğuna dikkat: işi kabul etmedi.
-= İş teklifini kabul etmediğine pişman.
+= İş teklifini kabul etmediğine pişman. → “Keşke iş teklifini kabul etseydim” diye düşünüyor.
 
 No other student in the class is as hardworking as Elif.
 * Elif is the most hardworking student in the class.
@@ -283,7 +283,7 @@ No other student in the class is as hardworking as Elif.
 - Some students in the class are more hardworking than Elif.
 - All the students in the class are as hardworking as Elif.
 > No other ... as ... as = en üstünlük (the most).
-= Sınıfta başka hiçbir öğrenci Elif kadar çalışkan değil.
+= Sınıfta başka hiçbir öğrenci Elif kadar çalışkan değil. → Elif sınıfın en çalışkan öğrencisidir.
 
 Students are not allowed to use their phones during the exam.
 * Students mustn't use their phones during the exam.
@@ -291,7 +291,7 @@ Students are not allowed to use their phones during the exam.
 - Students needn't use their phones during the exam.
 - Students might not use their phones during the exam.
 > not allowed = yasak = mustn't.
-= Öğrencilerin sınav sırasında telefon kullanmasına izin verilmez.
+= Öğrencilerin sınav sırasında telefon kullanmasına izin verilmez. → Öğrencilerin sınav sırasında telefon kullanması yasaktır.
 
 ## yapilar | If, passive, relative ve diğer yapılar
 If I ____ you, I would accept the offer.
@@ -313,9 +313,9 @@ If she had left home earlier, she ____ the train.
 If water ____ to 100 °C at sea level, it boils.
 * is heated
 - will be heated
-- has heated
+- would heat
 - would be heated
-> Type 0 (genel doğru): iki taraf da present. Su ısıtılır, bu yüzden passive.
+> Bu genel kuralda iki taraf da present simple. Tekil “water” için edilgen yapı “is heated” olur.
 = Su deniz seviyesinde 100 °C'ye ısıtılırsa kaynar.
 
 I wish I ____ more time to read, but I work every day.
@@ -355,7 +355,7 @@ My hometown, ____ is famous for its castle, attracts many tourists.
 - that
 - where
 - who
-> Virgüllü (ek bilgi) cümlede "that" kullanılmaz. Hemen fiil geldiği için "where" de olmaz.
+> Virgüller arasındaki ek bilgide “that” kullanılmaz. “Is famous” için bir özne gerekir. “Which” bu görevi üstlenir.
 = Kalesiyle ünlü olan memleketim çok sayıda turist çeker.
 
 This is the café ____ we first met.
@@ -396,14 +396,14 @@ People say that he is very rich.
 - People told him to be very rich.
 - He was said to have been very rich.
 > People say that he is... = He is said to be... Zaman aynı kalır; "was said to have been" geçmişi anlatır.
-= İnsanlar onun çok zengin olduğunu söylüyor.
+= İnsanlar onun çok zengin olduğunu söylüyor. → Onun çok zengin olduğu söyleniyor.
 
 ____ in a small village, he wasn't used to the noise of the city.
 * Having grown up
 - Grow up
 - To grow up
 - He grew up
-> Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).
+> Büyüme daha önce gerçekleşti. İki eylemin öznesi de aynı kişi olduğu için “Having grown up” kullanılabilir.
 = Küçük bir köyde büyüdüğü için şehrin gürültüsüne alışık değildi.
 
 ## bosluk1 | Boşluk doldurma 1: Uyku
@@ -502,10 +502,10 @@ Son yıllarda şehir bahçeleri birçok büyük şehirde popüler oldu. Apartman
 @son
 (1)
 * have become
-- became
+- has become
 - had become
-- are become
-> "In recent years" → present perfect.
+- will become
+> Geçmişten bugüne uzanan değişim için present perfect uygun. “Urban gardens” çoğul olduğu için “have” gerekir.
 = have become popular = popüler oldu
 
 (2)
@@ -513,7 +513,7 @@ Son yıllarda şehir bahçeleri birçok büyük şehirde popüler oldu. Apartman
 - always
 - already
 - yet
-> Bahçeleri olmadığı için ortak alan kullanıyorlar: rarely (nadiren).
+> Kendi bahçelerinin nadiren olması ortak arazi kullanmalarını açıklıyor.
 = rarely = nadiren
 
 (3)
@@ -537,7 +537,7 @@ Son yıllarda şehir bahçeleri birçok büyük şehirde popüler oldu. Apartman
 - providing
 - provided
 - provides
-> do more than + V1: yapmaktan fazlasını yapmak.
+> “Do more than” ifadesinde “do”nun anlattığı işi burada yalın fiille belirtiriz.
 = do more than provide = sağlamaktan fazlasını yapmak
 
 (6)
@@ -639,10 +639,10 @@ He apologised ____ being late.
 
 The teacher asked us to hand ____ our essays by Friday.
 * in
-- up
+- away
 - down
-- off
-> hand in: teslim etmek.
+- apart
+> Ödevi değerlendirilmek üzere teslim etmek için “hand in” kullanılır.
 = Öğretmen kompozisyonlarımızı cumaya kadar teslim etmemizi istedi.
 
 Our town depends ____ tourism.
@@ -666,8 +666,8 @@ I'll call you ____ to let you know I'm safe.
 * as soon as I arrive at the hotel
 - as soon as I will arrive at the hotel
 - when I arrived at the hotel
-- until I arrive at the hotel
-> Zaman cümleciğinde "will" gelmez: as soon as I arrive.
+- since I arrive at the hotel
+> Burada “as soon as” ile gelecekteki bir an anlatılıyor. Bu yüzden “as soon as I arrive” kullanılır.
 = Güvende olduğumu haber vermek için seni ... arayacağım. → otele varır varmaz
 
 The film was so boring ____.
@@ -681,9 +681,9 @@ The film was so boring ____.
 ____, he managed to finish the marathon.
 * Despite the pain in his knee
 - Although the pain in his knee
-- Because his knee was hurting
+- Because of his knee was hurting
 - However his knee was painful
-> Zıtlık + isim grubu: despite.
+> Ağrıya rağmen yarışı bitiriyor. “Despite” isim grubuyla kullanılır. “Because of” sonrasında tam cümle gelmez.
 = ... maratonu bitirmeyi başardı. → Dizindeki ağrıya rağmen
 
 Not only does she speak three languages, ____.
@@ -821,7 +821,7 @@ A: Shall we eat out tonight? // B: ____ // A: Fine. Then I'll cook and you can d
 @son
 @ceviri
 (1) Bir ekmek kızartma makinesi bozulunca çoğu insan onu atıp yenisini alır. Tamir ettirmek çoğu zaman yenisini almaktan pahalıdır ve birçok dükkân artık hiç tamir yapmıyor. Ancak 2009'da Martine Postma adlı Hollandalı bir gazeteci bu konuda bir şey yapmaya karar verdi. Amsterdam'da, gönüllülerin ziyaretçilere bozuk eşyalarını ücretsiz tamir etmede yardım ettiği bir etkinlik düzenledi. Adını "tamir kafesi" koydu. Bugün dünyada binlerce benzer etkinlik var.
-(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Eli alet tutan gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.
+(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Alet kullanmayı iyi bilen gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.
 (3) Her şey kurtarılamaz. Bazı modern ürünler yapıştırılmıştır, bu yüzden kırılmadan açılamaz. Yedek parça bulmak zor ya da şaşırtıcı derecede pahalı olabilir. Hatırı sayılır miktarda eşya kafeden geldiği gibi ayrılır. Yine de çok az ziyaretçi eve hayal kırıklığıyla döner, çünkü en azından eşyanın neden bozulduğunu öğrenmişlerdir.
 (4) Destekçiler, en büyük faydanın insanların tasarruf ettiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerilerinin değeri bir zamanlar bilinmeyen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.
 (5) Eleştirenler, bu tür etkinliklerin elektronik atık sorununu çözemeyecek kadar küçük olduğuna dikkat çeker. Bu muhtemelen doğru. Gerçek değişim, şirketlerin daha uzun ömürlü ve sıradan bir tornavidayla açılabilen ürünler tasarlamasını gerektirecek. Yine de daha çok insan tamirin mümkün olduğunu keşfettikçe tam da bunu talep etmeye başlayabilir.
@@ -840,7 +840,7 @@ According to paragraph 1, why do people usually replace broken things?
 - Repair shops do poor work.
 - Volunteers charge too much.
 > "Repairing it often costs more than replacing it."
-= 1. paragrafa göre insanlar bozuk eşyaları neden genellikle yeniler? → Çoğu zaman tamirden ucuzdur.
+= 1. paragrafa göre insanlar bozuk eşyaları neden genellikle yenileriyle değiştirir? → Yenisini almak çoğu zaman tamir ettirmekten daha ucuzdur.
 
 What is expected of the visitors?
 * To take part in the repair as much as they can
@@ -864,7 +864,7 @@ Why are few visitors disappointed when an object cannot be repaired?
 - They receive a new object instead.
 - The volunteers promise to try again.
 > "they have at least learned why the object failed."
-= Bir eşya tamir edilemediğinde neden az ziyaretçi hayal kırıklığına uğrar? → Eşyanın nesi olduğunu anlarlar.
+= Bir eşya tamir edilemediğinde neden çok az ziyaretçi hayal kırıklığına uğrar? → Eşyanın neden bozulduğunu anlarlar.
 
 It can be inferred from paragraph 4 that retired engineers and tailors ____.
 * feel that their knowledge is now valued
@@ -887,7 +887,7 @@ The word "that" at the end of the text refers to ____.
 Honey bees are among the most useful insects in the world, (1) ____ not because of the honey they make. When a bee (2) ____ a flower to collect food, it carries pollen from one plant to (3) ____. Without this service, many fruits and vegetables (4) ____ disappear from our tables. In the last few decades, farmers in many countries (5) ____ that they are losing more and more of their bees. There is no single reason (6) ____ this. Chemicals used in farming, the loss of wild flowers and a small parasite all play a (7) ____. Some farmers now have to (8) ____ bees from companies which transport them from field to field in lorries. Ordinary people can help, too. Even a few pots of flowers on a balcony can (9) ____ a difference, especially if the flowers bloom (10) ____ different times of the year.
 @son
 @ceviri
-Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeği ziyaret ettiğinde bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkede çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit, hepsi rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa.
+Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeğe konduğunda bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkedeki çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit bu kayıplarda rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa.
 @son
 (1)
 * but
@@ -909,8 +909,8 @@ Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüz�
 * another
 - other
 - each other
-- every other
-> from one plant to another: birinden ötekine. "other" tek başına kullanılmaz.
+- every
+> “From one plant to another” bir bitkiden diğerine demektir. “Another” burada başka bir tekil bitkinin yerini tutar.
 = from one plant to another = bir bitkiden diğerine
 
 (4)
@@ -918,14 +918,14 @@ Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüz�
 - must
 - had to
 - need
-> Without ... = if we didn't have ...: would + V1.
+> Arıların bu işi yapmadığı varsayımsal durumda ne olacağını “would + V1” ile anlatıyoruz.
 = would disappear = kaybolurdu
 
 (5)
 * have noticed
 - notice
 - had noticed
-- were noticing
+- was noticing
 > "In the last few decades" → present perfect.
 = have noticed = fark ettiler
 
@@ -1220,7 +1220,7 @@ In paragraph 1, the writer suggests that the five-day week ____.
 - is the most natural way of working
 - will disappear in a few years
 > "In fact, it is a fairly recent invention."
-= 1. paragrafta yazar beş günlük hafta hakkında ne düşündürüyor? → İnsanların sandığı kadar eski değil.
+= Yazar 1. paragrafta beş günlük çalışma haftası hakkında ne ima ediyor? → İnsanların sandığı kadar eski olmadığını.
 
 During the experiment, employees generally ____.
 * worked fewer hours for the same pay
@@ -1275,9 +1275,9 @@ What do supporters of the idea mainly believe?
 Host: Welcome back to City Voices. My guest today is Laura Bennett, who gave up a career in law to bake bread. Laura, was baking always your dream?
 Laura: Not at all. As a child, I wanted to be a vet. I only started baking at university, because the bread in our student kitchen was awful.
 Host: So why did you leave your job as a lawyer?
-Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.
+Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I rarely saw the results of my work right away. A case could take four years. With bread, you know by lunchtime whether you have done a good job.
 Host: How did your family react?
-Laura: My mother was surprisingly calm. My father didn't speak to me about it for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!
+Laura: My mother was surprisingly calm. My father was upset and wouldn’t discuss it with me for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!
 Host: What was the hardest part of the first year?
 Laura: Everyone warns you about getting up at three in the morning, but I got used to that quickly. What really surprised me was the paperwork. I thought I had left that behind. Luckily, my legal training helped, so I didn't have to pay anyone to do it.
 Host: And you deliver your bread by bicycle?
@@ -1291,9 +1291,9 @@ Laura: My accountant says so! But I think people who understand bread buy better
 Sunucu: City Voices'a yeniden hoş geldiniz. Bugünkü konuğum, ekmek yapmak için hukuk kariyerini bırakan Laura Bennett. Laura, fırıncılık hep hayalin miydi?
 Laura: Hiç de değil. Çocukken veteriner olmak istiyordum. Fırıncılığa ancak üniversitede başladım, çünkü öğrenci mutfağımızdaki ekmek berbattı.
 Sunucu: Peki avukatlığı neden bıraktın?
-Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.
+Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonuçlarını hemen görebildiğim durumların çok az olmasıydı. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.
 Sunucu: Ailen nasıl tepki verdi?
-Laura: Annem şaşırtıcı derecede sakindi. Babam haftalarca bu konuda benimle konuşmadı. Eğitimimin parasını o ödemişti, anlarsın. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!
+Laura: Annem şaşırtıcı derecede sakindi. Babam üzüldü ve haftalarca benimle bu konuyu konuşmak istemedi. Ne de olsa eğitim masraflarımı o karşılamıştı. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!
 Sunucu: İlk yılın en zor kısmı neydi?
 Laura: Herkes seni sabahın üçünde kalkmak konusunda uyarır ama ben buna çabuk alıştım. Beni asıl şaşırtan evrak işiydi. Onu geride bıraktığımı sanıyordum. Neyse ki hukuk eğitimim işe yaradı, böylece bunu yapması için kimseye para ödemek zorunda kalmadım.
 Sunucu: Ekmeklerini de bisikletle mi dağıtıyorsun?
@@ -1347,7 +1347,7 @@ What would Laura like to do next?
 
 ## d2-l2 | Deneme 2 · Listening · Part B: Belgesel
 @dinle
-Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance comes out of the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.
+Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance projects from the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.
 Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.
 Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the rock around the storage rooms stays frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.
 Narrator: The vault opened in 2008. Today it holds more than one million samples from almost every country. The seeds do not belong to Norway, however. Each box remains the property of the country or organisation that sent it, and no one else is allowed to open it.
@@ -1355,7 +1355,7 @@ Narrator: Many people expected that the vault would not be needed for a very lon
 Narrator: The vault itself has had problems, too. In 2016, unusually warm weather caused water to run into the entrance tunnel. No seeds were damaged, but engineers rebuilt the tunnel to make it waterproof. It was a useful reminder: even one of the safest places on earth is not completely safe from a changing climate.
 @son
 @ceviri
-Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacından dar bir beton giriş çıkar. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.
+Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacında dışarı doğru uzanan dar, beton bir giriş var. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.
 Anlatıcı: Dünyada birçok tohum bankası var. Bilim insanları hastalığa ya da kurak havaya dayanan bitkiler geliştirebilsin diye örnekler saklarlar. Ama bu bankaların birçoğu risk altında. Bazıları savaşta, bazıları sel ya da yangında yok oldu; kimi zaman neden, bozulan bir dondurucu kadar basit. Svalbard bir yedek olarak kuruldu. Bir tohum bankası koleksiyonunu kaybederse kendi örneklerini geri isteyebilir.
 Anlatıcı: Neden burası? Ada çoğu çatışmadan uzak ve depo deniz seviyesinin epey üstünde. Hepsinden önemlisi, depo odalarının çevresindeki kaya bütün yıl donmuş kalıyor. Tohumlar elektrikli soğutmayla eksi on sekiz derecede tutulur, ama elektrik kesilse kaya onları uzun süre soğuk tutar.
 Anlatıcı: Depo 2008'de açıldı. Bugün hemen her ülkeden bir milyondan fazla örnek barındırıyor. Ancak tohumlar Norveç'in değil. Her kutu, onu gönderen ülkenin ya da kuruluşun malı olarak kalır ve başka kimsenin açmasına izin verilmez.
@@ -1429,7 +1429,7 @@ Reviewer: So, if you want something that the whole family can enjoy on a Sunday 
 @ceviri
 Eleştirmen: İyi akşamlar, Screen Time'a hoş geldiniz. Bu hafta iki yeni dizi başladı ve birbirlerinden daha farklı olamazlardı. The Last Ferry ile başlayalım; küçük bir İskoç adasında geçen bir gizem. Fırtınalı bir gecede, içinde kimse olmayan bir feribot gelir. Sıradan bir hayalet hikâyesi gibi duruyor ama değil. Yazar Helen Marsh, fikri bazı sitelerin iddia ettiği gibi bir rüyadan değil, tatilde okuduğu bir gazete haberinden aldığını söylüyor.
 Eleştirmen: Hikâye yavaş ilerliyor ve ilk iki bölümde sabırlı olmanız gerekecek. Ama ondan sonra izlemeyi bir türlü bırakamadım. Onu özel yapan şey sesi: rüzgâr, dalgalar, uzun sessizlikler. Mümkünse iyi bir kulaklıkla izleyin. Tek zayıf yanı sonu, çünkü fazla açıklıyor. Biraz gizem kalmasını tercih ederdim.
-Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Şakalar hızlı geliyor ve her bölüm yalnızca yirmi beş dakika.
+Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Espriler peş peşe geliyor ve her bölüm yalnızca yirmi beş dakika.
 Eleştirmen: Eleştirmenler hikâyenin pek özgün olmadığından yakındı ve haklılar: öfkeli aşçıları hepimiz daha önce gördük. Ama aile gerçek gibi, muhtemelen oyuncuların üçü gerçekten kardeş olduğu için. Çocuklarım bayıldı, annem de öyle; bu neredeyse hiç olmaz.
 Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi seçin.
 @son

@@ -5,7 +5,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 ## Writing
 
 - 5 dakika plan, 38 dakika yazı, 7 dakika kontrol. En az 250 kelime.
-- Giriş, 2 gelişme, karşı görüş, sonuç. Her gelişmede bir neden ve bir örnek.
+- Görüş yazısında iki gerekçe ve karşı görüşü ele al. Neden–sonuç yazısında sorunun istediği nedenlere veya sonuçlara odaklan.
 - Aşağıdaki kalıplardan 8 tanesini ezbere bil, aralarını kendi cümlelerinle doldur.
 
 | İngilizce | Türkçe | Örnek ya da taktik |
@@ -29,7 +29,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **On the other hand, ...** | Öte yandan ... | On the other hand, living alone can be difficult.<br>Öte yandan yalnız yaşamak zor olabilir. |
 | **Some people think that ... However, ...** | Bazı insanlar ... düşünüyor. Ancak ... | Some people think that exams are unfair. However, they are necessary.<br>Bazı insanlar sınavların adil olmadığını düşünüyor. Ancak sınavlar gerekli. |
 | **It is true that ..., but ...** | ... doğru, ama ... | It is true that cars are fast, but they cause pollution.<br>Arabaların hızlı olduğu doğru, ama kirliliğe yol açıyorlar. |
-| **allow somebody to do something** | birinin bir şey yapmasını sağlamak | The internet allows us to work from home.<br>İnternet evden çalışmamızı sağlıyor. |
+| **allow somebody to do something** | birinin bir şey yapmasına izin vermek veya olanak sağlamak | The internet allows us to work from home.<br>İnternet evden çalışmamızı sağlıyor. |
 | **It is important to ...** | ... önemlidir | It is important to sleep well before an exam.<br>Sınavdan önce iyi uyumak önemlidir. |
 | **instead of + Ving** | -mek yerine | We should walk instead of driving.<br>Araba kullanmak yerine yürümeliyiz. |
 | **In order to solve this problem, ...** | Bu sorunu çözmek için ... | In order to solve this problem, the government should build parks.<br>Bu sorunu çözmek için hükümet park yapmalı. |
@@ -63,7 +63,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **no longer** | artık ... değil | She no longer lives here.<br>Artık burada yaşamıyor. |
 | **must have + V3** | -miş olmalı | You must have left your keys at home.<br>Anahtarlarını evde bırakmış olmalısın. |
 | **can't have + V3** | -miş olamaz | He can't have finished already.<br>Şimdiden bitirmiş olamaz. |
-| **should have + V3** | -meliydi (yapmadı) | You should have told me.<br>Bana söylemeliydin. |
+| **should have + V3** | -meliydi (burada geçmişe yönelik eleştiri) | You should have told me.<br>Bana söylemeliydin. |
 | **needn't have + V3** | gerek yoktu (ama yaptı) | You needn't have cooked.<br>Yemek yapmana gerek yoktu. |
 | **had better + V1** | -se iyi olur | We had better take a taxi.<br>Taksiye binsek iyi olur. |
 | **would rather + V1** | -meyi tercih etmek | I'd rather stay at home.<br>Evde kalmayı tercih ederim. |
@@ -81,7 +81,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 ## Reading
 
 - Örnek sınavda 3 metin, 20 soru. Hedefin 40 dakika, metin başına 13.
-- Önce soruları oku, sonra metni. Doğru şık aynı şeyi başka kelimelerle söyler.
+- Başlığa ve paragraf girişlerine göz at. Soruları okuduktan sonra metni ayrıntılı oku. Doğru şık aynı şeyi başka kelimelerle söyler.
 - all, only, always, never geçen şıktan şüphelen.
 
 | İngilizce | Türkçe | Örnek ya da taktik |
@@ -129,7 +129,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **be best known for** | en çok ... ile tanınmak | She is best known for her comedies.<br>En çok komedileriyle tanınıyor. |
 | **Actually, ...** | Aslında ... (önceki bilgiyi düzeltebilir) | People think I'm shy. Actually, I love parties.<br>İnsanlar utangaç olduğumu sanıyor. Aslında partileri çok severim. |
 | **Not at all.** | Hiç de değil. | Was it difficult? Not at all.<br>Zor muydu? Hiç de değil. |
-| **at first** | ilk başta (sonra değişti) | At first I hated the job.<br>İlk başta işten nefret ettim. |
+| **at first** | ilk başta (sonrasında ne değiştiğine bak) | At first I hated the job.<br>İlk başta işten nefret ettim. |
 | **in the end** | sonunda | In the end, we took the train.<br>Sonunda trene bindik. |
 | **above all** | hepsinden önemlisi | Above all, be honest.<br>Hepsinden önemlisi, dürüst ol. |
 | **I'd like to ... instead** | onun yerine ... isterim | I don't want coffee. I'd like to have tea instead.<br>Kahve istemiyorum. Onun yerine çay içmek isterim. |

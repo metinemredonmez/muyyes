@@ -24,7 +24,7 @@ Bir konu seç:
 <details>
 <summary>Metnin Türkçesi (önce kendin oku)</summary>
 
-Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeği ziyaret ettiğinde bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkede çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit, hepsi rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa.
+Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeğe konduğunda bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkedeki çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit bu kayıplarda rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa.
 
 </details>
 
@@ -32,11 +32,11 @@ Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüz�
 
 **2.** A) visits · B) visited · C) will visit · D) is visited
 
-**3.** A) another · B) other · C) every other · D) each other
+**3.** A) another · B) other · C) every · D) each other
 
 **4.** A) would · B) had to · C) must · D) need
 
-**5.** A) notice · B) were noticing · C) have noticed · D) had noticed
+**5.** A) notice · B) was noticing · C) have noticed · D) had noticed
 
 **6.** A) for · B) with · C) in · D) to
 
@@ -53,8 +53,8 @@ Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüz�
 
 1. **B** · "Yararlılar ama nedeni bal değil": zıtlık.<br>*Türkçesi:* but not because of ... = ama ... yüzünden değil
 2. **A** · Genel doğru ve "when" ile başlayan zaman cümleciği: present simple.<br>*Türkçesi:* visit a flower = bir çiçeğe konmak
-3. **A** · from one plant to another: birinden ötekine. "other" tek başına kullanılmaz.<br>*Türkçesi:* from one plant to another = bir bitkiden diğerine
-4. **A** · Without ... = if we didn't have ...: would + V1.<br>*Türkçesi:* would disappear = kaybolurdu
+3. **A** · “From one plant to another” bir bitkiden diğerine demektir. “Another” burada başka bir tekil bitkinin yerini tutar.<br>*Türkçesi:* from one plant to another = bir bitkiden diğerine
+4. **A** · Arıların bu işi yapmadığı varsayımsal durumda ne olacağını “would + V1” ile anlatıyoruz.<br>*Türkçesi:* would disappear = kaybolurdu
 5. **C** · "In the last few decades" → present perfect.<br>*Türkçesi:* have noticed = fark ettiler
 6. **A** · reason for: -in nedeni.<br>*Türkçesi:* a reason for = bir şeyin nedeni
 7. **C** · play a part / role in: rol oynamak.<br>*Türkçesi:* play a part = rol oynamak
@@ -433,7 +433,7 @@ D) Work should not be judged by hours alone.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-14. **B** · "In fact, it is a fairly recent invention."<br>*Türkçesi:* 1. paragrafta yazar beş günlük hafta hakkında ne düşündürüyor? → İnsanların sandığı kadar eski değil.
+14. **B** · "In fact, it is a fairly recent invention."<br>*Türkçesi:* Yazar 1. paragrafta beş günlük çalışma haftası hakkında ne ima ediyor? → İnsanların sandığı kadar eski olmadığını.
 15. **D** · "worked fewer hours but received their full salary."<br>*Türkçesi:* Deneme sırasında çalışanlar genel olarak ne yaptı? → Aynı ücretle daha az saat çalıştı.
 16. **B** · Gelir "stayed about the same": yaklaşık aynı kaldı, çok artmadı.<br>*Türkçesi:* Hangisi denemenin sonucu olarak BİLDİRİLMEMİŞTİR? → Şirketler çok daha fazla para kazandı.
 17. **D** · "They looked for wasted time."<br>*Türkçesi:* 4. paragrafa göre şirketler zamanı esas olarak nasıl kazandı? → Gereksiz işleri azaltarak
@@ -498,11 +498,11 @@ Laura: Not at all. As a child, I wanted to be a vet. I only started baking at un
 
 Host: So why did you leave your job as a lawyer?<br>*Sunucu: Peki avukatlığı neden bıraktın?*
 
-Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.<br>*Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.*
+Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I rarely saw the results of my work right away. A case could take four years. With bread, you know by lunchtime whether you have done a good job.<br>*Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonuçlarını hemen görebildiğim durumların çok az olmasıydı. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.*
 
 Host: How did your family react?<br>*Sunucu: Ailen nasıl tepki verdi?*
 
-Laura: My mother was surprisingly calm. My father didn't speak to me about it for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!<br>*Laura: Annem şaşırtıcı derecede sakindi. Babam haftalarca bu konuda benimle konuşmadı. Eğitimimin parasını o ödemişti, anlarsın. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!*
+Laura: My mother was surprisingly calm. My father was upset and wouldn’t discuss it with me for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!<br>*Laura: Annem şaşırtıcı derecede sakindi. Babam üzüldü ve haftalarca benimle bu konuyu konuşmak istemedi. Ne de olsa eğitim masraflarımı o karşılamıştı. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!*
 
 Host: What was the hardest part of the first year?<br>*Sunucu: İlk yılın en zor kısmı neydi?*
 
@@ -591,7 +591,7 @@ C) stopped the electric cooling
 <details>
 <summary>Dinleme metni (çözdükten sonra aç)</summary>
 
-Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance comes out of the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.<br>*Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacından dar bir beton giriş çıkar. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.*
+Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance projects from the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.<br>*Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacında dışarı doğru uzanan dar, beton bir giriş var. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.*
 
 Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.<br>*Anlatıcı: Dünyada birçok tohum bankası var. Bilim insanları hastalığa ya da kurak havaya dayanan bitkiler geliştirebilsin diye örnekler saklarlar. Ama bu bankaların birçoğu risk altında. Bazıları savaşta, bazıları sel ya da yangında yok oldu; kimi zaman neden, bozulan bir dondurucu kadar basit. Svalbard bir yedek olarak kuruldu. Bir tohum bankası koleksiyonunu kaybederse kendi örneklerini geri isteyebilir.*
 
@@ -668,7 +668,7 @@ Reviewer: Good evening and welcome to Screen Time. Two new series started this w
 
 Reviewer: The story moves slowly, and you will have to be patient during the first two episodes. After that, though, I simply couldn't stop watching. What makes it special is the sound: the wind, the waves, the long silences. Watch it with good headphones if you can. The only weak point is the ending, which explains too much. I would have preferred a bit of mystery.<br>*Eleştirmen: Hikâye yavaş ilerliyor ve ilk iki bölümde sabırlı olmanız gerekecek. Ama ondan sonra izlemeyi bir türlü bırakamadım. Onu özel yapan şey sesi: rüzgâr, dalgalar, uzun sessizlikler. Mümkünse iyi bir kulaklıkla izleyin. Tek zayıf yanı sonu, çünkü fazla açıklıyor. Biraz gizem kalmasını tercih ederdim.*
 
-Reviewer: Next, Table for Nine, a comedy about a family who run a restaurant together. The star is Marco Bellini. You probably know him as the serious detective in City of Rain, so it's a surprise to find out how funny he can be. The jokes come quickly, and each episode is only twenty-five minutes long.<br>*Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Şakalar hızlı geliyor ve her bölüm yalnızca yirmi beş dakika.*
+Reviewer: Next, Table for Nine, a comedy about a family who run a restaurant together. The star is Marco Bellini. You probably know him as the serious detective in City of Rain, so it's a surprise to find out how funny he can be. The jokes come quickly, and each episode is only twenty-five minutes long.<br>*Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Espriler peş peşe geliyor ve her bölüm yalnızca yirmi beş dakika.*
 
 Reviewer: Critics have complained that the story is not very original, and they're right: we've all seen angry chefs before. But the family feels real, probably because three of the actors are actually brothers and sisters. My children loved it, and so did my mother, which hardly ever happens.<br>*Eleştirmen: Eleştirmenler hikâyenin pek özgün olmadığından yakındı ve haklılar: öfkeli aşçıları hepimiz daha önce gördük. Ama aile gerçek gibi, muhtemelen oyuncuların üçü gerçekten kardeş olduğu için. Çocuklarım bayıldı, annem de öyle; bu neredeyse hiç olmaz.*
 

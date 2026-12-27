@@ -5,7 +5,7 @@ const DESTELER = [
   "baslik": "Writing",
   "taktik": [
    "5 dakika plan, 38 dakika yazı, 7 dakika kontrol. En az 250 kelime.",
-   "Giriş, 2 gelişme, karşı görüş, sonuç. Her gelişmede bir neden ve bir örnek.",
+   "Görüş yazısında iki gerekçe ve karşı görüşü ele al. Neden–sonuç yazısında sorunun istediği nedenlere veya sonuçlara odaklan.",
    "Aşağıdaki kalıplardan 8 tanesini ezbere bil, aralarını kendi cümlelerinle doldur."
   ],
   "kartlar": [
@@ -125,7 +125,7 @@ const DESTELER = [
    ],
    [
     "allow somebody to do something",
-    "birinin bir şey yapmasını sağlamak",
+    "birinin bir şey yapmasına izin vermek veya olanak sağlamak",
     "The internet allows us to work from home.",
     "İnternet evden çalışmamızı sağlıyor."
    ],
@@ -286,7 +286,7 @@ const DESTELER = [
    ],
    [
     "should have + V3",
-    "-meliydi (yapmadı)",
+    "-meliydi (burada geçmişe yönelik eleştiri)",
     "You should have told me.",
     "Bana söylemeliydin."
    ],
@@ -375,7 +375,7 @@ const DESTELER = [
   "baslik": "Reading",
   "taktik": [
    "Örnek sınavda 3 metin, 20 soru. Hedefin 40 dakika, metin başına 13.",
-   "Önce soruları oku, sonra metni. Doğru şık aynı şeyi başka kelimelerle söyler.",
+   "Başlığa ve paragraf girişlerine göz at. Soruları okuduktan sonra metni ayrıntılı oku. Doğru şık aynı şeyi başka kelimelerle söyler.",
    "all, only, always, never geçen şıktan şüphelen."
   ],
   "kartlar": [
@@ -596,7 +596,7 @@ const DESTELER = [
    ],
    [
     "at first",
-    "ilk başta (sonra değişti)",
+    "ilk başta (sonrasında ne değiştiğine bak)",
     "At first I hated the job.",
     "İlk başta işten nefret ettim."
    ],

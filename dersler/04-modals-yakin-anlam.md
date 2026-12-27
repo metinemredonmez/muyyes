@@ -9,12 +9,14 @@
 | Kesin tahmin (+) | must be | must have + V3 |
 | Kesin tahmin (−) | can't be | can't have + V3 |
 | Olasılık | may / might / could be | may / might / could have + V3 |
-| Tavsiye, pişmanlık | should, had better | should have + V3 (yapmadım) |
+| Tavsiye, pişmanlık | should, had better | should have + V3 (pişmanlık anlamında) |
 | Zorunluluk | must, have to | had to |
 | Gerek yok | don't have to, needn't | didn't have to; needn't have + V3 (boşuna yaptım) |
 | Yasak | mustn't, can't | wasn't allowed to |
 
 **must have gone** "gitmek zorundaydı" demek değildir, "gitmiş olmalı" demektir. Zorunluluk için **had to go** kullanılır.
+
+**should have + V3** bağlama göre beklenti de bildirir. “The train should have arrived by now.” (Trenin şimdiye kadar varmış olması bekleniyor.) Bu cümleden trenin varıp varmadığını kesin olarak öğrenemeyiz.
 
 ## Yakın anlam sorusu nasıl çözülür
 
@@ -134,24 +136,26 @@ D) Students don't have to use their phones during the exam.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **A** · Olumsuz kesin tahmin "mustn't" değil "can't" ile yapılır.<br>*Türkçesi:* Işıklar kapalı ve kapıya kimse bakmıyor, yani evde olamazlar.
+1. **A** · Bu soruda konuşmacı kanıtlardan olumsuz bir sonuç çıkarıyor. Bu anlamı “can’t be” verir.<br>*Türkçesi:* Işıklar kapalı ve kapıya kimse bakmıyor, yani evde olamazlar.
 2. **D** · don't have to = gerek yok. mustn't = yasak. En sık karıştırılan ikili budur.<br>*Türkçesi:* Yiyecek getirmek zorunda değilsin ama istersen getirebilirsin.
-3. **B** · should have + V3: yapmalıydım ama yapmadım (pişmanlık).<br>*Türkçesi:* Sınavda kaldım. Daha çok çalışmalıydım.
-4. **C** · needn't have + V3: gereksizdi ama yapıldı.<br>*Türkçesi:* Beni beklemene gerek yoktu (ama bekledin).
-5. **D** · Burada must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.<br>*Türkçesi:* Tom otobüsü kaçırmış olmalı.
-6. **A** · had better = güçlü tavsiye. "daha iyi" anlamıyla ilgisi yoktur.<br>*Türkçesi:* Bir doktora görünsen iyi olur.
-7. **D** · possible = may / might / could have + V3.<br>*Türkçesi:* Toplantıyı unutmuş olabilir.
-8. **A** · too + sıfat + to V1 = so + sıfat + that + can't/couldn't.<br>*Türkçesi:* Sınav benim için bitiremeyeceğim kadar zordu.
-9. **B** · "haven't ... for" = "the last time ... ago".<br>*Türkçesi:* Ali'yi iki yıldır görmedim.
-10. **B** · Geçmiş pişmanlık: wish + past perfect. "not accepting" olduğuna dikkat: işi kabul etmedi.<br>*Türkçesi:* İş teklifini kabul etmediğine pişman.
-11. **D** · No other ... as ... as = en üstünlük (the most).<br>*Türkçesi:* Sınıfta başka hiçbir öğrenci Elif kadar çalışkan değil.
-12. **B** · not allowed = yasak = mustn't.<br>*Türkçesi:* Öğrencilerin sınav sırasında telefon kullanmasına izin verilmez.
+3. **B** · Burada should have + V3 pişmanlık anlatır. Konuşan kişi yeterince çalışmamış.<br>*Türkçesi:* Sınavda kaldım. Daha çok çalışmalıydım.
+4. **C** · needn't have + V3: gereksizdi ama yapıldı.<br>*Türkçesi:* Beni beklemene gerek yoktu (ama bekledin). → Beni beklemen gerekmiyordu ama bekledin.
+5. **D** · Burada must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.<br>*Türkçesi:* Tom otobüsü kaçırmış olmalı. → Tom’un otobüsü kaçırdığından neredeyse eminim.
+6. **A** · “Had better” güçlü bir tavsiye verir. “Would prefer” ise tercih bildirir.<br>*Türkçesi:* Bir doktora görünsen iyi olur. → Bir doktora görünmeni önemle tavsiye ederim.
+7. **D** · Geçmişe dair olasılık için may / might / could have + V3 kullanılır.<br>*Türkçesi:* Toplantıyı unutmuş olması mümkün. → Toplantıyı unutmuş olabilir.
+8. **A** · too + sıfat + to V1 = so + sıfat + that + can't/couldn't.<br>*Türkçesi:* Sınav benim için bitiremeyeceğim kadar zordu. → Sınav o kadar zordu ki bitiremedim.
+9. **B** · Son görüşmeden bu yana geçen süre iki yıl. “The last time” ile o görüşmenin zamanını belirtiriz.<br>*Türkçesi:* Ali'yi iki yıldır görmedim. → Ali’yi en son iki yıl önce gördüm.
+10. **B** · Geçmiş pişmanlık: wish + past perfect. "not accepting" olduğuna dikkat: işi kabul etmedi.<br>*Türkçesi:* İş teklifini kabul etmediğine pişman. → “Keşke iş teklifini kabul etseydim” diye düşünüyor.
+11. **D** · No other ... as ... as = en üstünlük (the most).<br>*Türkçesi:* Sınıfta başka hiçbir öğrenci Elif kadar çalışkan değil. → Elif sınıfın en çalışkan öğrencisidir.
+12. **B** · not allowed = yasak = mustn't.<br>*Türkçesi:* Öğrencilerin sınav sırasında telefon kullanmasına izin verilmez. → Öğrencilerin sınav sırasında telefon kullanması yasaktır.
 
 </details>
 
 <!-- /test -->
 
 ## Daha fazlası
+
+- [Geçmişle ilgili tahmin ve beklentiler](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modals-have)
 
 - [Şimdiye dair tahmin](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present)
 - [Geçmişe dair tahmin](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past)
