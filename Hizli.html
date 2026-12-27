@@ -8,8 +8,8 @@
 <script>
 const ana=document.getElementById('ana'), el=(t,o={},...c)=>{const e=Object.assign(document.createElement(t),o);e.append(...c);return e}
 let gecici={}
-const oku=()=>{try{const v=JSON.parse(localStorage.getItem('muyyes-kart'));return Array.isArray(v)?v.filter(x=>typeof x==='string'):[]}catch{return gecici.v||[]}}
-const yaz=v=>{gecici.v=v;try{localStorage.setItem('muyyes-kart',JSON.stringify(v))}catch{}}
+const oku=()=>{if(gecici.kapali)return gecici.v;try{const v=JSON.parse(localStorage.getItem('muyyes-kart'));return Array.isArray(v)?v.filter(x=>typeof x==='string'):[]}catch{return gecici.v||[]}}
+const yaz=v=>{gecici.v=v;try{localStorage.setItem('muyyes-kart',JSON.stringify(v))}catch{gecici.kapali=true}}
 const ad=(d,k)=>d.id+'/'+k[0]
 // Arama: kartlar, konu testleri ve okuma metni. 2. deneme cevabı bozmasın diye dışarıda.
 const CUMLE=[...DESTELER.flatMap(d=>d.kartlar.flatMap(k=>k[2]&&k[3]?[[k[0],k[1]],[k[2],k[3]]]:[[k[0]+(k[2]?' · '+k[2]:''),k[1]+(k[2]||!k[3]?'':' · '+k[3])]])),
