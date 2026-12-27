@@ -87,8 +87,36 @@ function degerlendir(kutu,s,kayit){
 }
 
 // Dinleme: cihazın İngilizce sesiyle, her kayıt iki kez
-const konus=window.speechSynthesis; let oynayan=0, aktif=null
-function dur(mesaj){oynayan++;konus?.cancel();if(aktif)aktif.textContent=mesaj||'Durduruldu.';aktif=null}
+const konus=window.speechSynthesis; let oynayan=0, aktif=null, iptal=null
+function dur(mesaj){
+  oynayan++
+  iptal?.()
+  konus?.cancel()
+  if(aktif)aktif.textContent=mesaj||'Durduruldu.'
+  aktif=null
+}
+function cumleyiOku(c,ses){
+  return new Promise(bitir=>{
+    const u=new SpeechSynthesisUtterance(c)
+    u.voice=ses;u.lang=ses.lang;u.rate=.95
+    let baslangic, bekci=setTimeout(()=>sonuc('ses başlamadı'),6000)
+    function sonuc(hata){
+      clearTimeout(bekci)
+      u.onstart=u.onend=u.onerror=null
+      iptal=null
+      bitir(hata)
+    }
+    iptal=()=>sonuc('durduruldu')
+    u.onstart=()=>{
+      baslangic=Date.now()
+      clearTimeout(bekci)
+      bekci=setTimeout(()=>sonuc('cümle tamamlanamadı'),15000+c.length*150)
+    }
+    u.onend=()=>sonuc(c.length>25&&Date.now()-baslangic<250?'tarayıcı sesi kapalı':null)
+    u.onerror=e=>sonuc(e.error||'ses hatası')
+    try{konus.speak(u)}catch{sonuc('ses başlatılamadı')}
+  })
+}
 async function sesler(){if(!konus)return [];const al=()=>konus.getVoices().filter(v=>/^en([-_]|$)/i.test(v.lang));for(let i=0;i<10&&!al().length;i++)await new Promise(r=>setTimeout(r,150));return al()}
 const iyi=['Samantha','Daniel','Google UK English Female','Google UK English Male','Google US English','Microsoft Aria','Microsoft Guy','Microsoft Zira','Microsoft David','Kate','Serena','Arthur','Alex']
 async function dinlet(s,durum){
@@ -104,11 +132,21 @@ async function dinlet(s,durum){
     for(const l of s.dinle){const k=l.indexOf(':'),n=kisi.indexOf(l.slice(0,k))
       for(const c of (l.slice(k+1).match(/[^.!?]+(?:[.!?]+|$)/g)||[]).map(x=>x.trim()).filter(Boolean)){
         if(ben!==oynayan)return
-        const hata=await new Promise(r=>{let t0=0;const u=new SpeechSynthesisUtterance(c);u.voice=secilen[n%secilen.length];u.lang=u.voice.lang;u.rate=.95
-          const bekci=setTimeout(()=>r('ses başlamadı'),6000);u.onstart=()=>{t0=Date.now();clearTimeout(bekci)}
-          u.onend=()=>{clearTimeout(bekci);r(c.length>25&&Date.now()-t0<250?'tarayıcı sesi kapalı':0)};u.onerror=e=>{clearTimeout(bekci);r(e.error)};konus.speak(u)})
+        const ses=secilen[n%secilen.length]
+        let hata=await cumleyiOku(c,ses)
         if(ben!==oynayan)return
-        if(hata){dur('Ses çalınamadı ('+hata+'). Sesi aç, yeniden dene ya da sayfayı Chrome veya Safari’de aç.');return}}
+        if(hata){
+          konus.cancel()
+          durum.textContent='Ses kesildi. Aynı cümle yeniden deneniyor…'
+          await bekle(400)
+          if(ben!==oynayan)return
+          durum.textContent=tur+'. dinleme çalıyor…'
+          hata=await cumleyiOku(c,ses)
+        }
+        if(ben!==oynayan)return
+        if(hata){dur('Ses çalınamadı ('+hata+'). Sesi aç, yeniden dene ya da sayfayı Chrome veya Safari’de aç.');return}
+        await bekle(100)
+      }
       await bekle(350);if(ben!==oynayan)return}
     if(tur===1){durum.textContent='Kısa ara. Boş kalan sorularına bak.';await bekle(5000);if(ben!==oynayan)return}}
   durum.textContent='Kayıt bitti.';aktif=null
