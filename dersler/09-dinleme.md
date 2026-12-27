@@ -1,8 +1,8 @@
 # Ders 9 · Dinleme
 
-**Ne zaman:** 1 ve 6 Ocak, sonra her gün 20–30 dk · **Nerede çıkar:** Listening, 3 kayıt ve 20 soru
+**Ne zaman:** 1, 2 ve 6 Ocak, sonra her gün 20–30 dk · **Nerede çıkar:** Listening, 3 kayıt ve 20 soru
 
-Resmi örnekteki kayıtlar bir **söyleşi**, bir **belgesel** ve bir **film eleştirisi**. Şıklar üç tane, her kayıt iki kez çalıyor.
+Resmi örnekteki kayıtlar bir **söyleşi**, bir **belgesel** ve bir **film eleştirisi**. Sorular üç şıklı, biri True/False. Her kayıt iki kez çalıyor.
 
 ## Sınavda
 
@@ -12,7 +12,7 @@ Resmi örnekteki kayıtlar bir **söyleşi**, bir **belgesel** ve bir **film ele
 4. Kaçırdığın soruda kalma, sıradakini de kaçırırsın.
 5. Sonda cevapları aktarman için 2 dakika var.
 
-## Şıkların üçünü de duyacaksın
+## Şıktaki kelimeyi duyman yetmez
 
 Kayıtta çoğu zaman bütün şıkların kelimeleri geçer. Cevabı şu kelimeler gösterir:
 
@@ -22,7 +22,7 @@ Kayıtta çoğu zaman bütün şıkların kelimeleri geçer. Cevabı şu kelimel
 | People think ... | Söylenen büyük olasılıkla yanlış |
 | at first ... now ... | Soru hangi zamanı soruyor? |
 | above all, the main reason | En önemlisi bu |
-| instead | Öncekinden vazgeçti |
+| instead | "Onun yerine": cevap öncekinden farklı |
 
 ## Evde nasıl çalışılır
 
@@ -47,4 +47,4 @@ Bir kayıtla 25 dakika:
 | [Film reviews](https://learnenglish.britishcouncil.org/free-resources/listening/b2/film-reviews) | B2 | eleştiri |
 | [A digital detox podcast](https://learnenglish.britishcouncil.org/free-resources/listening/b2/digital-detox-podcast) | B2 | söyleşi |
 
-2. denemenin üç kaydı `Test.html` içinde bilgisayar sesiyle okunur. Gerçek sınavda insan sesi olacağı için British Council kayıtlarını da mutlaka dinle.
+İkinci denemenin üç kaydı `Test.html` içinde bilgisayar sesiyle okunur. Gerçek sınavda insan sesi olacağı için British Council kayıtlarını da mutlaka dinle.

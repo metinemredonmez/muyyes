@@ -4,21 +4,23 @@
 
 ## Önce ipucu kelimeyi bul
 
-| Cümlede bunu görürsen | Seç | Örnek |
+| İpucu | Çoğu zaman | Örnek |
 |---|---|---|
 | every day, usually, genel doğru | Present simple | Water boils at 100 °C. |
 | now, at the moment | Present continuous | She is sleeping now. |
 | yesterday, ago, in 2015 | Past simple | He left two hours ago. |
 | while, when (süren iş) | Past continuous | While I was cooking, he called. |
-| since, for, yet, already, so far, in recent years | Present perfect | I have lived here since 2019. |
-| for/since + hâlâ sürüyor | Present perfect continuous | It has been raining for hours. |
+| since, yet, already, so far, in recent years; for + hâlâ süren durum | Present perfect | I have known her since 2019. |
+| for/since + hâlâ süren eylem | Present perfect continuous | It has been raining for hours. |
 | by the time + past | Past perfect | By the time I arrived, they had left. |
 | this time tomorrow | Future continuous | This time tomorrow I will be flying. |
 | by 2030, by next year | Future perfect | By June, I will have finished. |
 
+İpucu tek başına yetmez, anlamı da kontrol et. **for** bitmiş işte past simple ile gelir: I lived there **for** two years, then I moved.
+
 ## En çok kaçan üç nokta
 
-**1. Zaman bağlacından sonra will gelmez.** when, as soon as, until, before, after, by the time, once
+**1. Zaman cümleciğinde will gelmez.** when, as soon as, until, before, after, by the time, once
 
 - Doğru: I'll call you when I **get** home.
 - Yanlış: ~~when I will get home~~
@@ -47,12 +49,12 @@ B) already starts
 C) had already started  
 D) will already start
 
-**2.** I \_\_\_\_ this book for three weeks, and I still haven't finished it.
+**2.** For three weeks now, I \_\_\_\_ this book every evening, and I still haven't finished it.
 
-A) read  
+A) was reading  
 B) have been reading  
-C) am reading  
-D) was reading
+C) read  
+D) am reading
 
 **3.** While my sister \_\_\_\_ dinner, the lights suddenly went out.
 
@@ -78,7 +80,7 @@ D) will have lain
 **6.** By the end of next year, the company \_\_\_\_ more than fifty new shops.
 
 A) has opened  
-B) will be opening  
+B) had opened  
 C) will have opened  
 D) opens
 
@@ -128,15 +130,15 @@ D) travelled
 <summary>Cevaplar ve nedenleri</summary>
 
 1. **C** · "By the time + past simple" varsa önce biten iş past perfect olur (had + V3).
-2. **B** · "for three weeks" ve hâlâ sürüyor: present perfect continuous.
+2. **B** · "for three weeks now", hâlâ sürüyor: present perfect continuous.
 3. **A** · Süren iş past continuous, onu bölen kısa olay past simple.
 4. **B** · "since 2020" bugüne kadar demektir: present perfect. "The number of" tekil fiil alır.
 5. **B** · "This time next week" o anda sürüyor olacak iş: future continuous.
 6. **C** · "By + gelecek zaman" o tarihe kadar bitmiş olacak iş: future perfect.
 7. **D** · Geçmişteki bir andan önce süren iş: past perfect continuous.
 8. **A** · Genel doğru: present simple.
-9. **C** · "ago" gördüğünde past simple seç; present perfect "ago" ile kullanılmaz.
-10. **D** · when, as soon as, until, before, after'dan sonra gelecek anlamında bile "will" gelmez.
+9. **C** · "ten minutes ago" geçmişte belli bir an ve iş bitmiş: past simple. Present perfect "ago" ile kullanılmaz.
+10. **D** · Zaman cümleciğinde (when, as soon as, until, before, after) gelecek anlamında bile "will" gelmez.
 11. **D** · "used to + V1" bırakılmış eski alışkanlık. "be used to + Ving" alışkın olmak.
 12. **B** · "It is the first time..." kalıbı present perfect ister. "It was the first time..." olsaydı past perfect olurdu.
 

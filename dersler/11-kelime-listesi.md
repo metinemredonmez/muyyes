@@ -148,9 +148,9 @@ Liste Marmara'ya ait değil. Okuma metinlerinde ve essay'lerde işine yarayacak 
 | sensible | mantıklı | ~~hassas~~ (sensitive) |
 | hardly | neredeyse hiç | ~~zorla~~ |
 | lately | son zamanlarda | ~~geç~~ (late) |
-| sympathetic | anlayışlı | ~~sempatik~~ (likeable) |
+| sympathetic | anlayışlı, halden anlayan | sempatik = genellikle likeable |
 | library | kütüphane | ~~kitapçı~~ (bookshop) |
-| economical | tasarruflu | ~~ekonomik~~ (economic) |
+| economical | hesaplı, tasarruflu | ekonomiyle ilgili = economic |
 | experience | deneyim (sayılmaz) | an experience = yaşanan olay |
 | lend / borrow | ödünç vermek / almak | ikisi ters yöndedir |
 

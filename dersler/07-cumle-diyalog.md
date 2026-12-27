@@ -22,12 +22,12 @@
 
 <!-- test:tamamlama -->
 
-**1.** I'll call you \_\_\_\_.
+**1.** I'll call you \_\_\_\_ to let you know I'm safe.
 
-A) as soon as I arrive at the hotel  
-B) until I arrive at the hotel  
-C) when I arrived at the hotel  
-D) as soon as I will arrive at the hotel
+A) as soon as I will arrive at the hotel  
+B) when I arrived at the hotel  
+C) as soon as I arrive at the hotel  
+D) until I arrive at the hotel
 
 **2.** The film was so boring \_\_\_\_.
 
@@ -95,11 +95,11 @@ D) when they get married
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **A** · Zaman bağlacından sonra "will" gelmez.
+1. **C** · Zaman cümleciğinde "will" gelmez: as soon as I arrive.
 2. **C** · so + sıfat + that + sonuç.
 3. **B** · Zıtlık + isim grubu: despite.
 4. **C** · Not only ..., but (özne) also ...
-5. **C** · By the time + past simple → past perfect.
+5. **C** · Hırsızlar polis gelmeden önce kaçmış. Önce olan iş past perfect olur.
 6. **B** · The more ..., the more ...: ne kadar ... o kadar ...
 7. **D** · If + had V3 → would have + V3.
 8. **A** · in order to + V1. so that'ten sonra özne gerekir.
@@ -123,7 +123,7 @@ D) when they get married
 | No, I'd prefer ... | teklif |
 | Don't worry, I'll ask somebody else. | ret |
 
-Zamirlere dikkat et: sonraki cümlede *it, them, there* varsa boşlukta onun adı geçmelidir.
+Zamirlere dikkat et: sonraki cümlede *it, them, there* varsa neyi gösterdiğini bul. Önceki cümlelerde yoksa adı boşlukta geçmelidir. *It is raining*, *there is* gibi kalıplar hiçbir şeyi göstermez.
 
 **Would you mind + Ving?** sorusuna kabul cevabı **"Not at all."** olur.
 
@@ -151,12 +151,12 @@ D) You bought it two years ago.
 
 **3.** A: Excuse me, is this seat taken?  
 B: \_\_\_\_  
-A: Thanks. The train is really crowded today.
+A: Thanks. It's a relief to sit down on such a crowded train.
 
-A) Yes, I took it yesterday.  
-B) I'd like a window seat.  
-C) Yes, my friend is coming back.  
-D) No, please sit down.
+A) I'd like a window seat.  
+B) No, please sit down.  
+C) Yes, I took it yesterday.  
+D) Yes, my friend is coming back.
 
 **4.** A: You look tired. Didn't you sleep well?  
 B: \_\_\_\_  
@@ -208,7 +208,7 @@ D) Sure, what time shall we meet?
 
 1. **D** · "That's a good idea" bir öneriye cevaptır.
 2. **A** · "too long" süre söylendiğini gösterir.
-3. **D** · "taken" = dolu. Teşekkür ettiğine göre yer boş.
+3. **B** · "taken" = dolu. A oturabildiğine göre yer boş.
 4. **B** · "them" ve "music" ipucu: komşular ve parti.
 5. **D** · "hated science" cevabın fen dalı olduğunu gösterir.
 6. **B** · "You're right" + "mechanic": bir tavsiyeye cevap.

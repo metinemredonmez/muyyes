@@ -50,7 +50,7 @@ Yani tek tek gramer sorusu az, **cümlenin anlamını** ölçen soru çok. Kural
 
 ## 60'ı nasıl geçersin
 
-Dört bölümün toplamı 240 olmalı. Örnek bir yol:
+Dört bölümün toplamı en az 240 olmalı. Örnek bir yol:
 
 | Writing | Use of English | Reading | Listening | Ortalama |
 |---|---|---|---|---|

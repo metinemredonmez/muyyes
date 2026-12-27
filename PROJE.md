@@ -19,12 +19,12 @@ Soru ya da plan değişince: `python3 araclar/uret.py`
 
 - Gerçek geçmiş sınav yayımlanmadığı için sorular 2021 resmi örneğinin **tiplerine** göre özgün yazıldı.
 - Kurs sitelerindeki "çıkmış sorular" doğrulanamadığı için alınmadı.
-- 2. denemenin kayıtları ses dosyası değil, tarayıcının kendi İngilizce sesiyle okunur.
-- Cevaplar ve puanlar yalnız kullanıcının tarayıcısında tutulur (localStorage).
+- İkinci denemenin kayıtları ses dosyası değil, tarayıcının kendi İngilizce sesiyle okunur.
+- `Test.html`'deki cevaplar ve puanlar yalnız kullanıcının tarayıcısında tutulur (localStorage).
 
 ## Bilinen eksikler
 
 - 2026-2027 kış duyurusu 27 Aralık'ta sitede yoktu: saat, salon, katılım şartı ve son tarih YADYO'dan öğrenilmeli.
-- 2. denemenin zorluğu gerçek sınavla karşılaştırılmadı.
+- İkinci denemenin zorluğu gerçek sınavla karşılaştırılmadı.
 - Bilgisayar sesi gerçek sınavdaki insan sesinin yerini tutmaz.
-- `Basla.html`'deki essay ve cevaplar saklanmaz, sayfayı kapatmadan indirilmeli.
+- `Basla.html`'deki essay tarayıcıda saklanır (tek yazı), 1. denemenin cevapları saklanmaz.

@@ -7,12 +7,12 @@
 1. Metni boşluklara bakmadan bir kez oku. Konu ne?
 2. Her boşlukta hangi tür kelime gerektiğini bul: fiil, isim, edat, bağlaç?
 3. Boşluğun **iki yanına** bak. Edat çoğu zaman cevabı verir (responsible **for**).
-4. Zaman sorusunda metnin genel zamanına uy.
+4. Zaman sorusunda önce o cümledeki zaman ifadesine, sonra metnin genel zamanına bak.
 5. Bitince metni baştan oku, kulağa ters gelen yeri düzelt.
 
 ## Resmi örnekte sorulan türler
 
-Bağlaç, miktar (much, a few), zaman ve modal, anlamca doğru isim, edatlı kalıp (fond of). Yani her boşluk ayrı bir konudan gelir.
+Bağlaç, miktar (much, a few), zaman ve modal, anlamca doğru isim, edatlı kalıp (fond of). Aynı metinde birçok konu karışık sorulur.
 
 ## Miktar kelimeleri
 
@@ -167,7 +167,7 @@ D) taken
 
 **7.** He apologised \_\_\_\_ being late.
 
-A) about  
+A) at  
 B) of  
 C) for  
 D) to

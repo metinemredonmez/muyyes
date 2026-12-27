@@ -2,7 +2,7 @@
 
 **Ne zaman:** 30 Aralık · **Nerede çıkar:** her bölümde, Writing dahil
 
-## Tek soru sor: boşluktan sonra ne var?
+## İki şeye bak: anlam ve boşluktan sonraki yapı
 
 | Anlam | + cümle (özne + fiil) | + isim / Ving | Yeni cümle başı |
 |---|---|---|---|
@@ -20,11 +20,11 @@ Amaç için **to / in order to** + V1 kullanılır: She left early **in order to
 
 - **unless = if not.** You'll be late unless you hurry. (Acele etmezsen)
 - **in case** olur da diye önlem, **if** koşul. Take water in case you get thirsty.
-- **so ... that** sıfatla, **such ... that** isimle:
+- **so ... that** sıfat ya da zarfla, **such ... that** isimle (miktarda: **so many / so much** + isim):
   - The film was **so** good that I watched it twice.
   - It was **such** a good film that I watched it twice.
 - **too** olumsuz sonuç verir: too heavy to carry (taşınamayacak kadar ağır).
-- **although** ile **but** aynı cümlede olmaz.
+- **although** cümleciğinden sonraki ana cümle **but** ile başlamaz.
 
 ## Test
 
@@ -37,7 +37,7 @@ B) Despite
 C) Because of  
 D) Although
 
-**2.** \_\_\_\_ having little experience, she got the job.
+**2.** \_\_\_\_ her lack of experience, she got the job.
 
 A) In spite of  
 B) Because  
@@ -118,7 +118,7 @@ D) as well as
 <summary>Cevaplar ve nedenleri</summary>
 
 1. **D** · Boşluktan sonra tam cümle (özne + fiil) var ve zıtlık gerekiyor: although.
-2. **A** · Boşluktan sonra Ving var. Zıtlık + isim/Ving: despite / in spite of.
+2. **A** · Boşluktan sonra cümle değil isim var. Zıtlık + isim/Ving: despite / in spite of.
 3. **A** · "heavy snow" isim grubu: because of. Cümle gelseydi because olurdu.
 4. **D** · unless = if not. "Düzenli çalışmazsan geçemezsin."
 5. **B** · in case: olur da, önlem için.

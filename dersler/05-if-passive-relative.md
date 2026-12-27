@@ -8,7 +8,7 @@
 |---|---|---|---|
 | 0 | present | present | genel doğru |
 | 1 | present | will + V1 | olabilir |
-| 2 | past | would + V1 | hayali şimdi |
+| 2 | past | would + V1 | şimdi ya da gelecekte hayali, zor |
 | 3 | had + V3 | would have + V3 | geçmişte olmadı |
 
 If I **had studied**, I **would have passed**. = Çalışmadım, geçemedim.
@@ -17,7 +17,7 @@ If I **had studied**, I **would have passed**. = Çalışmadım, geçemedim.
 
 ## Passive
 
-Kural: **be + V3**. Zamanı *be* taşır.
+Kural: **be + V3**. Zamana göre yalnız *be* kısmı değişir, V3 aynı kalır.
 
 | Zaman | Aktif | Passive |
 |---|---|---|
@@ -27,7 +27,7 @@ Kural: **be + V3**. Zamanı *be* taşır.
 | Present perfect | They have made it. | It **has been made**. |
 | Modal | They will make it. | It **will be made**. |
 
-Özne işi yapıyor mu, işten etkileniyor mu? Etkileniyorsa passive.
+Sor: özne işi yapıyor mu, yoksa iş ona **başkası tarafından** mı yapılıyor? İkincisiyse passive: The window **was broken** by Tom. Kendiliğinden olan iş active kalır: The window **broke**.
 
 **Başkasına yaptırmak:** have + nesne + V3. I had my hair **cut**.
 
@@ -47,7 +47,7 @@ Virgülden sonra **that** gelmez. where'den hemen sonra fiil gelmez: the town **
 
 ## Dolaylı anlatım
 
-- Zaman bir geri gider: "I **am** tired" → He said he **was** tired.
+- Zaman genellikle bir geri gider: "I **am** tired" → He said he **was** tired.
 - Soruda düz cümle düzeni: She asked where **I lived**.
 
 ## Test
@@ -165,7 +165,7 @@ D) He grew up
 8. **A** · Virgüllü (ek bilgi) cümlede "that" kullanılmaz. Hemen fiil geldiği için "where" de olmaz.
 9. **D** · Yer + tam cümle (we first met): where.
 10. **C** · Dolaylı soruda soru düzeni kalkar: özne + fiil.
-11. **D** · Dolaylı anlatımda zaman bir geri gider: sent → had sent. "yesterday" → "the day before".
+11. **D** · Dolaylı anlatımda zaman genellikle bir geri gider: sent → had sent. "yesterday" → "the day before".
 12. **C** · Başkasına yaptırmak: have + nesne + V3.
 13. **D** · People say that he is... = He is said to be... Zaman aynı kalır; "was said to have been" geçmişi anlatır.
 14. **B** · Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).

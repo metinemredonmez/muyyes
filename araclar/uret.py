@@ -27,28 +27,38 @@ PLAN = [
  ('15 Oca Cum', '**SINAV**', '–'),
 ]
 
+def kontrol(kosul, mesaj):
+    if not kosul: raise ValueError(mesaj)
+
 def oku(metin):
     setler, s, soru, blok = [], None, None, None
     for ham in metin.splitlines():
         l = ham.strip()
+        if not l or l.startswith('// '): continue
         if blok:
+            kontrol(not l.startswith(('## ', '@')) or l == '@son', f'@son eksik: {s["id"]}')
             if l == '@son': blok = None
-            elif l: s[blok].append(l)
-        elif not l or l.startswith('// '): continue
+            else: s[blok].append(l)
         elif l.startswith('## '):
             k, b = (x.strip() for x in l[3:].split('|'))
-            s = {'id': k, 'baslik': b, 'metin': [], 'dinle': [], 'sorular': []}; setler.append(s)
-        elif l in ('@metin', '@dinle'): blok = l[1:]
+            s = {'id': k, 'baslik': b, 'metin': [], 'dinle': [], 'ceviri': [], 'sorular': []}; setler.append(s); soru = None
+        elif l in ('@metin', '@dinle', '@ceviri'): blok = l[1:]
+        elif l[:2] in ('* ', '- ', '> ', '= ') and soru is None: raise ValueError(f'sorusuz satır: {l}')
         elif l[:2] == '* ':
-            assert soru['dogru'] is None, ('iki doğru şık', soru); soru['dogru'] = l[2:]; soru['siklar'].append(l[2:])
+            kontrol(soru['dogru'] is None, f'iki doğru şık: {soru}'); soru['dogru'] = l[2:]; soru['siklar'].append(l[2:])
         elif l[:2] == '- ': soru['siklar'].append(l[2:])
         elif l[:2] == '> ': soru['neden'] = l[2:]
+        elif l[:2] == '= ': soru['tr'] = l[2:]
         else:
-            soru = {'kok': l.replace(' // ', '\n'), 'siklar': [], 'dogru': None, 'neden': ''}; s['sorular'].append(soru)
+            soru = {'kok': l.replace(' // ', '\n'), 'siklar': [], 'dogru': None, 'neden': '', 'tr': ''}; s['sorular'].append(soru)
+    kontrol(blok is None, '@son eksik'); idler = [s['id'] for s in setler]; kontrol(len(idler) == len(set(idler)), 'aynı test iki kez')
     for s in setler:
-        for q in s['sorular']:
+        kontrol(s['sorular'], f'soru yok: {s["id"]}')
+        kontrol(len(s['ceviri']) in (0, len(s['metin'] + s['dinle'])), f'çeviri paragraf sayısı tutmuyor: {s["id"]}')
+        for i, q in enumerate(s['sorular'], 1):
+            m = re.fullmatch(r'\((\d+)\)', q['kok']); kontrol(not m or int(m[1]) == i and any(f'({i}) ____' in p for p in s['metin']), f'boşluk numarası: {s["id"]} {i}')
             n = 3 if s['dinle'] else 4
-            assert q['dogru'] and q['neden'] and len(q['siklar']) == n == len(set(q['siklar'])), (s['id'], q)
+            kontrol(q['dogru'] and q['neden'] and len(q['siklar']) == n == len(set(q['siklar'])), f'{s["id"]}: {q}')
             random.Random(s['id'] + q['kok']).shuffle(q['siklar'])
             q['dogru'] = q['siklar'].index(q['dogru'])
     return setler
@@ -76,21 +86,23 @@ def doldur(yol, desen, uret):
 setler = oku((KOK / 'araclar/sorular.txt').read_text(encoding='utf-8'))
 (KOK / 'sorular.js').write_text('// araclar/uret.py üretir, elle değiştirme.\nconst SETLER = ' + json.dumps(setler, ensure_ascii=False, indent=1) + ';\n', encoding='utf-8')
 ad = {s['id']: s for s in setler}; kullanilan = []
+for b in ('d2-a d2-b', 'd2-r1 d2-r2 d2-r3', 'd2-l1 d2-l2 d2-l3'):
+    kontrol(sum(len(ad[i]['sorular']) for i in b.split()) == 20, f'denemede 20 soru olmalı: {b}')
 def test(m):
     kullanilan.append(m[1])
     return f'<!-- test:{m[1]}{m[2] or ""} -->\n\n{md(ad[m[1]], int((m[2] or " start=1").split("=")[1]))}\n\n<!-- /test -->'
 for f in sorted((KOK / 'dersler').glob('*.md')):
     doldur(f, r'<!-- test:([\w-]+)( start=\d+)? -->.*?<!-- /test -->', test)
-assert sorted(kullanilan) == sorted(ad), set(ad) ^ set(kullanilan)
+kontrol(sorted(kullanilan) == sorted(ad), f'derslerde eksik test: {set(ad) ^ set(kullanilan)}')
 
 def baglanti(m):
     hedef = DEPO + m[2] if m[2].endswith('.md') else m[2]
     return f'<a href="{hedef}" target="_blank">{m[1]}</a>'
 def web(t): return re.sub(r'\[(.+?)\]\((.+?)\)', baglanti, re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t))
 for _, t, _ in PLAN:
-    for h in re.findall(r'\]\((.+?)\)', t): assert (KOK / h).exists(), h
+    for h in re.findall(r'\]\((.+?)\)', t): kontrol((KOK / h).exists(), h)
 tablo = '| Gün | Ne yapılacak | Kelime grubu |\n|---|---|---|\n' + ''.join(f'| {g} | {t} | {k} |\n' for g, t, k in PLAN)
-assert doldur(KOK / 'README.md', r'<!-- plan -->.*?<!-- /plan -->', lambda m: f'<!-- plan -->\n{tablo}<!-- /plan -->') == 1
+n = doldur(KOK / 'README.md', r'<!-- plan -->.*?<!-- /plan -->', lambda m: f'<!-- plan -->\n{tablo}<!-- /plan -->'); kontrol(n == 1, 'README planı')
 satir = '<tr><th scope="col">Gün</th><th scope="col">Ne yapılacak</th><th scope="col">Kelime</th></tr>' + ''.join(f'<tr><th scope="row">{g}</th><td>{web(t)}</td><td>{k}</td></tr>' for g, t, k in PLAN)
-assert doldur(KOK / 'Basla.html', r'<table>.*?</table>', lambda m: f'<table>{satir}</table>') == 1
+n = doldur(KOK / 'Basla.html', r'<table>.*?</table>', lambda m: f'<table>{satir}</table>'); kontrol(n == 1, 'Basla planı')
 print(len(setler), 'test,', sum(len(s['sorular']) for s in setler), 'soru; doğru şık dağılımı', [sum(q['dogru'] == i for s in setler for q in s['sorular']) for i in range(4)])

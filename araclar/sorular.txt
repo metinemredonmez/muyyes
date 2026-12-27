@@ -10,12 +10,12 @@ By the time we got to the cinema, the film ____.
 - will already start
 > "By the time + past simple" varsa önce biten iş past perfect olur (had + V3).
 
-I ____ this book for three weeks, and I still haven't finished it.
+For three weeks now, I ____ this book every evening, and I still haven't finished it.
 * have been reading
 - am reading
 - read
 - was reading
-> "for three weeks" ve hâlâ sürüyor: present perfect continuous.
+> "for three weeks now", hâlâ sürüyor: present perfect continuous.
 
 While my sister ____ dinner, the lights suddenly went out.
 * was preparing
@@ -40,7 +40,7 @@ This time next week we ____ on a beach in Antalya.
 
 By the end of next year, the company ____ more than fifty new shops.
 * will have opened
-- will be opening
+- had opened
 - opens
 - has opened
 > "By + gelecek zaman" o tarihe kadar bitmiş olacak iş: future perfect.
@@ -64,14 +64,14 @@ I'm sorry, but the manager ____ her office ten minutes ago.
 - has left
 - had left
 - leaves
-> "ago" gördüğünde past simple seç; present perfect "ago" ile kullanılmaz.
+> "ten minutes ago" geçmişte belli bir an ve iş bitmiş: past simple. Present perfect "ago" ile kullanılmaz.
 
 As soon as you ____ the results, please give me a call.
 * get
 - will get
 - got
 - would get
-> when, as soon as, until, before, after'dan sonra gelecek anlamında bile "will" gelmez.
+> Zaman cümleciğinde (when, as soon as, until, before, after) gelecek anlamında bile "will" gelmez.
 
 My grandfather ____ to work by bicycle when he was young, but now he takes the bus.
 * used to go
@@ -95,12 +95,12 @@ ____ the weather was terrible, we enjoyed the trip.
 - However
 > Boşluktan sonra tam cümle (özne + fiil) var ve zıtlık gerekiyor: although.
 
-____ having little experience, she got the job.
+____ her lack of experience, she got the job.
 * In spite of
 - Even though
 - Because
 - Unless
-> Boşluktan sonra Ving var. Zıtlık + isim/Ving: despite / in spite of.
+> Boşluktan sonra cümle değil isim var. Zıtlık + isim/Ving: despite / in spite of.
 
 The flight was cancelled ____ heavy snow.
 * because of
@@ -173,14 +173,14 @@ You can borrow my car ____ you bring it back before six.
 > as long as / provided that: şartıyla.
 
 ## modals | Modals ve yakın anlam
-The lights are off and nobody is answering the door. They ____ be at home.
+The lights are off and nobody is answering the door, so they ____ be at home.
 * can't
 - must
 - should
 - needn't
 > Olumsuz kesin tahmin "mustn't" değil "can't" ile yapılır.
 
-You ____ bring any food; everything will be provided.
+You ____ bring any food, but you can if you like.
 * don't have to
 - mustn't
 - can't
@@ -206,7 +206,7 @@ Tom must have missed the bus.
 - Tom was obliged to miss the bus.
 - It was necessary for Tom to catch the bus.
 - Tom may miss the bus.
-> must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.
+> Burada must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.
 
 You had better see a doctor.
 * I strongly advise you to see a doctor.
@@ -333,7 +333,7 @@ He told me that he ____ the email the day before.
 - has sent
 - sends
 - will send
-> Dolaylı anlatımda zaman bir geri gider: sent → had sent. "yesterday" → "the day before".
+> Dolaylı anlatımda zaman genellikle bir geri gider: sent → had sent. "yesterday" → "the day before".
 
 I can't repair the computer myself, so I'm going to ____.
 * have it repaired
@@ -549,7 +549,7 @@ The government has ____ new measures to reduce traffic.
 
 He apologised ____ being late.
 * for
-- about
+- at
 - of
 - to
 > apologise for + Ving (neden), apologise to + kişi.
@@ -576,12 +576,12 @@ You should pay ____ to the road signs.
 > pay attention to: dikkat etmek. (take care, take notice)
 
 ## tamamlama | Cümle tamamlama
-I'll call you ____.
+I'll call you ____ to let you know I'm safe.
 * as soon as I arrive at the hotel
 - as soon as I will arrive at the hotel
 - when I arrived at the hotel
 - until I arrive at the hotel
-> Zaman bağlacından sonra "will" gelmez.
+> Zaman cümleciğinde "will" gelmez: as soon as I arrive.
 
 The film was so boring ____.
 * that half of the audience left
@@ -609,7 +609,7 @@ By the time the police arrived, ____.
 - the thieves have escaped through the window
 - the thieves will escape through the window
 - the thieves are escaping through the window
-> By the time + past simple → past perfect.
+> Hırsızlar polis gelmeden önce kaçmış. Önce olan iş past perfect olur.
 
 The more you practise, ____.
 * the more confident you become
@@ -661,12 +661,12 @@ A: How long will it take to repair my laptop? // B: ____ // A: That's too long. 
 - You bought it two years ago.
 > "too long" süre söylendiğini gösterir.
 
-A: Excuse me, is this seat taken? // B: ____ // A: Thanks. The train is really crowded today.
+A: Excuse me, is this seat taken? // B: ____ // A: Thanks. It's a relief to sit down on such a crowded train.
 * No, please sit down.
 - Yes, my friend is coming back.
 - I'd like a window seat.
 - Yes, I took it yesterday.
-> "taken" = dolu. Teşekkür ettiğine göre yer boş.
+> "taken" = dolu. A oturabildiğine göre yer boş.
 
 A: You look tired. Didn't you sleep well? // B: ____ // A: Maybe you should ask them to turn the music down.
 * Not really. My neighbours had a party until three.
@@ -780,7 +780,7 @@ Honey bees are among the most useful insects in the world, (1) ____ not because 
 - will visit
 - visited
 - is visited
-> Genel doğru ve when'den sonra will yok: present simple.
+> Genel doğru ve "when" ile başlayan zaman cümleciği: present simple.
 
 (3)
 * another
@@ -839,17 +839,17 @@ Honey bees are among the most useful insects in the world, (1) ____ not because 
 > at different times: farklı zamanlarda.
 
 ## d2-b | Deneme 2 · Use of English · Part B, C, D
-We had better leave now ____.
-* if we want to catch the last bus
-- unless we want to catch the last bus
-- so that we caught the last bus
-- because we caught the last bus
-> "Son otobüse yetişmek istiyorsak şimdi çıksak iyi olur."
+There is only one bus left tonight, and it leaves in five minutes. We had better go now ____.
+* if we want to catch it
+- unless we want to catch it
+- so that we caught it
+- because we caught it
+> "Ona yetişmek istiyorsak şimdi çıksak iyi olur."
 
 No one told me ____.
 * that the meeting had been cancelled
 - that had the meeting been cancelled
-- the meeting to cancel
+- that the meeting had been cancel
 - about the meeting was cancelled
 > tell sb that + düz cümle düzeni, geçmişin geçmişi: had been cancelled.
 
@@ -858,14 +858,14 @@ Although he had studied medicine for six years, ____.
 - but he decided to become a musician
 - so he became a doctor
 - because he wanted to be a musician
-> Although ile but aynı cümlede kullanılmaz.
+> Although cümleciğinden sonraki ana cümle "but" ile başlamaz.
 
 I'd rather you didn't smoke in here.
 * I don't want you to smoke in here.
 - I prefer smoking in here.
 - You don't have to smoke in here.
 - You weren't smoking in here.
-> would rather + kişi + past: başkasından bir şey istemek.
+> would rather + kişi + past simple: başkasının ne yapmasını tercih ettiğini anlatır.
 
 The concert had to be put off because the singer was ill.
 * The concert was postponed as the singer was ill.
@@ -900,7 +900,7 @@ A: Would you mind working this Saturday? // B: ____ // A: Don't worry, I'll ask 
 - Not at all. What time should I come?
 - No problem, I need the extra money.
 - Of course not. I'm free all day.
-> Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all" evet demektir.
+> Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all", "hiç sakıncası yok" demektir, yani kabuldür.
 
 A: What did you think of the service at the new restaurant? // B: ____ // A: So did I, but the food was worth it.
 * I thought we waited far too long.
@@ -982,8 +982,8 @@ The study mentioned in paragraph 5 suggests that ____.
 
 (5) Scientists are more careful. They agree that wolves matter, but they point out that other things changed in the same period: bears became more common, the weather was drier and people hunted elk outside the park. Moreover, some damaged areas have still not recovered. Nature, they say, is not a machine in which one missing part can be put back and everything works as before.
 @son
-Wolves disappeared from Yellowstone because ____.
-* hunters were paid to kill them
+Wolf packs disappeared from Yellowstone because ____.
+* hunters were paid to get rid of them
 - elk ate all their food
 - they moved north to Canada
 - the trees in the park were cut down
@@ -1001,7 +1001,7 @@ The word "vanished" in paragraph 2 is closest in meaning to ____.
 - increased
 - arrived
 - improved
-> Ağaç azaldı, kunduz ağaca muhtaç: yok oldu.
+> vanish = disappear: yok olmak. "almost vanished" = neredeyse yok oldu.
 
 The word "they" in "In the end, they were unsuccessful" (paragraph 3) refers to ____.
 * the farmers who went to court
@@ -1028,9 +1028,9 @@ What do scientists think of the popular story about the wolf?
 @metin
 (1) For most of the last hundred years, the five-day working week has seemed as natural as the seasons. In fact, it is a fairly recent invention; before that, many factory workers had only Sunday off. Now some companies are asking whether it is time for the next step: a four-day week without a cut in pay.
 
-(2) In 2022, sixty-one companies in the United Kingdom took part in a six-month experiment. Their employees, around 2,900 people in total, worked fewer hours but received their full salary. In return, they promised to try to produce as much as before.
+(2) In 2022, sixty-one companies in the United Kingdom took part in a six-month experiment. These companies had around 2,900 employees in total. On average, the employees worked fewer hours but received their full salary. In return, they promised to try to produce as much as before.
 
-(3) The organisers reported encouraging results. On average, the companies' income stayed about the same, while many workers said that they felt less stressed and found it easier to combine their jobs with family life. The number of people who left their jobs also fell. When the trial ended, most of the companies decided to go on with the shorter week.
+(3) The organisers reported encouraging results. On average, income at the companies that shared their figures stayed about the same, while many workers said that they felt less stressed and found it easier to combine their jobs with family life. The number of people who left their jobs also fell. When the trial ended, most of the companies decided to go on with the shorter week.
 
 (4) How is it possible to do the same work in less time? The companies did not simply ask people to work faster. They looked for wasted time. Meetings were shortened or replaced by brief messages, and some offices introduced "quiet hours" in which nobody was allowed to interrupt a colleague.
 
@@ -1045,7 +1045,7 @@ In paragraph 1, the writer suggests that the five-day week ____.
 - will disappear in a few years
 > "In fact, it is a fairly recent invention."
 
-During the experiment, the employees ____.
+During the experiment, employees generally ____.
 * worked fewer hours for the same pay
 - worked the same number of hours in four days
 - accepted a lower salary
@@ -1057,7 +1057,7 @@ Which of the following is NOT reported as a result of the experiment?
 - Many workers felt less stress.
 - Fewer people left their jobs.
 - Family life became easier to organise.
-> Gelir "stayed about the same", artmadı.
+> Gelir "stayed about the same": yaklaşık aynı kaldı, çok artmadı.
 
 According to paragraph 4, the companies saved time mainly by ____.
 * reducing unnecessary activities
@@ -1123,7 +1123,7 @@ At first, Laura's father ____.
 > Sakin olan anne. "his idea" şimdi söylediği şey; soru "At first" diyor.
 
 What surprised Laura in the first year?
-* The amount of paperwork
+* Having to do paperwork again
 - Getting up very early
 - The cost of hiring an expert
 > "What really surprised me was the paperwork."
@@ -1144,7 +1144,7 @@ What would Laura like to do next?
 @dinle
 Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance comes out of the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.
 Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.
-Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the ground is frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.
+Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the rock around the storage rooms stays frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.
 Narrator: The vault opened in 2008. Today it holds more than one million samples from almost every country. The seeds do not belong to Norway, however. Each box remains the property of the country or organisation that sent it, and no one else is allowed to open it.
 Narrator: Many people expected that the vault would not be needed for a very long time. In fact, the first request came in 2015. Scientists who had worked in Syria had been forced to leave their seed bank near the city of Aleppo because of the war. They took seeds out of Svalbard, planted them in Lebanon and Morocco, and later sent new seeds back.
 Narrator: The vault itself has had problems, too. In 2016, unusually warm weather caused water to run into the entrance tunnel. No seeds were damaged, but engineers rebuilt the tunnel to make it waterproof. It was a useful reminder: even one of the safest places on earth is not completely safe from a changing climate.
@@ -1168,7 +1168,7 @@ What is the main purpose of the vault in Svalbard?
 > "Svalbard was built as a backup." Yeni bitki geliştirmek diğer bankaların işi.
 
 What is the most important reason for choosing this island?
-* The ground is always frozen.
+* The rock around the seeds is always frozen.
 - It is far from most wars.
 - It is high above the sea.
 > Üçü de söyleniyor; "Above all" en önemlisini gösterir.

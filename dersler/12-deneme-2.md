@@ -45,7 +45,7 @@ Bir konu seç:
 <summary>Cevaplar ve nedenleri</summary>
 
 1. **B** · "Yararlılar ama nedeni bal değil": zıtlık.
-2. **A** · Genel doğru ve when'den sonra will yok: present simple.
+2. **A** · Genel doğru ve "when" ile başlayan zaman cümleciği: present simple.
 3. **A** · from one plant to another: birinden ötekine. "other" tek başına kullanılmaz.
 4. **A** · Without ... = if we didn't have ...: would + V1.
 5. **C** · "In the last few decades" → present perfect.
@@ -65,17 +65,17 @@ Bir konu seç:
 
 <!-- test:d2-b start=11 -->
 
-**11.** We had better leave now \_\_\_\_.
+**11.** There is only one bus left tonight, and it leaves in five minutes. We had better go now \_\_\_\_.
 
-A) if we want to catch the last bus  
-B) unless we want to catch the last bus  
-C) so that we caught the last bus  
-D) because we caught the last bus
+A) because we caught it  
+B) so that we caught it  
+C) if we want to catch it  
+D) unless we want to catch it
 
 **12.** No one told me \_\_\_\_.
 
 A) that the meeting had been cancelled  
-B) the meeting to cancel  
+B) that the meeting had been cancel  
 C) that had the meeting been cancelled  
 D) about the meeting was cancelled
 
@@ -146,15 +146,15 @@ D) I thought we waited far too long.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-11. **A** · "Son otobüse yetişmek istiyorsak şimdi çıksak iyi olur."
+11. **C** · "Ona yetişmek istiyorsak şimdi çıksak iyi olur."
 12. **A** · tell sb that + düz cümle düzeni, geçmişin geçmişi: had been cancelled.
-13. **A** · Although ile but aynı cümlede kullanılmaz.
-14. **A** · would rather + kişi + past: başkasından bir şey istemek.
+13. **A** · Although cümleciğinden sonraki ana cümle "but" ile başlamaz.
+14. **A** · would rather + kişi + past simple: başkasının ne yapmasını tercih ettiğini anlatır.
 15. **C** · put off = postpone (ertelemek); as = because.
 16. **B** · unless = if not. "Yağmur durmazsa gidemeyiz" = "ancak durursa gidebiliriz".
 17. **A** · "No, I'd prefer..." bir teklifin reddidir.
 18. **C** · "I hope it gets better soon" bir sağlık sorununa cevaptır.
-19. **D** · Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all" evet demektir.
+19. **D** · Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all", "hiç sakıncası yok" demektir, yani kabuldür.
 20. **D** · "So did I" olumlu, past simple bir cümleye katılmaktır; "but" yorumun olumsuz olduğunu gösterir.
 
 </details>
@@ -255,11 +255,11 @@ D) forgiving yourself can help you to delay less in the future
 >
 > (5) Scientists are more careful. They agree that wolves matter, but they point out that other things changed in the same period: bears became more common, the weather was drier and people hunted elk outside the park. Moreover, some damaged areas have still not recovered. Nature, they say, is not a machine in which one missing part can be put back and everything works as before.
 
-**8.** Wolves disappeared from Yellowstone because \_\_\_\_.
+**8.** Wolf packs disappeared from Yellowstone because \_\_\_\_.
 
 A) they moved north to Canada  
-B) the trees in the park were cut down  
-C) hunters were paid to kill them  
+B) hunters were paid to get rid of them  
+C) the trees in the park were cut down  
 D) elk ate all their food
 
 **9.** Which of the following is NOT mentioned as a result of the growing number of elk?
@@ -300,9 +300,9 @@ D) It is dangerous for wolves.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-8. **C** · "the government paid hunters to remove them."
+8. **B** · "the government paid hunters to remove them."
 9. **B** · NOT sorusunda üç şıkkı metinde bul, kalan cevaptır.
-10. **B** · Ağaç azaldı, kunduz ağaca muhtaç: yok oldu.
+10. **B** · vanish = disappear: yok olmak. "almost vanished" = neredeyse yok oldu.
 11. **C** · Bir önceki cümlenin öznesi: "some of them went to court".
 12. **A** · Çiftçiler durdurmaya çalıştı ama başaramadı.
 13. **A** · "They agree that wolves matter, but..." Yani tamamen yanlış değil, eksik.
@@ -317,9 +317,9 @@ D) It is dangerous for wolves.
 
 > (1) For most of the last hundred years, the five-day working week has seemed as natural as the seasons. In fact, it is a fairly recent invention; before that, many factory workers had only Sunday off. Now some companies are asking whether it is time for the next step: a four-day week without a cut in pay.
 >
-> (2) In 2022, sixty-one companies in the United Kingdom took part in a six-month experiment. Their employees, around 2,900 people in total, worked fewer hours but received their full salary. In return, they promised to try to produce as much as before.
+> (2) In 2022, sixty-one companies in the United Kingdom took part in a six-month experiment. These companies had around 2,900 employees in total. On average, the employees worked fewer hours but received their full salary. In return, they promised to try to produce as much as before.
 >
-> (3) The organisers reported encouraging results. On average, the companies' income stayed about the same, while many workers said that they felt less stressed and found it easier to combine their jobs with family life. The number of people who left their jobs also fell. When the trial ended, most of the companies decided to go on with the shorter week.
+> (3) The organisers reported encouraging results. On average, income at the companies that shared their figures stayed about the same, while many workers said that they felt less stressed and found it easier to combine their jobs with family life. The number of people who left their jobs also fell. When the trial ended, most of the companies decided to go on with the shorter week.
 >
 > (4) How is it possible to do the same work in less time? The companies did not simply ask people to work faster. They looked for wasted time. Meetings were shortened or replaced by brief messages, and some offices introduced "quiet hours" in which nobody was allowed to interrupt a colleague.
 >
@@ -334,12 +334,12 @@ B) is not as old as people may think
 C) is the most natural way of working  
 D) will disappear in a few years
 
-**15.** During the experiment, the employees \_\_\_\_.
+**15.** During the experiment, employees generally \_\_\_\_.
 
-A) accepted a lower salary  
+A) worked the same number of hours in four days  
 B) decided how much they should earn  
-C) worked fewer hours for the same pay  
-D) worked the same number of hours in four days
+C) accepted a lower salary  
+D) worked fewer hours for the same pay
 
 **16.** Which of the following is NOT reported as a result of the experiment?
 
@@ -380,8 +380,8 @@ D) Work should not be judged by hours alone.
 <summary>Cevaplar ve nedenleri</summary>
 
 14. **B** · "In fact, it is a fairly recent invention."
-15. **C** · "worked fewer hours but received their full salary."
-16. **B** · Gelir "stayed about the same", artmadı.
+15. **D** · "worked fewer hours but received their full salary."
+16. **B** · Gelir "stayed about the same": yaklaşık aynı kaldı, çok artmadı.
 17. **D** · "They looked for wasted time."
 18. **D** · "quiet hours" ipucu: kimse kimseyi bölmüyor.
 19. **B** · 5. paragrafın ilk cümlesi ana fikri veriyor: her yerde işe yarayacağı kanıtlanmadı.
@@ -419,7 +419,7 @@ C) said it was his idea
 
 **4.** What surprised Laura in the first year?
 
-A) The amount of paperwork  
+A) Having to do paperwork again  
 B) Getting up very early  
 C) The cost of hiring an expert
 
@@ -508,7 +508,7 @@ C) To sell seeds to farmers
 
 A) It is far from most wars.  
 B) It is high above the sea.  
-C) The ground is always frozen.
+C) The rock around the seeds is always frozen.
 
 **11.** Who owns the seeds in the vault?
 
@@ -541,7 +541,7 @@ Narrator: On a frozen island between Norway and the North Pole, a narrow concret
 
 Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.
 
-Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the ground is frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.
+Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the rock around the storage rooms stays frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.
 
 Narrator: The vault opened in 2008. Today it holds more than one million samples from almost every country. The seeds do not belong to Norway, however. Each box remains the property of the country or organisation that sent it, and no one else is allowed to open it.
 

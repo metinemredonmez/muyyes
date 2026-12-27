@@ -16,7 +16,7 @@ En az **250 kelime**. 270–300 hedefle, kısa kalma.
 
 Neden–sonuç essay'inde 2. paragraf nedenler, 3. paragraf sonuçlar olur. Karşı görüş yerine çözüm yazabilirsin.
 
-## Her gelişme paragrafı dört cümle
+## Gelişme paragrafı için dört cümlelik şablon
 
 1. **Topic sentence:** paragrafın tek fikri
 2. **Açıklama:** neden böyle?
@@ -52,12 +52,12 @@ Kalıp iskelettir, not getiren şey aradaki **senin** cümlelerindir. Hazır par
 
 ## Son 7 dakika kontrol listesi
 
-- [ ] Görüşüm girişte açık mı?
-- [ ] Her paragrafta tek fikir ve bir örnek var mı?
-- [ ] he / she / it fiillerinde -s var mı?
+- [ ] Girişte görüşüm ya da ana fikrim açık mı?
+- [ ] Her gelişme paragrafında tek fikir ve onu destekleyen bir açıklama ya da örnek var mı?
+- [ ] Geniş zamanda he / she / it fiili -s aldı mı? (he works; ama he can work, he doesn't work)
 - [ ] Her cümlede özne ve fiil var mı?
 - [ ] a / an / the eksik mi?
-- [ ] 250 kelimeyi geçtim mi?
+- [ ] En az 250 kelime var mı?
 
 ## Kendine puan ver
 

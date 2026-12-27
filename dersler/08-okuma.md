@@ -15,8 +15,9 @@
 |---|---|
 | Main idea / purpose | Bütün paragrafları kapsayan şık. Tek paragrafı anlatan şık dar, metinde olmayan şık geniştir. |
 | Detail | Cümleyi metinde bul. Doğru şık aynı şeyi **başka kelimelerle** söyler. |
-| NOT mentioned / NOT true | Üç şıkkı metinde bul, kalan cevaptır. |
-| "it / they / that" refers to | Bir önceki cümleye git, şıkkı zamirin yerine koyup oku. |
+| NOT mentioned | Üç şıkkı metinde bul, kalan cevaptır. |
+| NOT true | Üç şık metne uyar, metinle çelişen cevaptır. |
+| "it / they / that" refers to | Önce aynı cümleye, sonra önceki cümlelere bak. Şıkkı zamirin yerine koyup oku. |
 | Closest in meaning | Kelimeyi bilmesen de cümledeki sebep–sonuçtan çıkar. |
 | Inferred | Metinde yazmaz ama yazandan **kesin** çıkar. Fazla ileri giden şık yanlıştır. |
 | Why does the writer mention | Örneğin kendisi değil, örnekten önceki ya da sonraki fikir cevaptır. |

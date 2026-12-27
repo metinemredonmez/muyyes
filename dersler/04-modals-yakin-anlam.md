@@ -31,10 +31,11 @@
 | haven't ... for two years | The last time ... was two years ago |
 | not as ... as | less ... than / daha ... olan öteki |
 | No other ... as ... as | the most ... |
-| regret not + Ving | wish + had V3 |
+| regret not + Ving (geçmişte yapmadım) | wish + had V3 |
 | It is possible that | may / might / could |
 | I'm sure that | must / can't |
-| unless | only if / if ... not |
+| unless | if ... not |
+| can't ... unless | can ... only if |
 | not allowed | mustn't |
 | not necessary | don't have to / needn't |
 | put off | postpone |
@@ -46,19 +47,19 @@ Boşluk olmayan sorularda anlamca **en yakın** cümleyi seç.
 
 <!-- test:modals -->
 
-**1.** The lights are off and nobody is answering the door. They \_\_\_\_ be at home.
+**1.** The lights are off and nobody is answering the door, so they \_\_\_\_ be at home.
 
-A) should  
+A) can't  
 B) must  
 C) needn't  
-D) can't
+D) should
 
-**2.** You \_\_\_\_ bring any food; everything will be provided.
+**2.** You \_\_\_\_ bring any food, but you can if you like.
 
-A) don't have to  
-B) can't  
-C) shouldn't have  
-D) mustn't
+A) can't  
+B) shouldn't have  
+C) mustn't  
+D) don't have to
 
 **3.** I failed the exam. I \_\_\_\_ harder.
 
@@ -133,11 +134,11 @@ D) Students don't have to use their phones during the exam.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **D** · Olumsuz kesin tahmin "mustn't" değil "can't" ile yapılır.
-2. **A** · don't have to = gerek yok. mustn't = yasak. En sık karıştırılan ikili budur.
+1. **A** · Olumsuz kesin tahmin "mustn't" değil "can't" ile yapılır.
+2. **D** · don't have to = gerek yok. mustn't = yasak. En sık karıştırılan ikili budur.
 3. **B** · should have + V3: yapmalıydım ama yapmadım (pişmanlık).
 4. **C** · needn't have + V3: gereksizdi ama yapıldı.
-5. **D** · must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.
+5. **D** · Burada must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.
 6. **A** · had better = güçlü tavsiye. "daha iyi" anlamıyla ilgisi yoktur.
 7. **D** · possible = may / might / could have + V3.
 8. **A** · too + sıfat + to V1 = so + sıfat + that + can't/couldn't.
