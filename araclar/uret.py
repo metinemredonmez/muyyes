@@ -1,0 +1,96 @@
+"""sorular.txt ve PLAN'dan sorular.js'i, derslerdeki testleri, README ve Basla.html planını üretir.
+Çalıştır: python3 araclar/uret.py"""
+import html, json, pathlib, random, re
+
+KOK = pathlib.Path(__file__).resolve().parent.parent
+DEPO = 'https://github.com/metinemredonmez/muyyes/blob/main/'
+D = 'dersler/'
+# (gün, yapılacak iş, kelime grubu). [yazı](dosya) bağlantıları iki biçime de çevrilir.
+PLAN = [
+ ('28 Ara Pzt', f'YADYO’yu ara. [Ders 1: Sınav haritası]({D}01-sinav-haritasi.md), sonra **1. deneme**: [Deneme.pdf](Deneme.pdf) ve [Writing.pdf](Writing.pdf) (okul üniforması konusu)', '1'),
+ ('29 Ara Sal', f'Yanlış analizi, [Ders 2: Zamanlar]({D}02-zamanlar.md)', '2'),
+ ('30 Ara Çar', f'[Ders 3: Bağlaçlar]({D}03-baglaclar.md) ve 1 okuma metni', '3'),
+ ('31 Ara Per', f'[Ders 10: Yazma]({D}10-yazma.md), 1 giriş ve 1 gelişme paragrafı', '4'),
+ ('1 Oca Cum', f'[Ders 9: Dinleme]({D}09-dinleme.md) ve [Ders 6]({D}06-bosluk-doldurma-kelime.md) Test 1', '5'),
+ ('2 Oca Cmt', '**2. essay**, 50 dk: küresel ısınma. Ardından 1 dinleme', '6'),
+ ('3 Oca Paz', 'Tekrar, yarım gün dinlenme', '1–6'),
+ ('4 Oca Pzt', f'[Ders 4: Modals ve yakın anlam]({D}04-modals-yakin-anlam.md)', '7'),
+ ('5 Oca Sal', f'[Ders 8: Okuma]({D}08-okuma.md)', '8'),
+ ('6 Oca Çar', f'[Ders 7: Cümle ve diyalog]({D}07-cumle-diyalog.md) ve 1 dinleme', '9'),
+ ('7 Oca Per', '**3. essay**, 50 dk: üniversitede yapay zekâ. Ardından 1 okuma metni', '10'),
+ ('8 Oca Cum', f'[Ders 5: If, passive, relative]({D}05-if-passive-relative.md). Saat ve salon duyurusunu kontrol et', '7–10'),
+ ('9 Oca Cmt', f'[Ders 6]({D}06-bosluk-doldurma-kelime.md) Test 2 ve 3', 'hepsi'),
+ ('10 Oca Paz', f'**2. deneme**: [Test.html](Test.html) ya da [yazılı hali]({D}12-deneme-2.md), 4. essay ile birlikte', '–'),
+ ('11–12 Oca', 'En düşük iki bölümünün derslerini ve testlerini yeniden çöz', 'yanlışlar'),
+ ('13 Oca Çar', '**5. essay** (çevrimiçi eğitim) ve [100_sample_exam.pdf](100_sample_exam.pdf) metin I ve II. Metin III ilk denemeyle aynı', 'yanlışlar'),
+ ('14 Oca Per', 'Hafif tekrar. Kimlik, kalem, silgi, salon. Erken uyu', '–'),
+ ('15 Oca Cum', '**SINAV**', '–'),
+]
+
+def oku(metin):
+    setler, s, soru, blok = [], None, None, None
+    for ham in metin.splitlines():
+        l = ham.strip()
+        if blok:
+            if l == '@son': blok = None
+            elif l: s[blok].append(l)
+        elif not l or l.startswith('// '): continue
+        elif l.startswith('## '):
+            k, b = (x.strip() for x in l[3:].split('|'))
+            s = {'id': k, 'baslik': b, 'metin': [], 'dinle': [], 'sorular': []}; setler.append(s)
+        elif l in ('@metin', '@dinle'): blok = l[1:]
+        elif l[:2] == '* ':
+            assert soru['dogru'] is None, ('iki doğru şık', soru); soru['dogru'] = l[2:]; soru['siklar'].append(l[2:])
+        elif l[:2] == '- ': soru['siklar'].append(l[2:])
+        elif l[:2] == '> ': soru['neden'] = l[2:]
+        else:
+            soru = {'kok': l.replace(' // ', '\n'), 'siklar': [], 'dogru': None, 'neden': ''}; s['sorular'].append(soru)
+    for s in setler:
+        for q in s['sorular']:
+            n = 3 if s['dinle'] else 4
+            assert q['dogru'] and q['neden'] and len(q['siklar']) == n == len(set(q['siklar'])), (s['id'], q)
+            random.Random(s['id'] + q['kok']).shuffle(q['siklar'])
+            q['dogru'] = q['siklar'].index(q['dogru'])
+    return setler
+
+kacis = lambda t: html.escape(t, quote=False).replace('_', r'\_').replace('*', r'\*')
+
+def md(s, bas):
+    c = []
+    if s['metin']: c += ['\n\n'.join('> ' + kacis(p) + '\n>' for p in s['metin']).replace('\n>\n\n>', '\n>\n>').rstrip('\n>'), '']
+    cevap = []
+    for i, q in enumerate(s['sorular'], bas):
+        bosluk = re.fullmatch(r'\(\d+\)', q['kok'])
+        kok = '' if bosluk else ' ' + '  \n'.join(kacis(x) for x in q['kok'].split('\n'))
+        sik = [f'{"ABCD"[j]}) {kacis(o)}' for j, o in enumerate(q['siklar'])]
+        c += [f'**{i}.** ' + ' · '.join(sik) if bosluk else f'**{i}.**{kok}\n\n' + '  \n'.join(sik), '']
+        cevap.append(f'{i}. **{"ABCD"[q["dogru"]]}** · {kacis(q["neden"])}')
+    if s['dinle']: c += ['<details>', '<summary>Dinleme metni (çözdükten sonra aç)</summary>', '', '\n\n'.join(kacis(p) for p in s['dinle']), '', '</details>', '']
+    c += ['<details>', '<summary>Cevaplar ve nedenleri</summary>', '', '\n'.join(cevap), '', '</details>']
+    return '\n'.join(c)
+
+def doldur(yol, desen, uret):
+    t = yol.read_text(encoding='utf-8'); y, n = re.subn(desen, uret, t, flags=re.S)
+    yol.write_text(y, encoding='utf-8'); return n
+
+setler = oku((KOK / 'araclar/sorular.txt').read_text(encoding='utf-8'))
+(KOK / 'sorular.js').write_text('// araclar/uret.py üretir, elle değiştirme.\nconst SETLER = ' + json.dumps(setler, ensure_ascii=False, indent=1) + ';\n', encoding='utf-8')
+ad = {s['id']: s for s in setler}; kullanilan = []
+def test(m):
+    kullanilan.append(m[1])
+    return f'<!-- test:{m[1]}{m[2] or ""} -->\n\n{md(ad[m[1]], int((m[2] or " start=1").split("=")[1]))}\n\n<!-- /test -->'
+for f in sorted((KOK / 'dersler').glob('*.md')):
+    doldur(f, r'<!-- test:([\w-]+)( start=\d+)? -->.*?<!-- /test -->', test)
+assert sorted(kullanilan) == sorted(ad), set(ad) ^ set(kullanilan)
+
+def baglanti(m):
+    hedef = DEPO + m[2] if m[2].endswith('.md') else m[2]
+    return f'<a href="{hedef}" target="_blank">{m[1]}</a>'
+def web(t): return re.sub(r'\[(.+?)\]\((.+?)\)', baglanti, re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', t))
+for _, t, _ in PLAN:
+    for h in re.findall(r'\]\((.+?)\)', t): assert (KOK / h).exists(), h
+tablo = '| Gün | Ne yapılacak | Kelime grubu |\n|---|---|---|\n' + ''.join(f'| {g} | {t} | {k} |\n' for g, t, k in PLAN)
+assert doldur(KOK / 'README.md', r'<!-- plan -->.*?<!-- /plan -->', lambda m: f'<!-- plan -->\n{tablo}<!-- /plan -->') == 1
+satir = '<tr><th scope="col">Gün</th><th scope="col">Ne yapılacak</th><th scope="col">Kelime</th></tr>' + ''.join(f'<tr><th scope="row">{g}</th><td>{web(t)}</td><td>{k}</td></tr>' for g, t, k in PLAN)
+assert doldur(KOK / 'Basla.html', r'<table>.*?</table>', lambda m: f'<table>{satir}</table>') == 1
+print(len(setler), 'test,', sum(len(s['sorular']) for s in setler), 'soru; doğru şık dağılımı', [sum(q['dogru'] == i for s in setler for q in s['sorular']) for i in range(4)])

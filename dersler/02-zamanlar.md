@@ -1,0 +1,153 @@
+# Ders 2 · Zamanlar
+
+**Ne zaman:** 29 Aralık · **Nerede çıkar:** boşluk doldurma, cümle tamamlama
+
+## Önce ipucu kelimeyi bul
+
+| Cümlede bunu görürsen | Seç | Örnek |
+|---|---|---|
+| every day, usually, genel doğru | Present simple | Water boils at 100 °C. |
+| now, at the moment | Present continuous | She is sleeping now. |
+| yesterday, ago, in 2015 | Past simple | He left two hours ago. |
+| while, when (süren iş) | Past continuous | While I was cooking, he called. |
+| since, for, yet, already, so far, in recent years | Present perfect | I have lived here since 2019. |
+| for/since + hâlâ sürüyor | Present perfect continuous | It has been raining for hours. |
+| by the time + past | Past perfect | By the time I arrived, they had left. |
+| this time tomorrow | Future continuous | This time tomorrow I will be flying. |
+| by 2030, by next year | Future perfect | By June, I will have finished. |
+
+## En çok kaçan üç nokta
+
+**1. Zaman bağlacından sonra will gelmez.** when, as soon as, until, before, after, by the time, once
+
+- Doğru: I'll call you when I **get** home.
+- Yanlış: ~~when I will get home~~
+
+**2. Past simple mı, present perfect mi?** Bitmiş belli bir zaman varsa past simple.
+
+- I **saw** him yesterday. (belli zaman)
+- I **have seen** him three times this week. (hafta bitmedi)
+
+**3. used to ailesi**
+
+| Kalıp | Anlam |
+|---|---|
+| used to + V1 | eskiden yapardım |
+| be used to + Ving | alışkınım |
+| get used to + Ving | alışmak |
+
+## Test
+
+<!-- test:zamanlar -->
+
+**1.** By the time we got to the cinema, the film \_\_\_\_.
+
+A) has already started  
+B) already starts  
+C) had already started  
+D) will already start
+
+**2.** I \_\_\_\_ this book for three weeks, and I still haven't finished it.
+
+A) read  
+B) have been reading  
+C) am reading  
+D) was reading
+
+**3.** While my sister \_\_\_\_ dinner, the lights suddenly went out.
+
+A) was preparing  
+B) had prepared  
+C) prepares  
+D) has prepared
+
+**4.** The number of people who work from home \_\_\_\_ sharply since 2020.
+
+A) rose  
+B) has risen  
+C) had risen  
+D) is rising
+
+**5.** This time next week we \_\_\_\_ on a beach in Antalya.
+
+A) lie  
+B) will be lying  
+C) have been lying  
+D) will have lain
+
+**6.** By the end of next year, the company \_\_\_\_ more than fifty new shops.
+
+A) has opened  
+B) will be opening  
+C) will have opened  
+D) opens
+
+**7.** When the teacher finally walked in, the students \_\_\_\_ for almost half an hour, so they were bored.
+
+A) are waiting  
+B) have been waiting  
+C) wait  
+D) had been waiting
+
+**8.** Water \_\_\_\_ at a lower temperature in the mountains than at sea level.
+
+A) boils  
+B) has boiled  
+C) is boiling  
+D) boiled
+
+**9.** I'm sorry, but the manager \_\_\_\_ her office ten minutes ago.
+
+A) had left  
+B) has left  
+C) left  
+D) leaves
+
+**10.** As soon as you \_\_\_\_ the results, please give me a call.
+
+A) got  
+B) would get  
+C) will get  
+D) get
+
+**11.** My grandfather \_\_\_\_ to work by bicycle when he was young, but now he takes the bus.
+
+A) gets used to going  
+B) is used to going  
+C) has gone  
+D) used to go
+
+**12.** It is the first time she \_\_\_\_ abroad on her own.
+
+A) travels  
+B) has travelled  
+C) had travelled  
+D) travelled
+
+<details>
+<summary>Cevaplar ve nedenleri</summary>
+
+1. **C** · "By the time + past simple" varsa önce biten iş past perfect olur (had + V3).
+2. **B** · "for three weeks" ve hâlâ sürüyor: present perfect continuous.
+3. **A** · Süren iş past continuous, onu bölen kısa olay past simple.
+4. **B** · "since 2020" bugüne kadar demektir: present perfect. "The number of" tekil fiil alır.
+5. **B** · "This time next week" o anda sürüyor olacak iş: future continuous.
+6. **C** · "By + gelecek zaman" o tarihe kadar bitmiş olacak iş: future perfect.
+7. **D** · Geçmişteki bir andan önce süren iş: past perfect continuous.
+8. **A** · Genel doğru: present simple.
+9. **C** · "ago" gördüğünde past simple seç; present perfect "ago" ile kullanılmaz.
+10. **D** · when, as soon as, until, before, after'dan sonra gelecek anlamında bile "will" gelmez.
+11. **D** · "used to + V1" bırakılmış eski alışkanlık. "be used to + Ving" alışkın olmak.
+12. **B** · "It is the first time..." kalıbı present perfect ister. "It was the first time..." olsaydı past perfect olurdu.
+
+</details>
+
+<!-- /test -->
+
+## Daha fazlası
+
+- [Present perfect simple ve continuous](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/present-perfect-simple-continuous)
+- [Past perfect](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect)
+- [Gelecek zaman biçimleri](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous)
+
+**Bugünün işi:** Dünkü denemedeki her yanlışın yanına nedenini tek cümleyle yaz, sonra bu testi çöz.

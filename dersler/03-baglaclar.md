@@ -1,0 +1,142 @@
+# Ders 3 · Bağlaçlar
+
+**Ne zaman:** 30 Aralık · **Nerede çıkar:** her bölümde, Writing dahil
+
+## Tek soru sor: boşluktan sonra ne var?
+
+| Anlam | + cümle (özne + fiil) | + isim / Ving | Yeni cümle başı |
+|---|---|---|---|
+| Zıtlık | although, even though, while, whereas | despite, in spite of | However, Nevertheless |
+| Sebep | because, since, as | because of, due to | |
+| Sonuç | so | | Therefore, As a result |
+| Amaç | so that | | |
+| Koşul | if, unless, as long as, provided that | | Otherwise |
+| Önlem | in case | in case of | |
+| Ekleme | | as well as, in addition to | In addition, Moreover |
+
+Amaç için **to / in order to** + V1 kullanılır: She left early **in order to** catch the bus.
+
+## Karıştırılanlar
+
+- **unless = if not.** You'll be late unless you hurry. (Acele etmezsen)
+- **in case** olur da diye önlem, **if** koşul. Take water in case you get thirsty.
+- **so ... that** sıfatla, **such ... that** isimle:
+  - The film was **so** good that I watched it twice.
+  - It was **such** a good film that I watched it twice.
+- **too** olumsuz sonuç verir: too heavy to carry (taşınamayacak kadar ağır).
+- **although** ile **but** aynı cümlede olmaz.
+
+## Test
+
+<!-- test:baglaclar -->
+
+**1.** \_\_\_\_ the weather was terrible, we enjoyed the trip.
+
+A) However  
+B) Despite  
+C) Because of  
+D) Although
+
+**2.** \_\_\_\_ having little experience, she got the job.
+
+A) In spite of  
+B) Because  
+C) Unless  
+D) Even though
+
+**3.** The flight was cancelled \_\_\_\_ heavy snow.
+
+A) because of  
+B) so that  
+C) because  
+D) although
+
+**4.** You won't pass the exam \_\_\_\_ you study regularly.
+
+A) as long as  
+B) in case  
+C) if  
+D) unless
+
+**5.** Take an umbrella \_\_\_\_ it rains later.
+
+A) despite  
+B) in case  
+C) so that  
+D) unless
+
+**6.** She spoke quietly \_\_\_\_ she wouldn't wake the baby.
+
+A) in order to  
+B) therefore  
+C) because  
+D) so that
+
+**7.** The city is expensive to live in. \_\_\_\_, it offers excellent job opportunities.
+
+A) Therefore  
+B) Otherwise  
+C) However  
+D) For example
+
+**8.** My brother loves crowded places, \_\_\_\_ I prefer quiet ones.
+
+A) whereas  
+B) so that  
+C) unless  
+D) since
+
+**9.** He had \_\_\_\_ a bad headache that he couldn't concentrate.
+
+A) very  
+B) too  
+C) so  
+D) such
+
+**10.** The soup was \_\_\_\_ salty that nobody could eat it.
+
+A) too  
+B) enough  
+C) such  
+D) so
+
+**11.** Prices have gone up; \_\_\_\_, many families have cut their spending.
+
+A) for instance  
+B) on the other hand  
+C) as a result  
+D) in contrast
+
+**12.** You can borrow my car \_\_\_\_ you bring it back before six.
+
+A) as long as  
+B) even though  
+C) in spite of  
+D) as well as
+
+<details>
+<summary>Cevaplar ve nedenleri</summary>
+
+1. **D** · Boşluktan sonra tam cümle (özne + fiil) var ve zıtlık gerekiyor: although.
+2. **A** · Boşluktan sonra Ving var. Zıtlık + isim/Ving: despite / in spite of.
+3. **A** · "heavy snow" isim grubu: because of. Cümle gelseydi because olurdu.
+4. **D** · unless = if not. "Düzenli çalışmazsan geçemezsin."
+5. **B** · in case: olur da, önlem için.
+6. **D** · Amaç + özne + modal: so that. "in order to"dan sonra V1 gelir.
+7. **C** · İki ayrı cümle arasında zıtlık: However + virgül.
+8. **A** · whereas / while: iki kişiyi ya da şeyi karşılaştırır.
+9. **D** · such + (a/an) + sıfat + isim + that.
+10. **D** · so + sıfat + that. İsim yoksa such kullanılmaz.
+11. **C** · İkinci cümle birincinin sonucu: as a result / therefore / consequently.
+12. **A** · as long as / provided that: şartıyla.
+
+</details>
+
+<!-- /test -->
+
+## Daha fazlası
+
+- [Zıtlık: although, despite ve diğerleri](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/contrasting-ideas-although-despite-others)
+- [so ve such](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/intensifiers-so-such)
+
+**Bugünün işi:** Testi çöz, sonra bir okuma metni aç ve gördüğün her bağlacın altını çizip görevini yaz. Öneri: [Robot teachers](https://learnenglish.britishcouncil.org/free-resources/reading/b1/robot-teachers).

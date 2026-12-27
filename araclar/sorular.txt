@@ -1,0 +1,1242 @@
+// Soru bankası. Sorular özgündür, Marmara'nın sınavından alınmamıştır.
+// ## kimlik | başlık      @metin ... @son = okuma metni      @dinle ... @son = dinleme metni
+// * doğru şık   - yanlış şık   > açıklama      // satır başında yorum      Şıkları uret.py karıştırır.
+
+## zamanlar | Zamanlar
+By the time we got to the cinema, the film ____.
+* had already started
+- has already started
+- already starts
+- will already start
+> "By the time + past simple" varsa önce biten iş past perfect olur (had + V3).
+
+I ____ this book for three weeks, and I still haven't finished it.
+* have been reading
+- am reading
+- read
+- was reading
+> "for three weeks" ve hâlâ sürüyor: present perfect continuous.
+
+While my sister ____ dinner, the lights suddenly went out.
+* was preparing
+- has prepared
+- prepares
+- had prepared
+> Süren iş past continuous, onu bölen kısa olay past simple.
+
+The number of people who work from home ____ sharply since 2020.
+* has risen
+- rose
+- is rising
+- had risen
+> "since 2020" bugüne kadar demektir: present perfect. "The number of" tekil fiil alır.
+
+This time next week we ____ on a beach in Antalya.
+* will be lying
+- will have lain
+- lie
+- have been lying
+> "This time next week" o anda sürüyor olacak iş: future continuous.
+
+By the end of next year, the company ____ more than fifty new shops.
+* will have opened
+- will be opening
+- opens
+- has opened
+> "By + gelecek zaman" o tarihe kadar bitmiş olacak iş: future perfect.
+
+When the teacher finally walked in, the students ____ for almost half an hour, so they were bored.
+* had been waiting
+- have been waiting
+- are waiting
+- wait
+> Geçmişteki bir andan önce süren iş: past perfect continuous.
+
+Water ____ at a lower temperature in the mountains than at sea level.
+* boils
+- is boiling
+- boiled
+- has boiled
+> Genel doğru: present simple.
+
+I'm sorry, but the manager ____ her office ten minutes ago.
+* left
+- has left
+- had left
+- leaves
+> "ago" gördüğünde past simple seç; present perfect "ago" ile kullanılmaz.
+
+As soon as you ____ the results, please give me a call.
+* get
+- will get
+- got
+- would get
+> when, as soon as, until, before, after'dan sonra gelecek anlamında bile "will" gelmez.
+
+My grandfather ____ to work by bicycle when he was young, but now he takes the bus.
+* used to go
+- is used to going
+- gets used to going
+- has gone
+> "used to + V1" bırakılmış eski alışkanlık. "be used to + Ving" alışkın olmak.
+
+It is the first time she ____ abroad on her own.
+* has travelled
+- travels
+- travelled
+- had travelled
+> "It is the first time..." kalıbı present perfect ister. "It was the first time..." olsaydı past perfect olurdu.
+
+## baglaclar | Bağlaçlar
+____ the weather was terrible, we enjoyed the trip.
+* Although
+- Despite
+- Because of
+- However
+> Boşluktan sonra tam cümle (özne + fiil) var ve zıtlık gerekiyor: although.
+
+____ having little experience, she got the job.
+* In spite of
+- Even though
+- Because
+- Unless
+> Boşluktan sonra Ving var. Zıtlık + isim/Ving: despite / in spite of.
+
+The flight was cancelled ____ heavy snow.
+* because of
+- because
+- so that
+- although
+> "heavy snow" isim grubu: because of. Cümle gelseydi because olurdu.
+
+You won't pass the exam ____ you study regularly.
+* unless
+- if
+- as long as
+- in case
+> unless = if not. "Düzenli çalışmazsan geçemezsin."
+
+Take an umbrella ____ it rains later.
+* in case
+- unless
+- so that
+- despite
+> in case: olur da, önlem için.
+
+She spoke quietly ____ she wouldn't wake the baby.
+* so that
+- in order to
+- because
+- therefore
+> Amaç + özne + modal: so that. "in order to"dan sonra V1 gelir.
+
+The city is expensive to live in. ____, it offers excellent job opportunities.
+* However
+- Therefore
+- For example
+- Otherwise
+> İki ayrı cümle arasında zıtlık: However + virgül.
+
+My brother loves crowded places, ____ I prefer quiet ones.
+* whereas
+- so that
+- since
+- unless
+> whereas / while: iki kişiyi ya da şeyi karşılaştırır.
+
+He had ____ a bad headache that he couldn't concentrate.
+* such
+- so
+- too
+- very
+> such + (a/an) + sıfat + isim + that.
+
+The soup was ____ salty that nobody could eat it.
+* so
+- such
+- too
+- enough
+> so + sıfat + that. İsim yoksa such kullanılmaz.
+
+Prices have gone up; ____, many families have cut their spending.
+* as a result
+- on the other hand
+- in contrast
+- for instance
+> İkinci cümle birincinin sonucu: as a result / therefore / consequently.
+
+You can borrow my car ____ you bring it back before six.
+* as long as
+- even though
+- in spite of
+- as well as
+> as long as / provided that: şartıyla.
+
+## modals | Modals ve yakın anlam
+The lights are off and nobody is answering the door. They ____ be at home.
+* can't
+- must
+- should
+- needn't
+> Olumsuz kesin tahmin "mustn't" değil "can't" ile yapılır.
+
+You ____ bring any food; everything will be provided.
+* don't have to
+- mustn't
+- can't
+- shouldn't have
+> don't have to = gerek yok. mustn't = yasak. En sık karıştırılan ikili budur.
+
+I failed the exam. I ____ harder.
+* should have studied
+- must have studied
+- may have studied
+- needn't have studied
+> should have + V3: yapmalıydım ama yapmadım (pişmanlık).
+
+You needn't have waited for me.
+* It wasn't necessary for you to wait for me, but you did.
+- You weren't able to wait for me.
+- You didn't wait for me because it wasn't necessary.
+- You shouldn't wait for me next time.
+> needn't have + V3: gereksizdi ama yapıldı.
+
+Tom must have missed the bus.
+* I'm almost sure that Tom missed the bus.
+- Tom was obliged to miss the bus.
+- It was necessary for Tom to catch the bus.
+- Tom may miss the bus.
+> must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.
+
+You had better see a doctor.
+* I strongly advise you to see a doctor.
+- You are feeling better after seeing a doctor.
+- You used to see a doctor more often.
+- You would prefer to see a doctor.
+> had better = güçlü tavsiye. "daha iyi" anlamıyla ilgisi yoktur.
+
+It is possible that she forgot about the meeting.
+* She may have forgotten about the meeting.
+- She must have forgotten about the meeting.
+- She can't have forgotten about the meeting.
+- She should have forgotten about the meeting.
+> possible = may / might / could have + V3.
+
+The test was too difficult for me to finish.
+* The test was so difficult that I couldn't finish it.
+- The test was difficult, but I managed to finish it.
+- The test was not difficult enough for me.
+- I finished the test although it was difficult.
+> too + sıfat + to V1 = so + sıfat + that + can't/couldn't.
+
+I haven't seen Ali for two years.
+* The last time I saw Ali was two years ago.
+- I saw Ali regularly for two years.
+- Ali and I first met two years ago.
+- It took me two years to find Ali.
+> "haven't ... for" = "the last time ... ago".
+
+She regrets not accepting the job offer.
+* She wishes she had accepted the job offer.
+- She is glad that she rejected the job offer.
+- She will accept the job offer if they repeat it.
+- She accepted the job offer, but now she regrets it.
+> Geçmiş pişmanlık: wish + past perfect. "not accepting" olduğuna dikkat: işi kabul etmedi.
+
+No other student in the class is as hardworking as Elif.
+* Elif is the most hardworking student in the class.
+- Elif is not as hardworking as the other students.
+- Some students in the class are more hardworking than Elif.
+- All the students in the class are as hardworking as Elif.
+> No other ... as ... as = en üstünlük (the most).
+
+Students are not allowed to use their phones during the exam.
+* Students mustn't use their phones during the exam.
+- Students don't have to use their phones during the exam.
+- Students needn't use their phones during the exam.
+- Students might not use their phones during the exam.
+> not allowed = yasak = mustn't.
+
+## yapilar | If, passive, relative ve diğer yapılar
+If I ____ you, I would accept the offer.
+* were
+- am
+- had been
+- will be
+> Type 2 (hayali şimdi): If + past, would + V1. "If I were you" kalıptır.
+
+If she had left home earlier, she ____ the train.
+* wouldn't have missed
+- won't miss
+- doesn't miss
+- hadn't missed
+> Type 3 (geçmişte olmadı): If + had V3, would have + V3.
+
+If water ____ to 100 °C at sea level, it boils.
+* is heated
+- will be heated
+- has heated
+- would be heated
+> Type 0 (genel doğru): iki taraf da present. Su ısıtılır, bu yüzden passive.
+
+I wish I ____ more time to read, but I work every day.
+* had
+- have
+- have had
+- will have
+> Şimdiki durum için dilek: wish + past simple.
+
+The old bridge ____ by a French engineer in 1890.
+* was built
+- built
+- has been built
+- had built
+> Köprü yapmaz, yapılır: passive. "in 1890" belli tarih: past simple passive.
+
+The report ____ at the moment, so you can't read it yet.
+* is being written
+- is writing
+- has written
+- was written
+> Şu anda yapılıyor: am/is/are being + V3.
+
+The woman ____ car was stolen called the police.
+* whose
+- who
+- which
+- whom
+> Boşluktan sonra ona ait bir isim (car) var: whose.
+
+My hometown, ____ is famous for its castle, attracts many tourists.
+* which
+- that
+- where
+- who
+> Virgüllü (ek bilgi) cümlede "that" kullanılmaz. Hemen fiil geldiği için "where" de olmaz.
+
+This is the café ____ we first met.
+* where
+- which
+- whose
+- when
+> Yer + tam cümle (we first met): where.
+
+She asked me where ____.
+* I lived
+- did I live
+- do I live
+- lived I
+> Dolaylı soruda soru düzeni kalkar: özne + fiil.
+
+He told me that he ____ the email the day before.
+* had sent
+- has sent
+- sends
+- will send
+> Dolaylı anlatımda zaman bir geri gider: sent → had sent. "yesterday" → "the day before".
+
+I can't repair the computer myself, so I'm going to ____.
+* have it repaired
+- have repaired it
+- repair it
+- be repaired
+> Başkasına yaptırmak: have + nesne + V3.
+
+People say that he is very rich.
+* He is said to be very rich.
+- He says that he is very rich.
+- People told him to be very rich.
+- He was said to have been very rich.
+> People say that he is... = He is said to be... Zaman aynı kalır; "was said to have been" geçmişi anlatır.
+
+____ in a small village, he wasn't used to the noise of the city.
+* Having grown up
+- Grow up
+- To grow up
+- He grew up
+> Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).
+
+## bosluk1 | Boşluk doldurma 1: Uyku
+@metin
+Most adults need between seven and eight hours of sleep, (1) ____ many people get far less. Scientists have found that a lack of sleep has a negative (2) ____ on memory and concentration. When we sleep, the brain organises the information it has (3) ____ in during the day. (4) ____ we sleep too little, this process is interrupted and we forget things more easily. Sleep is also important (5) ____ our physical health. People who regularly sleep less than six hours are more (6) ____ to catch colds. One common reason for poor sleep is the use of phones in bed, because the light (7) ____ screens tells the brain that it is still daytime. Experts therefore advise people to (8) ____ off their devices an hour before bedtime. It is also a good idea to go to bed (9) ____ the same time every night. If you follow this advice, you will probably feel much (10) ____ in the morning.
+@son
+(1)
+* but
+- so
+- because
+- unless
+> "Gerekiyor ama çok daha az uyuyorlar": zıtlık.
+
+(2)
+* effect
+- affect
+- reason
+- cause
+> have an effect on: üzerinde etkisi olmak. "affect" fiildir.
+
+(3)
+* taken
+- given
+- made
+- done
+> take in information: bilgiyi almak, özümsemek.
+
+(4)
+* If
+- Although
+- So
+- Unless
+> Koşul: çok az uyursak süreç bozulur.
+
+(5)
+* for
+- of
+- with
+- by
+> important for: için önemli.
+
+(6)
+* likely
+- possible
+- probably
+- able
+> be likely to + V1: olasılığı yüksek olmak. "possible" kişi öznesiyle bu kalıpta kullanılmaz.
+
+(7)
+* from
+- since
+- at
+- until
+> the light from screens: ekranlardan gelen ışık.
+
+(8)
+* switch
+- take
+- fall
+- put
+> switch off: kapatmak. take off çıkarmak/havalanmak, put off ertelemek.
+
+(9)
+* at
+- in
+- on
+- to
+> at the same time: aynı saatte.
+
+(10)
+* better
+- good
+- best
+- well
+> much + karşılaştırma: much better.
+
+## bosluk2 | Boşluk doldurma 2: Şehir bahçeleri
+@metin
+In recent years, urban gardens (1) ____ popular in many large cities. People who live in flats (2) ____ have a garden of their own, so they share a piece of land with their neighbours. Each member is responsible (3) ____ a small area (4) ____ they can grow vegetables, herbs or flowers. These gardens do more than (5) ____ fresh food. They also bring together people who would never have met (6) ____. In addition, children who (7) ____ up in the city learn where their food comes from. Of course, there are some problems. Land in city centres is expensive, and some gardens (8) ____ to close because the owners wanted to build offices. (9) ____ these difficulties, the number of urban gardens continues to grow, and many city councils now (10) ____ them with money and equipment.
+@son
+(1)
+* have become
+- became
+- had become
+- are become
+> "In recent years" → present perfect.
+
+(2)
+* rarely
+- always
+- already
+- yet
+> Bahçeleri olmadığı için ortak alan kullanıyorlar: rarely (nadiren).
+
+(3)
+* for
+- of
+- to
+- about
+> responsible for: -den sorumlu.
+
+(4)
+* where
+- which
+- who
+- what
+> Yer + tam cümle: where.
+
+(5)
+* provide
+- providing
+- provided
+- provides
+> do more than + V1: yapmaktan fazlasını yapmak.
+
+(6)
+* otherwise
+- therefore
+- although
+- despite
+> otherwise: başka türlü, yoksa.
+
+(7)
+* grow
+- bring
+- come
+- take
+> grow up: büyümek. bring up: büyütmek (nesne ister).
+
+(8)
+* have had
+- must
+- should
+- can
+> Boşluktan sonra "to" var: have had to. must, should, can'den sonra "to" gelmez.
+
+(9)
+* Despite
+- Although
+- Because of
+- However
+> "these difficulties" isim grubu + zıtlık: despite.
+
+(10)
+* support
+- avoid
+- prevent
+- borrow
+> support sb with: ile desteklemek.
+
+## kelime | Kelime, edat ve phrasal verb
+The manager turned ____ our offer because it was too low.
+* down
+- up
+- on
+- into
+> turn down: reddetmek.
+
+I'm looking forward to ____ you next week.
+* seeing
+- see
+- have seen
+- be seen
+> look forward to + Ving. Buradaki "to" edattır.
+
+Smoking was banned in restaurants in order to ____ public health.
+* protect
+- prevent
+- avoid
+- reduce
+> protect: korumak. prevent: önlemek (kötü bir şeyi).
+
+She is very good ____ solving problems.
+* at
+- on
+- for
+- to
+> good at + Ving: -de iyi.
+
+We have run out ____ milk, so I'm going to the shop.
+* of
+- from
+- off
+- with
+> run out of: bitmek, tükenmek.
+
+The government has ____ new measures to reduce traffic.
+* taken
+- done
+- given
+- held
+> take measures: önlem almak.
+
+He apologised ____ being late.
+* for
+- about
+- of
+- to
+> apologise for + Ving (neden), apologise to + kişi.
+
+The teacher asked us to hand ____ our essays by Friday.
+* in
+- up
+- down
+- off
+> hand in: teslim etmek.
+
+Our town depends ____ tourism.
+* on
+- of
+- from
+- to
+> depend on: -e bağlı olmak.
+
+You should pay ____ to the road signs.
+* attention
+- care
+- notice
+- interest
+> pay attention to: dikkat etmek. (take care, take notice)
+
+## tamamlama | Cümle tamamlama
+I'll call you ____.
+* as soon as I arrive at the hotel
+- as soon as I will arrive at the hotel
+- when I arrived at the hotel
+- until I arrive at the hotel
+> Zaman bağlacından sonra "will" gelmez.
+
+The film was so boring ____.
+* that half of the audience left
+- than the one we saw last week
+- to watch it until the end
+- which nobody liked it
+> so + sıfat + that + sonuç.
+
+____, he managed to finish the marathon.
+* Despite the pain in his knee
+- Although the pain in his knee
+- Because his knee was hurting
+- However his knee was painful
+> Zıtlık + isim grubu: despite.
+
+Not only does she speak three languages, ____.
+* but she also writes novels
+- but also writes she novels
+- and she neither writes novels
+- so does she write novels
+> Not only ..., but (özne) also ...
+
+By the time the police arrived, ____.
+* the thieves had escaped through the window
+- the thieves have escaped through the window
+- the thieves will escape through the window
+- the thieves are escaping through the window
+> By the time + past simple → past perfect.
+
+The more you practise, ____.
+* the more confident you become
+- you become more confident than
+- the most confident you become
+- as confident as you become
+> The more ..., the more ...: ne kadar ... o kadar ...
+
+If I had known about the traffic, ____.
+* I would have taken the metro
+- I will take the metro
+- I take the metro
+- I had taken the metro
+> If + had V3 → would have + V3.
+
+She moved to a smaller flat ____.
+* in order to save money
+- so that save money
+- because of save money
+- in case saving money
+> in order to + V1. so that'ten sonra özne gerekir.
+
+Hardly anyone came to the concert ____.
+* because it hadn't been advertised well
+- although the tickets were very expensive
+- despite it was raining
+- so that the tickets were cheap
+> "Neredeyse kimse gelmedi, çünkü iyi duyurulmamıştı." Anlam ve dilbilgisi birlikte uyan tek şık.
+
+My parents have lived in the same house ____.
+* since they got married
+- since ten years
+- for they got married
+- when they get married
+> since + başlangıç noktası, for + süre.
+
+## diyalog | Diyalog tamamlama
+A: I've got a job interview tomorrow and I'm really nervous. // B: ____ // A: That's a good idea. Could you ask me some questions now?
+* Why don't we practise together?
+- I've never had an interview in my life.
+- You should have prepared last week.
+- I hope the company is near your house.
+> "That's a good idea" bir öneriye cevaptır.
+
+A: How long will it take to repair my laptop? // B: ____ // A: That's too long. I need it for a presentation on Friday.
+* At least ten days, I'm afraid.
+- It will cost about fifty pounds.
+- We can do it while you wait.
+- You bought it two years ago.
+> "too long" süre söylendiğini gösterir.
+
+A: Excuse me, is this seat taken? // B: ____ // A: Thanks. The train is really crowded today.
+* No, please sit down.
+- Yes, my friend is coming back.
+- I'd like a window seat.
+- Yes, I took it yesterday.
+> "taken" = dolu. Teşekkür ettiğine göre yer boş.
+
+A: You look tired. Didn't you sleep well? // B: ____ // A: Maybe you should ask them to turn the music down.
+* Not really. My neighbours had a party until three.
+- I slept like a baby, thank you.
+- No, I drank too much coffee.
+- Yes, I went to bed early.
+> "them" ve "music" ipucu: komşular ve parti.
+
+A: Have you decided what to study at university? // B: ____ // A: Really? But you've always hated science!
+* Yes, I've chosen biology.
+- Not yet. It's a difficult decision.
+- Yes, I'm going to study literature.
+- No, I'd rather start working.
+> "hated science" cevabın fen dalı olduğunu gösterir.
+
+A: I'm thinking of buying a second-hand car. // B: ____ // A: You're right. I'll ask my uncle; he is a mechanic.
+* Make sure someone checks the engine first.
+- New cars are becoming more expensive.
+- My car is five years old now.
+- I sold my car last month.
+> "You're right" + "mechanic": bir tavsiyeye cevap.
+
+A: Did you enjoy the museum? // B: ____ // A: What a pity! You should have checked the opening hours online.
+* We couldn't even get in because it was closed.
+- It was fantastic, especially the paintings.
+- There was a long queue, but we got in.
+- The tickets were more expensive than I thought.
+> "opening hours" kapalı olduğunu gösterir.
+
+A: Shall we eat out tonight? // B: ____ // A: Fine. Then I'll cook and you can do the washing-up.
+* I'd rather stay in; I'm trying to save money.
+- Great, I'll book a table.
+- Sure, what time shall we meet?
+- I know a nice Italian restaurant.
+> Evde yemek yapılacağına göre dışarı çıkma teklifi reddedildi.
+
+## okuma1 | Okuma alıştırması: Fix It, Don't Throw It
+@metin
+(1) When a toaster stops working, most people throw it away and buy a new one. Repairing it often costs more than replacing it, and many shops no longer offer repairs at all. In 2009, however, a Dutch journalist called Martine Postma decided to do something about this. She organised an event in Amsterdam where volunteers helped visitors to repair their broken things for free. She called it a "repair café". Today there are thousands of similar events around the world.
+
+(2) The idea is simple. Once or twice a month, people bring broken lamps, torn clothes, old bicycles or silent radios to a community centre. Volunteers who are good with tools sit down with them and try to solve the problem together. The visitors are not customers; they are expected to watch, ask questions and, if possible, do part of the work themselves. While they are waiting, they can drink coffee and chat with others.
+
+(3) Not everything can be saved. Some modern products are glued together, so they cannot be opened without breaking them. Spare parts may be hard to find or surprisingly expensive. A considerable number of objects leave the café in the same condition as when they arrived. Even so, few visitors go home disappointed, because they have at least learned why the object failed.
+
+(4) Supporters argue that the greatest benefit is not the money people save. A repaired lamp keeps a little waste out of the rubbish dump, but the experience can change the way its owner thinks. Somebody who has repaired one object tends to look at the next broken one differently. The cafés also connect generations: retired engineers and tailors, whose skills were once taken for granted, suddenly find that younger people are eager to learn from them.
+
+(5) Critics point out that such events are too small to solve the problem of electronic waste. That is probably true. Real change will require companies to design products that last longer and can be opened with an ordinary screwdriver. Nevertheless, as more people discover that repair is possible, they may begin to demand exactly that.
+@son
+What is the main purpose of the text?
+* To describe a repair movement and what it can and cannot achieve
+- To explain how to fix common household objects
+- To persuade readers to become professional repairers
+- To compare Dutch shops with shops in other countries
+> Metin hem yararlarını (2. ve 4. paragraf) hem sınırlarını (3. ve 5.) anlatıyor. Diğer şıklar ya çok dar ya da metinde yok.
+
+According to paragraph 1, why do people usually replace broken things?
+* It is often cheaper than repairing them.
+- They enjoy shopping for new products.
+- Repair shops do poor work.
+- Volunteers charge too much.
+> "Repairing it often costs more than replacing it."
+
+What is expected of the visitors?
+* To take part in the repair as much as they can
+- To pay the volunteers a small fee
+- To bring their own tools
+- To leave the object and collect it later
+> "expected to watch, ask questions and, if possible, do part of the work themselves."
+
+The word "them" in the phrase "sit down with them" (paragraph 2) refers to ____.
+* the people who bring broken things
+- the volunteers
+- the tools
+- the broken lamps
+> Gönüllüler kiminle oturuyor? Eşya getiren kişilerle.
+
+Why are few visitors disappointed when an object cannot be repaired?
+* They understand what went wrong with it.
+- They get their money back.
+- They receive a new object instead.
+- The volunteers promise to try again.
+> "they have at least learned why the object failed."
+
+It can be inferred from paragraph 4 that retired engineers and tailors ____.
+* feel that their knowledge is now valued
+- earn more money than before
+- prefer to work alone
+- no longer remember their skills
+> Eskiden değeri bilinmeyen beceriler (taken for granted) şimdi gençlerin öğrenmek istediği şey.
+
+The word "that" at the end of the text refers to ____.
+* products that last longer and can be opened easily
+- a larger number of repair cafés
+- cheaper electronic goods
+- better rubbish collection
+> Bir önceki cümle: "products that last longer and can be opened with an ordinary screwdriver."
+
+## d2-a | Deneme 2 · Use of English · Part A
+@metin
+Honey bees are among the most useful insects in the world, (1) ____ not because of the honey they make. When a bee (2) ____ a flower to collect food, it carries pollen from one plant to (3) ____. Without this service, many fruits and vegetables (4) ____ disappear from our tables. In the last few decades, farmers in many countries (5) ____ that they are losing more and more of their bees. There is no single reason (6) ____ this. Chemicals used in farming, the loss of wild flowers and a small parasite all play a (7) ____. Some farmers now have to (8) ____ bees from companies which transport them from field to field in lorries. Ordinary people can help, too. Even a few pots of flowers on a balcony can (9) ____ a difference, especially if the flowers bloom (10) ____ different times of the year.
+@son
+(1)
+* but
+- so
+- or
+- since
+> "Yararlılar ama nedeni bal değil": zıtlık.
+
+(2)
+* visits
+- will visit
+- visited
+- is visited
+> Genel doğru ve when'den sonra will yok: present simple.
+
+(3)
+* another
+- other
+- each other
+- every other
+> from one plant to another: birinden ötekine. "other" tek başına kullanılmaz.
+
+(4)
+* would
+- must
+- had to
+- need
+> Without ... = if we didn't have ...: would + V1.
+
+(5)
+* have noticed
+- notice
+- had noticed
+- were noticing
+> "In the last few decades" → present perfect.
+
+(6)
+* for
+- to
+- in
+- with
+> reason for: -in nedeni.
+
+(7)
+* part
+- job
+- place
+- game
+> play a part / role in: rol oynamak.
+
+(8)
+* rent
+- lend
+- earn
+- owe
+> rent from: kiralamak. lend = ödünç vermek (to).
+
+(9)
+* make
+- do
+- take
+- get
+> make a difference: fark yaratmak.
+
+(10)
+* at
+- in
+- on
+- to
+> at different times: farklı zamanlarda.
+
+## d2-b | Deneme 2 · Use of English · Part B, C, D
+We had better leave now ____.
+* if we want to catch the last bus
+- unless we want to catch the last bus
+- so that we caught the last bus
+- because we caught the last bus
+> "Son otobüse yetişmek istiyorsak şimdi çıksak iyi olur."
+
+No one told me ____.
+* that the meeting had been cancelled
+- that had the meeting been cancelled
+- the meeting to cancel
+- about the meeting was cancelled
+> tell sb that + düz cümle düzeni, geçmişin geçmişi: had been cancelled.
+
+Although he had studied medicine for six years, ____.
+* he decided to become a musician
+- but he decided to become a musician
+- so he became a doctor
+- because he wanted to be a musician
+> Although ile but aynı cümlede kullanılmaz.
+
+I'd rather you didn't smoke in here.
+* I don't want you to smoke in here.
+- I prefer smoking in here.
+- You don't have to smoke in here.
+- You weren't smoking in here.
+> would rather + kişi + past: başkasından bir şey istemek.
+
+The concert had to be put off because the singer was ill.
+* The concert was postponed as the singer was ill.
+- The concert stopped when the singer became ill.
+- The singer performed although she was ill.
+- The singer became ill after the concert.
+> put off = postpone (ertelemek); as = because.
+
+Unless it stops raining, we can't go hiking.
+* We can go hiking only if it stops raining.
+- We can go hiking even if it rains.
+- We went hiking after it stopped raining.
+- We can't go hiking if it stops raining.
+> unless = if not. "Yağmur durmazsa gidemeyiz" = "ancak durursa gidebiliriz".
+
+A: Excuse me, this jacket I bought here yesterday has a hole in the sleeve. // B: ____ // A: No, I'd prefer to get my money back, please.
+* I'm so sorry. Would you like a new one instead?
+- Do you still have the receipt?
+- It looks very good on you.
+- What size do you usually wear?
+> "No, I'd prefer..." bir teklifin reddidir.
+
+A: I haven't seen you at the gym lately. // B: ____ // A: I hope it gets better soon. When can you start again?
+* I hurt my back a few weeks ago.
+- I've found a cheaper gym.
+- I've been going in the mornings.
+- I was there yesterday evening.
+> "I hope it gets better soon" bir sağlık sorununa cevaptır.
+
+A: Would you mind working this Saturday? // B: ____ // A: Don't worry, I'll ask somebody else then.
+* I'm afraid it's my daughter's birthday.
+- Not at all. What time should I come?
+- No problem, I need the extra money.
+- Of course not. I'm free all day.
+> Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all" evet demektir.
+
+A: What did you think of the service at the new restaurant? // B: ____ // A: So did I, but the food was worth it.
+* I thought we waited far too long.
+- I haven't been there yet.
+- I don't think it was slow.
+- I think it's closed on Mondays.
+> "So did I" olumlu, past simple bir cümleye katılmaktır; "but" yorumun olumsuz olduğunu gösterir.
+
+## d2-r1 | Deneme 2 · Reading · Text I: The Art of Putting Things Off
+@metin
+(1) Almost everyone delays unpleasant tasks from time to time. We clean the kitchen when we should be writing a report, or watch "just one more" video the night before an exam. This habit is called procrastination, and for a long time it was seen simply as laziness or poor time management. Today many psychologists see it differently.
+
+(2) According to these researchers, procrastination has more to do with emotions than with time. A difficult task makes us feel bored, anxious or unsure of ourselves. By avoiding the task, we avoid the feeling, at least for a while. The relief is real, but it does not last. The task is still there, there is now less time to do it, and we also feel guilty. As a result, starting becomes even harder than before.
+
+(3) This explains why the usual advice, such as buying a diary or making a strict timetable, often fails. A timetable tells us when to work, but it does nothing about the discomfort that made us run away in the first place.
+
+(4) What does help, then? One useful method is to make the first step ridiculously small: not "write the essay" but "open the document and write one sentence". Such a step is too small to be frightening, and once we have begun, continuing is surprisingly easy. Another is to remove temptations before they appear, for example by leaving the phone in a different room.
+
+(5) Perhaps the most unexpected finding concerns the way we talk to ourselves. In one study, students who forgave themselves for putting off their preparation for a first exam procrastinated less before the next one. Those who were hard on themselves did not improve as much. Being kind to ourselves, it seems, is not an excuse for doing nothing; it may be what allows us to start again.
+@son
+What is the main idea of the text?
+* Procrastination is mainly about avoiding bad feelings, and it can be reduced.
+- People who procrastinate are lazier than other people.
+- A good timetable is the best cure for procrastination.
+- Students procrastinate more than people who work.
+> 2. paragraf nedeni (duygular), 4. ve 5. paragraflar çözümü veriyor.
+
+In the past, procrastination was generally thought to be ____.
+* a sign of laziness or bad planning
+- an emotional problem
+- a serious illness
+- a useful habit
+> "seen simply as laziness or poor time management."
+
+According to paragraph 2, when people avoid a difficult task, they ____.
+* feel better only for a short time
+- forget about the task completely
+- become better at managing their time
+- usually finish it more quickly
+> "The relief is real, but it does not last."
+
+Why does the writer mention a timetable in paragraph 3?
+* To show that it does not deal with the real cause of the problem
+- To recommend it to people who are often late
+- To explain how to prepare one correctly
+- To prove that a diary is more useful
+> "it does nothing about the discomfort..."
+
+The word "Another" in paragraph 4 refers to another ____.
+* method
+- step
+- document
+- essay
+> "One useful method is... Another (method) is..."
+
+The word "temptations" in paragraph 4 is closest in meaning to ____.
+* things that attract us away from our work
+- tasks that we are afraid of
+- rules that we have to follow
+- rewards that we get after working
+> Örnek ipucu veriyor: telefonu başka odaya bırakmak.
+
+The study mentioned in paragraph 5 suggests that ____.
+* forgiving yourself can help you to delay less in the future
+- students who are strict with themselves get the highest marks
+- few students prepare for their first exam
+- being hard on yourself is the quickest way to improve
+> "students who forgave themselves... procrastinated less before the next one."
+
+## d2-r2 | Deneme 2 · Reading · Text II: The Return of the Wolf
+@metin
+(1) At the beginning of the twentieth century, wolves were regarded as a danger in the United States. They killed farm animals, so the government paid hunters to remove them. By the end of the 1920s, there were no wolf packs left in Yellowstone, the country's oldest national park. Few people at the time thought that this was a loss.
+
+(2) The consequences appeared slowly. Elk, the large deer that wolves used to hunt, grew in number and ate the young trees along the rivers. Fewer trees meant fewer places for birds to nest, and beavers, which need trees to build their dams, almost vanished from parts of the park. Park rangers tried to control the elk themselves, but the results were never satisfactory.
+
+(3) In 1995, after years of argument, wolves were brought to Yellowstone from Canada. Local farmers were worried about their cattle, and some of them went to court to stop the project. In the end, they were unsuccessful, although an organisation agreed to pay for animals killed by wolves.
+
+(4) Since then, the number of elk has dropped, and in many places young trees have grown tall again. Birds and beavers have returned to some valleys. Newspapers and videos often present this as a simple story in which the wolf saved the park.
+
+(5) Scientists are more careful. They agree that wolves matter, but they point out that other things changed in the same period: bears became more common, the weather was drier and people hunted elk outside the park. Moreover, some damaged areas have still not recovered. Nature, they say, is not a machine in which one missing part can be put back and everything works as before.
+@son
+Wolves disappeared from Yellowstone because ____.
+* hunters were paid to kill them
+- elk ate all their food
+- they moved north to Canada
+- the trees in the park were cut down
+> "the government paid hunters to remove them."
+
+Which of the following is NOT mentioned as a result of the growing number of elk?
+* Farmers lost their land.
+- There were fewer young trees by the rivers.
+- Birds had fewer places to nest.
+- Beavers became rare in some areas.
+> NOT sorusunda üç şıkkı metinde bul, kalan cevaptır.
+
+The word "vanished" in paragraph 2 is closest in meaning to ____.
+* disappeared
+- increased
+- arrived
+- improved
+> Ağaç azaldı, kunduz ağaca muhtaç: yok oldu.
+
+The word "they" in "In the end, they were unsuccessful" (paragraph 3) refers to ____.
+* the farmers who went to court
+- the wolves from Canada
+- the cattle
+- the people who supported the project
+> Bir önceki cümlenin öznesi: "some of them went to court".
+
+What do we learn about the project in 1995?
+* It went ahead although some people were against it.
+- It was cancelled before it began.
+- All the local farmers supported it.
+- It cost less than people had expected.
+> Çiftçiler durdurmaya çalıştı ama başaramadı.
+
+What do scientists think of the popular story about the wolf?
+* It is too simple.
+- It is completely false.
+- It has been fully proved.
+- It is dangerous for wolves.
+> "They agree that wolves matter, but..." Yani tamamen yanlış değil, eksik.
+
+## d2-r3 | Deneme 2 · Reading · Text III: Working Less, Doing the Same?
+@metin
+(1) For most of the last hundred years, the five-day working week has seemed as natural as the seasons. In fact, it is a fairly recent invention; before that, many factory workers had only Sunday off. Now some companies are asking whether it is time for the next step: a four-day week without a cut in pay.
+
+(2) In 2022, sixty-one companies in the United Kingdom took part in a six-month experiment. Their employees, around 2,900 people in total, worked fewer hours but received their full salary. In return, they promised to try to produce as much as before.
+
+(3) The organisers reported encouraging results. On average, the companies' income stayed about the same, while many workers said that they felt less stressed and found it easier to combine their jobs with family life. The number of people who left their jobs also fell. When the trial ended, most of the companies decided to go on with the shorter week.
+
+(4) How is it possible to do the same work in less time? The companies did not simply ask people to work faster. They looked for wasted time. Meetings were shortened or replaced by brief messages, and some offices introduced "quiet hours" in which nobody was allowed to interrupt a colleague.
+
+(5) However, the trial does not prove that the idea would work everywhere. The companies had volunteered, so they probably believed in the plan from the beginning. It is also easier to save time in an office than in a hospital or a school, where somebody has to be present every day. In such places, a four-day week would mean hiring more staff, and that costs money.
+
+(6) Even many supporters of the idea accept this. They do not claim that every workplace should close on Fridays. Their point is that we should stop measuring work by the number of hours people spend at their desks.
+@son
+In paragraph 1, the writer suggests that the five-day week ____.
+* is not as old as people may think
+- was invented by factory workers
+- is the most natural way of working
+- will disappear in a few years
+> "In fact, it is a fairly recent invention."
+
+During the experiment, the employees ____.
+* worked fewer hours for the same pay
+- worked the same number of hours in four days
+- accepted a lower salary
+- decided how much they should earn
+> "worked fewer hours but received their full salary."
+
+Which of the following is NOT reported as a result of the experiment?
+* The companies earned much more money.
+- Many workers felt less stress.
+- Fewer people left their jobs.
+- Family life became easier to organise.
+> Gelir "stayed about the same", artmadı.
+
+According to paragraph 4, the companies saved time mainly by ____.
+* reducing unnecessary activities
+- making people work faster
+- employing more people
+- letting people work from home
+> "They looked for wasted time."
+
+The word "interrupt" in paragraph 4 is closest in meaning to ____.
+* disturb
+- help
+- pay
+- criticise
+> "quiet hours" ipucu: kimse kimseyi bölmüyor.
+
+Why does the writer mention that the companies had volunteered?
+* To suggest that the results may not be true for all companies
+- To praise the companies for their courage
+- To explain why the experiment was so cheap
+- To show that the workers were not paid
+> 5. paragrafın ilk cümlesi ana fikri veriyor: her yerde işe yarayacağı kanıtlanmadı.
+
+What do supporters of the idea mainly believe?
+* Work should not be judged by hours alone.
+- Every workplace should close on Fridays.
+- Hospitals should be the first to change.
+- Employees should be paid by the hour.
+> Son cümle.
+
+## d2-l1 | Deneme 2 · Listening · Part A: Radyo söyleşisi
+@dinle
+Host: Welcome back to City Voices. My guest today is Laura Bennett, who gave up a career in law to bake bread. Laura, was baking always your dream?
+Laura: Not at all. As a child, I wanted to be a vet. I only started baking at university, because the bread in our student kitchen was awful.
+Host: So why did you leave your job as a lawyer?
+Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.
+Host: How did your family react?
+Laura: My mother was surprisingly calm. My father didn't speak to me about it for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!
+Host: What was the hardest part of the first year?
+Laura: Everyone warns you about getting up at three in the morning, but I got used to that quickly. What really surprised me was the paperwork. I thought I had left that behind. Luckily, my legal training helped, so I didn't have to pay anyone to do it.
+Host: And you deliver your bread by bicycle?
+Laura: Yes. It began as a way to save money, because I couldn't afford a van. Then customers started taking photos of the bike, and it became our best advertisement. I could buy a van now, but I won't.
+Host: What's next? More shops?
+Laura: Two people have offered me money to open new branches, but I said no. I'd like to offer evening classes instead, so that people can bake at home.
+Host: Won't you lose customers that way?
+Laura: My accountant says so! But I think people who understand bread buy better bread.
+@son
+Laura started baking because ____.
+* the bread where she lived as a student was bad
+- it had been her dream since childhood
+- her mother taught her how to do it
+> Çeldirici: "was baking always your dream?" sorusuna "Not at all" diyor.
+
+Laura left her job as a lawyer because ____.
+* she couldn't see the results of her work quickly
+- the working hours were too long
+- the stress was making her ill
+> "Actually, I could handle those" iki çeldiriciyi eler.
+
+At first, Laura's father ____.
+* was unhappy with her decision
+- stayed very calm
+- said it was his idea
+> Sakin olan anne. "his idea" şimdi söylediği şey; soru "At first" diyor.
+
+What surprised Laura in the first year?
+* The amount of paperwork
+- Getting up very early
+- The cost of hiring an expert
+> "What really surprised me was the paperwork."
+
+Laura still uses a bicycle because ____.
+* it is good publicity for the bakery
+- she can't afford a van
+- she doesn't like driving
+> "couldn't afford" geçmişteydi; şimdi "best advertisement".
+
+What would Laura like to do next?
+* Teach people how to bake
+- Open new branches
+- Sell her bakery
+> "offer evening classes instead."
+
+## d2-l2 | Deneme 2 · Listening · Part B: Belgesel
+@dinle
+Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance comes out of the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.
+Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.
+Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the ground is frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.
+Narrator: The vault opened in 2008. Today it holds more than one million samples from almost every country. The seeds do not belong to Norway, however. Each box remains the property of the country or organisation that sent it, and no one else is allowed to open it.
+Narrator: Many people expected that the vault would not be needed for a very long time. In fact, the first request came in 2015. Scientists who had worked in Syria had been forced to leave their seed bank near the city of Aleppo because of the war. They took seeds out of Svalbard, planted them in Lebanon and Morocco, and later sent new seeds back.
+Narrator: The vault itself has had problems, too. In 2016, unusually warm weather caused water to run into the entrance tunnel. No seeds were damaged, but engineers rebuilt the tunnel to make it waterproof. It was a useful reminder: even one of the safest places on earth is not completely safe from a changing climate.
+@son
+The seed vault is located ____.
+* inside a mountain
+- under the sea
+- in a Norwegian city
+> "a tunnel leads... into the rock."
+
+According to the speaker, seeds are sometimes lost because ____.
+* equipment breaks down
+- scientists sell them
+- farmers plant too many of them
+> "as simple as a broken freezer."
+
+What is the main purpose of the vault in Svalbard?
+* To keep copies for other seed banks
+- To develop new kinds of plants
+- To sell seeds to farmers
+> "Svalbard was built as a backup." Yeni bitki geliştirmek diğer bankaların işi.
+
+What is the most important reason for choosing this island?
+* The ground is always frozen.
+- It is far from most wars.
+- It is high above the sea.
+> Üçü de söyleniyor; "Above all" en önemlisini gösterir.
+
+Who owns the seeds in the vault?
+* Those who sent them
+- The government of Norway
+- An international company
+> "Each box remains the property of the country or organisation that sent it."
+
+The first request for seeds in 2015 ____.
+* came earlier than many people had expected
+- was refused because of the war
+- was made by scientists in Norway
+> "Many people expected... In fact..." beklentinin tersini haber verir.
+
+What did the scientists who had worked in Syria do?
+* They later returned new seeds to the vault.
+- They planted the seeds near Aleppo.
+- They kept all the seeds for themselves.
+> "later sent new seeds back." Aleppo ayrıldıkları yer.
+
+In 2016, warm weather ____.
+* caused water to enter the tunnel
+- damaged some of the seeds
+- stopped the electric cooling
+> "No seeds were damaged."
+
+## d2-l3 | Deneme 2 · Listening · Part C: Dizi eleştirisi
+@dinle
+Reviewer: Good evening and welcome to Screen Time. Two new series started this week, and they couldn't be more different. Let's begin with The Last Ferry, a mystery set on a small Scottish island. On the night of a storm, a ferry arrives with nobody on board. It sounds like a typical ghost story, but it isn't. The writer, Helen Marsh, says that she got the idea from a newspaper report which she read on holiday, not from a dream, as some websites claim.
+Reviewer: The story moves slowly, and you will have to be patient during the first two episodes. After that, though, I simply couldn't stop watching. What makes it special is the sound: the wind, the waves, the long silences. Watch it with good headphones if you can. The only weak point is the ending, which explains too much. I would have preferred a bit of mystery.
+Reviewer: Next, Table for Nine, a comedy about a family who run a restaurant together. The star is Marco Bellini. You probably know him as the serious detective in City of Rain, so it's a surprise to find out how funny he can be. The jokes come quickly, and each episode is only twenty-five minutes long.
+Reviewer: Critics have complained that the story is not very original, and they're right: we've all seen angry chefs before. But the family feels real, probably because three of the actors are actually brothers and sisters. My children loved it, and so did my mother, which hardly ever happens.
+Reviewer: So, if you want something that the whole family can enjoy on a Sunday evening, choose Table for Nine. If you prefer to watch alone in the dark, take The Last Ferry.
+@son
+The idea for The Last Ferry came from ____.
+* a newspaper report
+- a dream
+- an old ghost story
+> "not from a dream, as some websites claim."
+
+The reviewer says that The Last Ferry ____.
+* gets exciting after a slow start
+- is boring from beginning to end
+- is too fast to follow
+> "After that, though, I simply couldn't stop watching."
+
+What did the reviewer NOT like about The Last Ferry?
+* The ending
+- The sound
+- The actors
+> "The only weak point is the ending."
+
+Marco Bellini is well known for ____.
+* a serious role
+- his comedies
+- a cooking programme
+> "the serious detective in City of Rain."
+
+The reviewer agrees with the critics that Table for Nine ____.
+* is not very original
+- is too long
+- is not funny
+> "and they're right."
+
+The reviewer recommends Table for Nine to ____.
+* families who want to watch something together
+- people who enjoy mysteries
+- viewers who prefer to watch alone
+> "something that the whole family can enjoy."

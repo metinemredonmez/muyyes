@@ -1,0 +1,101 @@
+<!doctype html><html lang=tr><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>MÜYYES • Testler</title>
+<style>body{background:#edf3f6;color:#132d43;font:17px/1.55 system-ui;margin:24px auto;max-width:920px;padding:0 12px}section,header{background:white;padding:22px;border-radius:15px;margin-bottom:15px}header{background:#123755;color:white}h1,h2,h3,p{margin:0 0 12px}a{color:#08635e;font-weight:650}header a{color:#aff5de}button,input{font:inherit;padding:7px 12px;border-radius:6px;border:1px solid #789}button{background:#07675f;color:white;cursor:pointer;margin:0 6px 6px 0}button.ikinci{background:white;color:#07675f}:focus-visible{outline:3px solid #e08a00;outline-offset:2px}small{letter-spacing:1px}
+.liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}.liste a{display:block;padding:12px;border:1px solid #c6d3da;border-radius:10px;text-decoration:none}.liste span{display:block;font-weight:400;font-size:15px;color:#46606f}
+fieldset{border:0;border-top:1px solid #d5dfe5;padding:14px 0 4px;margin:0;min-width:0}legend{float:left;width:100%;font-weight:650;white-space:pre-line;margin-bottom:6px}legend+*{clear:both}fieldset label{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}fieldset label:hover{background:#f0f6f5}
+label.dogru{background:#dcf3e6}label.yanlis{background:#fbe3df}.neden{margin:6px 0 10px;padding:8px 10px;background:#f4f7f9;border-radius:8px;font-size:16px}.metin{background:#f8fafb;border-left:4px solid #9bb8c4;padding:12px 14px;margin-bottom:14px}.sonuc{font-weight:650}.uyari{background:#fff4dc;padding:10px 12px;border-radius:8px}#sayac{position:sticky;top:0;background:#123755;color:white;padding:8px 14px;border-radius:0 0 10px 10px;margin-bottom:12px;z-index:1}[hidden]{display:none!important}</style>
+<header><small>MARMARA • İNGİLİZCE HAZIRLIK</small><h1>Testler ve 2. deneme</h1><p>Sorular özgündür, Marmara'nın sınavından alınmamıştır. Cevapların bu tarayıcıda saklanır.</p><a href="Basla.html">Çalışma defteri ve 1. deneme</a> · <a href="#">Bütün testler</a> · <a href="https://github.com/metinemredonmez/muyyes#dersler" target="_blank">Dersler</a></header>
+<main id="ana"></main>
+<script src="sorular.js"></script>
+<script>
+const DENEME=[['Use of English',['d2-a','d2-b']],['Reading',['d2-r1','d2-r2','d2-r3']],['Listening',['d2-l1','d2-l2','d2-l3']]]
+const ad=Object.fromEntries(SETLER.map(s=>[s.id,s])), ana=document.getElementById('ana')
+const el=(t,o={},...c)=>{const e=Object.assign(document.createElement(t),o);e.append(...c);return e}
+const oku=k=>{try{return JSON.parse(localStorage.getItem('muyyes-'+k))||{}}catch{return {}}}
+const yaz=(k,v)=>{try{localStorage.setItem('muyyes-'+k,JSON.stringify(v))}catch{}}
+let cevap=oku('cevap'), puan=oku('puan'), bitti=oku('bitti'), tik
+
+function liste(){
+  const konu=SETLER.filter(s=>!s.id.startsWith('d2-')), d=el('div',{className:'liste'})
+  for(const s of konu)d.append(el('a',{href:'#'+s.id},s.baslik,el('span',{},s.sorular.length+' soru'+(s.id in puan?' · en iyi '+puan[s.id]+'/100':''))))
+  ana.append(el('section',{},el('h2',{},'Konu testleri'),d),
+    el('section',{},el('h2',{},'2. deneme'),el('p',{},'60 soru ve bir essay. 10 Ocak için ayrıldı, önceden açma.'),el('div',{className:'liste'},el('a',{href:'#deneme2'},'2. denemeyi aç',el('span',{},'deneme2' in puan?'son ortalama '+puan.deneme2+'/100':'Use of English, Reading, Listening, Writing')))))
+}
+function soruKutusu(s,q,i,no){
+  const anahtar=s.id+'/'+i, f=el('fieldset'), bos=/^\(\d+\)$/.test(q.kok)
+  f.append(el('legend',{},no+'. '+(bos?'':q.kok)))
+  q.siklar.forEach((o,j)=>{const r=el('input',{type:'radio',name:anahtar,value:j,checked:cevap[anahtar]===j});r.onchange=()=>{cevap[anahtar]=j;yaz('cevap',cevap)};f.append(el('label',{},r,' '+'ABCD'[j]+') '+o))})
+  return f
+}
+function degerlendir(kutu,s){
+  let d=0,b=0
+  s.sorular.forEach((q,i)=>{const f=kutu.querySelectorAll('fieldset')[i],c=cevap[s.id+'/'+i];if(c===q.dogru)d++;if(c===undefined)b++
+    f.querySelectorAll('label').forEach((l,j)=>{l.className=j===q.dogru?'dogru':j===c?'yanlis':'';l.firstChild.disabled=true})
+    f.querySelector('.neden')?.remove();f.append(el('div',{className:'neden'},(c===q.dogru?'Doğru. ':c===undefined?'Boş. Cevap '+'ABCD'[q.dogru]+'. ':'Yanlış. Cevap '+'ABCD'[q.dogru]+'. ')+q.neden))})
+  kutu.querySelector('.dinlemeMetni')?.removeAttribute('hidden')
+  return [d,b]
+}
+function sil(idler){for(const id of idler)for(const k of Object.keys(cevap))if(k.startsWith(id+'/'))delete cevap[k];yaz('cevap',cevap)}
+
+// Dinleme: cihazın İngilizce sesiyle, her kayıt iki kez
+const konus=window.speechSynthesis; let oynayan=0
+function dur(){oynayan++;konus?.cancel()}
+async function sesler(){if(!konus)return [];for(let i=0;i<10&&!konus.getVoices().length;i++)await new Promise(r=>setTimeout(r,150));return konus.getVoices().filter(v=>/^en[-_](GB|US)/i.test(v.lang))}
+const iyi=['Samantha','Daniel','Google UK English Female','Google UK English Male','Google US English','Microsoft Aria','Microsoft Guy','Microsoft Zira','Microsoft David','Kate','Serena','Arthur','Alex']
+async function dinlet(s,durum){
+  dur();const ben=oynayan,v=await sesler()
+  if(ben!==oynayan)return
+  if(!v.length){durum.textContent='Bu cihazda İngilizce ses bulunamadı. Başka bir tarayıcı dene ya da Ders 9’daki kayıtları kullan.';return}
+  // macOS'taki şaka sesleri (Bells, Boing...) karışmasın: bilinen sesler yoksa yalnız cihazın varsayılan İngilizce sesi
+  const bilinen=iyi.map(n=>v.find(x=>x.name.startsWith(n))).filter(Boolean), secilen=bilinen.length?bilinen.slice(0,2):[v.find(x=>x.default)||v[0]]
+  const kisi=[...new Set(s.dinle.map(l=>l.split(':')[0]))], bekle=ms=>new Promise(r=>setTimeout(r,ms))
+  for(let tur=1;tur<=2;tur++){
+    durum.textContent=tur+'. dinleme çalıyor…'
+    for(const l of s.dinle){const k=l.indexOf(':'),n=kisi.indexOf(l.slice(0,k))
+      for(const c of l.slice(k+1).match(/[^.!?]+[.!?]+/g)||[l.slice(k+1)]){
+        if(ben!==oynayan)return
+        const hata=await new Promise(r=>{const u=new SpeechSynthesisUtterance(c.trim());u.voice=secilen[n%secilen.length];u.lang=u.voice.lang;u.rate=.95;const bekci=setTimeout(()=>r('ses başlamadı'),6000);t0=Date.now();u.onstart=()=>clearTimeout(bekci);u.onend=()=>{clearTimeout(bekci);r(c.trim().length>25&&Date.now()-t0<250?'tarayıcı sesi kapalı':0)};u.onerror=e=>{clearTimeout(bekci);r(e.error)};konus.speak(u)})
+        if(ben!==oynayan)return
+        if(hata){dur();durum.textContent='Ses çalınamadı ('+hata+'). Sesi aç, yeniden dene ya da sayfayı Chrome veya Safari’de aç.';return}}
+      await bekle(350)}
+    if(tur===1){durum.textContent='Kısa ara. Boş kalan sorularına bak.';await bekle(5000);if(ben!==oynayan)return}}
+  durum.textContent='Kayıt bitti.'
+}
+function testKutusu(s,bas,baslik){
+  const k=el('section',{},el('h2',{},baslik||s.baslik))
+  if(s.id==='modals')k.append(el('p',{},'Boşluk olmayan sorularda anlamca en yakın cümleyi seç.'))
+  if(s.metin.length)k.append(el('div',{className:'metin'},...s.metin.map(p=>el('p',{},p))))
+  if(s.dinle.length){const d=el('p',{className:'sonuc'},'Önce soruları oku, sonra dinle.');d.setAttribute('role','status')
+    const b=el('button',{type:'button'},'Dinle (2 kez)'),x=el('button',{type:'button',className:'ikinci'},'Durdur')
+    b.onclick=()=>dinlet(s,d);x.onclick=()=>{dur();d.textContent='Durduruldu.'}
+    k.append(el('div',{},b,x),d,el('div',{className:'metin dinlemeMetni',hidden:true},el('h3',{},'Dinleme metni'),...s.dinle.map(p=>el('p',{},p))))}
+  s.sorular.forEach((q,i)=>k.append(soruKutusu(s,q,i,bas+i)));return k
+}
+function tek(s){
+  const k=testKutusu(s,1),out=el('p',{className:'sonuc'});out.setAttribute('role','status')
+  const b=el('button',{type:'button'},'Cevapları kontrol et'),y=el('button',{type:'button',className:'ikinci'},'Baştan çöz')
+  const goster=()=>{const [d,bos]=degerlendir(k,s),p=Math.round(100*d/s.sorular.length);out.textContent=d+'/'+s.sorular.length+' doğru · '+p+'/100'+(bos?' · '+bos+' boş (sınavda boş bırakma)':'');return p}
+  b.onclick=()=>{const p=goster();puan[s.id]=Math.max(p,puan[s.id]||0);yaz('puan',puan);bitti[s.id]=1;yaz('bitti',bitti)}
+  y.onclick=()=>{sil([s.id]);delete bitti[s.id];yaz('bitti',bitti);ciz()}
+  k.append(b,y,out);ana.append(k);if(bitti[s.id])goster()
+}
+function deneme(){
+  const say=el('div',{id:'sayac'},'Süre başlamadı'),bs=el('button',{type:'button'},'60 dakikayı başlat')
+  bs.onclick=()=>{clearInterval(tik);const son=Date.now()+36e5;const f=()=>{const t=Math.max(0,Math.ceil((son-Date.now())/1000));say.textContent=t?Math.floor(t/60)+':'+String(t%60).padStart(2,'0')+' kaldı · Use of English 20 dk, Reading 40 dk':'Süre bitti, Listening’e geç';if(!t)clearInterval(tik)};f();tik=setInterval(f,500)}
+  ana.append(say,el('section',{},el('h2',{},'2. deneme'),el('p',{},'1. Önce Writing: 50 dakika, en az 250 kelime. Sayaç ve kelime sayacı için ',el('a',{href:'Basla.html',target:'_blank'},'çalışma defterini'),' aç. Bir konu seç:'),
+    el('ul',{},el('li',{},'Some people think that university students should work part-time while they are studying. Do you agree or disagree?'),el('li',{},'What are the causes and/or effects of stress among young people?')),
+    el('p',{},'2. Sonra Use of English ve Reading: 60 dakika. 3. En son Listening. Sınavda Listening başlayınca geri dönülmez.'),bs))
+  const kutular=[]
+  for(const [ad1,idler] of DENEME){let no=1;for(const id of idler){const s=ad[id],k=testKutusu(s,no,s.baslik.replace('Deneme 2 · ',''));no+=s.sorular.length;kutular.push([ad1,s,k]);ana.append(k)}}
+  const w=el('input',{type:'number',min:0,max:100,placeholder:'0–100',value:puan.writing2??''}),out=el('div',{className:'sonuc'});w.setAttribute('aria-label','Writing notu');out.setAttribute('role','status')
+  const b=el('button',{type:'button'},'Denemeyi bitir'),y=el('button',{type:'button',className:'ikinci'},'Baştan çöz')
+  const goster=()=>{const t={};let bos=0;for(const [a,s,k] of kutular){const [d,x]=degerlendir(k,s);t[a]=(t[a]||0)+5*d;bos+=x}
+    const top=Object.values(t).reduce((a,c)=>a+c),n=w.value===''?NaN:+w.value,gec=n>=0&&n<=100
+    out.replaceChildren(...Object.entries(t).map(([a,p])=>el('p',{},a+': '+p+'/100')),el('p',{},gec?'Ortalama: '+(top+n)/4+(top+n>=240?' · Baraj geçildi':' · Baraj için toplam '+(240-top-n)+' puan daha gerekli'):w.value===''?(240-top>100?'Writing’den 100 alsan bile 60 ortalamaya yetmiyor.':'60 ortalama için Writing’den en az '+Math.max(0,240-top)+' gerekli.'):'Writing notu 0 ile 100 arasında olmalı.'),...(bos?[el('p',{className:'uyari'},bos+' soru boş. Yanlış doğruyu götürmediği için sınavda hiçbirini boş bırakma.')]:[]))
+    if(gec){puan.deneme2=(top+n)/4;puan.writing2=n;yaz('puan',puan)}}
+  b.onclick=()=>{dur();clearInterval(tik);goster();bitti.deneme2=1;yaz('bitti',bitti)}
+  y.onclick=()=>{sil(DENEME.flatMap(d=>d[1]));delete bitti.deneme2;yaz('bitti',bitti);ciz()}
+  ana.append(el('section',{},el('h2',{},'Sonuç'),el('p',{},'Writing notunu Ders 10’daki tabloyla kendin ver, bilmiyorsan boş bırak. ',w),b,y,out));if(bitti.deneme2)goster()
+}
+function ciz(){dur();clearInterval(tik);ana.replaceChildren();const h=decodeURIComponent(location.hash.slice(1));h==='deneme2'?deneme():ad[h]&&!h.startsWith('d2-')?tek(ad[h]):liste();scrollTo(0,0)}
+addEventListener('hashchange',ciz);addEventListener('pagehide',dur);ciz()
+</script></html>
