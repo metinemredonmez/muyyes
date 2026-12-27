@@ -155,7 +155,7 @@ D) Students don't have to use their phones during the exam.
 
 ## Daha fazlası
 
-- [Geçmişle ilgili tahmin ve beklentiler](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/modals-have)
+- [Geçmişle ilgili tahmin ve beklentiler](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/probability)
 
 - [Şimdiye dair tahmin](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-present)
 - [Geçmişe dair tahmin](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/modals-deductions-about-past)
