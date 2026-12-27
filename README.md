@@ -35,6 +35,16 @@ Hazırlıkta okuyorsan 29–31 Aralık'ta 2. ara sınavın var. Önce ona çalı
 
 **Her gün ilk 10 dakika:** `Hizli.html` ile o günün kelime grubu ve bir bölümün kartları. Telefonda: [Hızlı hazırlık](dersler/13-hizli-hazirlik.md) ve [Ders 11](dersler/11-kelime-listesi.md).
 
+## Kurulum
+
+Kurulacak program, `.env` ya da sertifika yok. Depoyu çek, `Hizli.html`, `Test.html` ve `Basla.html` dosyalarını tarayıcıda aç:
+
+```bash
+gh repo clone metinemredonmez/muyyes
+```
+
+`araclar/` içindeki soru ya da kartları değiştirdiysen `python3 araclar/uret.py` çalıştır. Hatalı içerikte durur, doğruysa sayfaları ve dersleri yeniden üretir.
+
 ## Dersler
 
 | Ders | Konu | Test |
