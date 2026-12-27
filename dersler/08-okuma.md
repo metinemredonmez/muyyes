@@ -51,7 +51,7 @@ Süre: 13 dakika.
 
 (3) Her şey kurtarılamaz. Bazı modern ürünler yapıştırılmıştır, bu yüzden kırılmadan açılamaz. Yedek parça bulmak zor ya da şaşırtıcı derecede pahalı olabilir. Hatırı sayılır miktarda eşya kafeden geldiği gibi ayrılır. Yine de çok az ziyaretçi eve hayal kırıklığıyla döner, çünkü en azından eşyanın neden bozulduğunu öğrenmişlerdir.
 
-(4) Destekçiler, en büyük faydanın insanların biriktirdiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerileri bir zamanlar sıradan görülen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.
+(4) Destekçiler, en büyük faydanın insanların tasarruf ettiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerilerinin değeri bir zamanlar bilinmeyen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.
 
 (5) Eleştirenler, bu tür etkinliklerin elektronik atık sorununu çözemeyecek kadar küçük olduğuna dikkat çeker. Bu muhtemelen doğru. Gerçek değişim, şirketlerin daha uzun ömürlü ve sıradan bir tornavidayla açılabilen ürünler tasarlamasını gerektirecek. Yine de daha çok insan tamirin mümkün olduğunu keşfettikçe tam da bunu talep etmeye başlayabilir.
 

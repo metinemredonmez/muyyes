@@ -161,7 +161,7 @@ D) I thought we waited far too long.
 16. **B** · unless = if not. "Yağmur durmazsa gidemeyiz" = "ancak durursa gidebiliriz".<br>*Türkçesi:* Yağmur durmazsa yürüyüşe gidemeyiz. → Yalnızca yağmur durursa yürüyüşe gidebiliriz.
 17. **A** · "No, I'd prefer..." bir teklifin reddidir.<br>*Türkçesi:* A: Affedersiniz, dün buradan aldığım bu ceketin kolunda delik var. B: ... A: Hayır, paramı geri almayı tercih ederim, lütfen. → B: Çok özür dilerim. Yerine yenisini ister misiniz?
 18. **C** · "I hope it gets better soon" bir sağlık sorununa cevaptır.<br>*Türkçesi:* A: Son zamanlarda seni spor salonunda görmedim. B: ... A: Umarım yakında düzelir. Ne zaman yeniden başlayabilirsin? → B: Birkaç hafta önce sırtımı incittim.
-19. **D** · Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all", "hiç sakıncası yok" demektir, yani kabuldür.<br>*Türkçesi:* A: Bu cumartesi çalışır mısın? B: ... A: Merak etme, o zaman başkasına sorarım. → B: Korkarım o gün kızımın doğum günü.
+19. **D** · Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all", "hiç sakıncası yok" demektir, yani kabuldür.<br>*Türkçesi:* A: Bu cumartesi çalışmanın senin için bir sakıncası var mı? B: ... A: Merak etme, o zaman başkasına sorarım. → B: Korkarım o gün kızımın doğum günü.
 20. **D** · "So did I" olumlu, past simple bir cümleye katılmaktır; "but" yorumun olumsuz olduğunu gösterir.<br>*Türkçesi:* A: Yeni restorandaki servisi nasıl buldun? B: ... A: Ben de öyle düşündüm ama yemek buna değerdi. → B: Bence çok fazla bekledik.
 
 </details>
@@ -282,7 +282,7 @@ D) forgiving yourself can help you to delay less in the future
 
 (1) Yirminci yüzyılın başında kurtlar Amerika Birleşik Devletleri'nde tehlike olarak görülüyordu. Çiftlik hayvanlarını öldürüyorlardı, bu yüzden hükümet onları ortadan kaldırmaları için avcılara para ödedi. 1920'lerin sonunda, ülkenin en eski milli parkı Yellowstone'da hiç kurt sürüsü kalmamıştı. O dönemde bunun bir kayıp olduğunu düşünen pek yoktu.
 
-(2) Sonuçlar yavaş yavaş ortaya çıktı. Kurtların eskiden avladığı büyük geyik türü elklerin sayısı arttı ve nehir boylarındaki genç ağaçları yediler. Daha az ağaç, kuşların yuva yapacağı daha az yer demekti; baraj yapmak için ağaca ihtiyaç duyan kunduzlar parkın bazı bölgelerinden neredeyse yok oldu. Park görevlileri geyikleri kendileri kontrol etmeye çalıştı ama sonuçlar hiçbir zaman tatmin edici olmadı.
+(2) Sonuçlar yavaş yavaş ortaya çıktı. Kurtların eskiden avladığı iri bir geyik türü olan elkler çoğaldı ve nehir kıyılarındaki genç ağaçları yedi. Daha az ağaç, kuşların yuva yapacağı daha az yer demekti; baraj yapmak için ağaca ihtiyaç duyan kunduzlar parkın bazı bölgelerinden neredeyse yok oldu. Park görevlileri geyikleri kendileri kontrol etmeye çalıştı ama sonuçlar hiçbir zaman tatmin edici olmadı.
 
 (3) 1995'te, yıllar süren tartışmaların ardından, Kanada'dan Yellowstone'a kurt getirildi. Yerel çiftçiler sığırları için endişeliydi ve bazıları projeyi durdurmak için mahkemeye gitti. Sonunda başarılı olamadılar, ama bir kuruluş kurtların öldürdüğü hayvanların parasını ödemeyi kabul etti.
 
@@ -367,7 +367,7 @@ D) It is dangerous for wolves.
 <details>
 <summary>Metnin Türkçesi (önce kendin oku)</summary>
 
-(1) Son yüz yılın büyük bölümünde beş günlük çalışma haftası mevsimler kadar doğal göründü. Aslında oldukça yeni bir icattır; ondan önce birçok fabrika işçisinin yalnızca pazar günü tatildi. Şimdi bazı şirketler bir sonraki adımın zamanı gelip gelmediğini soruyor: ücret kesintisi olmadan dört günlük hafta.
+(1) Son yüz yılın büyük bölümünde beş günlük çalışma haftası mevsimler kadar doğal göründü. Aslında oldukça yeni bir icattır; ondan önce birçok fabrika işçisinin yalnızca pazar günü tatildi. Şimdi bazı şirketler bir sonraki adımın zamanının gelip gelmediğini soruyor: ücret kesintisi olmadan dört günlük hafta.
 
 (2) 2022'de Birleşik Krallık'ta altmış bir şirket altı aylık bir denemeye katıldı. Bu şirketlerin toplam yaklaşık 2.900 çalışanı vardı. Çalışanlar ortalama olarak daha az saat çalıştı ama maaşlarını tam aldı. Karşılığında eskisi kadar üretmeye çalışacaklarına söz verdiler.
 
@@ -498,7 +498,7 @@ Laura: Not at all. As a child, I wanted to be a vet. I only started baking at un
 
 Host: So why did you leave your job as a lawyer?<br>*Sunucu: Peki avukatlığı neden bıraktın?*
 
-Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.<br>*Laura: İnsanlar stres ya da uzun saatler yüzünden sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmekte ise iyi iş çıkarıp çıkarmadığını öğlene kadar bilirsin.*
+Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.<br>*Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.*
 
 Host: How did your family react?<br>*Sunucu: Ailen nasıl tepki verdi?*
 
@@ -510,7 +510,7 @@ Laura: Everyone warns you about getting up at three in the morning, but I got us
 
 Host: And you deliver your bread by bicycle?<br>*Sunucu: Ekmeklerini de bisikletle mi dağıtıyorsun?*
 
-Laura: Yes. It began as a way to save money, because I couldn't afford a van. Then customers started taking photos of the bike, and it became our best advertisement. I could buy a van now, but I won't.<br>*Laura: Evet. Para biriktirmek için başladı, çünkü minibüs alacak param yoktu. Sonra müşteriler bisikletin fotoğrafını çekmeye başladı ve en iyi reklamımız oldu. Şimdi minibüs alabilirim ama almayacağım.*
+Laura: Yes. It began as a way to save money, because I couldn't afford a van. Then customers started taking photos of the bike, and it became our best advertisement. I could buy a van now, but I won't.<br>*Laura: Evet. Masrafı azaltmak için başladı, çünkü kamyonet alacak param yoktu. Sonra müşteriler bisikletin fotoğrafını çekmeye başladı ve en iyi reklamımız oldu. Şimdi kamyonet alabilirim ama almayacağım.*
 
 Host: What's next? More shops?<br>*Sunucu: Sırada ne var? Yeni dükkânlar mı?*
 
@@ -611,11 +611,11 @@ Narrator: The vault itself has had problems, too. In 2016, unusually warm weathe
 7. **A** · "a tunnel leads... into the rock."<br>*Türkçesi:* Tohum deposu nerede bulunur? → Bir dağın içinde
 8. **C** · "as simple as a broken freezer."<br>*Türkçesi:* Konuşmacıya göre tohumlar bazen neden kaybedilir? → Ekipman bozulur.
 9. **A** · "Svalbard was built as a backup." Yeni bitki geliştirmek diğer bankaların işi.<br>*Türkçesi:* Svalbard'daki deponun ana amacı nedir? → Diğer tohum bankaları için kopya saklamak
-10. **C** · Üçü de söyleniyor; "Above all" en önemlisini gösterir.<br>*Türkçesi:* Bu adanın seçilmesinin en önemli nedeni nedir? → Tohumların çevresindeki kaya hep donmuştur.
+10. **C** · Üçü de söyleniyor; "Above all" en önemlisini gösterir.<br>*Türkçesi:* Bu adanın seçilmesinin en önemli nedeni nedir? → Tohumların çevresindeki kaya sürekli donmuş hâlde kalır.
 11. **C** · "Each box remains the property of the country or organisation that sent it."<br>*Türkçesi:* Depodaki tohumlar kime ait? → Onları gönderenlere
 12. **B** · "Many people expected... In fact..." beklentinin tersini haber verir.<br>*Türkçesi:* 2015'teki ilk tohum talebi nasıldı? → Birçok kişinin beklediğinden erken geldi.
 13. **B** · "later sent new seeds back." Aleppo ayrıldıkları yer.<br>*Türkçesi:* Suriye'de çalışmış bilim insanları ne yaptı? → Sonradan depoya yeni tohum geri gönderdiler.
-14. **A** · "No seeds were damaged."<br>*Türkçesi:* 2016'da sıcak hava neye yol açtı? → Tünele su girmesine
+14. **A** · "No seeds were damaged."<br>*Türkçesi:* 2016'da sıcak hava ... → tünele su girmesine yol açtı.
 
 </details>
 
@@ -672,7 +672,7 @@ Reviewer: Next, Table for Nine, a comedy about a family who run a restaurant tog
 
 Reviewer: Critics have complained that the story is not very original, and they're right: we've all seen angry chefs before. But the family feels real, probably because three of the actors are actually brothers and sisters. My children loved it, and so did my mother, which hardly ever happens.<br>*Eleştirmen: Eleştirmenler hikâyenin pek özgün olmadığından yakındı ve haklılar: öfkeli aşçıları hepimiz daha önce gördük. Ama aile gerçek gibi, muhtemelen oyuncuların üçü gerçekten kardeş olduğu için. Çocuklarım bayıldı, annem de öyle; bu neredeyse hiç olmaz.*
 
-Reviewer: So, if you want something that the whole family can enjoy on a Sunday evening, choose Table for Nine. If you prefer to watch alone in the dark, take The Last Ferry.<br>*Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi alın.*
+Reviewer: So, if you want something that the whole family can enjoy on a Sunday evening, choose Table for Nine. If you prefer to watch alone in the dark, take The Last Ferry.<br>*Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi seçin.*
 
 </details>
 

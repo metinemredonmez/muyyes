@@ -96,7 +96,7 @@ D) when they get married
 <summary>Cevaplar ve nedenleri</summary>
 
 1. **C** · Zaman cümleciğinde "will" gelmez: as soon as I arrive.<br>*Türkçesi:* Güvende olduğumu haber vermek için seni ... arayacağım. → otele varır varmaz
-2. **C** · so + sıfat + that + sonuç.<br>*Türkçesi:* Film o kadar sıkıcıydı ki ... → seyircilerin yarısı çıktı.
+2. **C** · so + sıfat + that + sonuç.<br>*Türkçesi:* Film o kadar sıkıcıydı ... → ki seyircilerin yarısı çıktı.
 3. **B** · Zıtlık + isim grubu: despite.<br>*Türkçesi:* ... maratonu bitirmeyi başardı. → Dizindeki ağrıya rağmen
 4. **C** · Not only ..., but (özne) also ...<br>*Türkçesi:* Yalnızca üç dil konuşmakla kalmıyor, ... → aynı zamanda roman da yazıyor.
 5. **C** · Hırsızlar polis gelmeden önce kaçmış. Önce olan iş past perfect olur.<br>*Türkçesi:* Polis gelene kadar ... → hırsızlar pencereden kaçmıştı.

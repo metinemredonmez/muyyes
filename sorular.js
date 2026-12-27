@@ -1003,7 +1003,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "hand in: teslim etmek.",
-    "tr": "Öğretmen ödevlerimizi cumaya kadar teslim etmemizi istedi."
+    "tr": "Öğretmen kompozisyonlarımızı cumaya kadar teslim etmemizi istedi."
    },
    {
     "kok": "Our town depends ____ tourism.",
@@ -1060,7 +1060,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "so + sıfat + that + sonuç.",
-    "tr": "Film o kadar sıkıcıydı ki ... → seyircilerin yarısı çıktı."
+    "tr": "Film o kadar sıkıcıydı ... → ki seyircilerin yarısı çıktı."
    },
    {
     "kok": "____, he managed to finish the marathon.",
@@ -1280,7 +1280,7 @@ const SETLER = [
    "(1) Bir ekmek kızartma makinesi bozulunca çoğu insan onu atıp yenisini alır. Tamir ettirmek çoğu zaman yenisini almaktan pahalıdır ve birçok dükkân artık hiç tamir yapmıyor. Ancak 2009'da Martine Postma adlı Hollandalı bir gazeteci bu konuda bir şey yapmaya karar verdi. Amsterdam'da, gönüllülerin ziyaretçilere bozuk eşyalarını ücretsiz tamir etmede yardım ettiği bir etkinlik düzenledi. Adını \"tamir kafesi\" koydu. Bugün dünyada binlerce benzer etkinlik var.",
    "(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Eli alet tutan gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.",
    "(3) Her şey kurtarılamaz. Bazı modern ürünler yapıştırılmıştır, bu yüzden kırılmadan açılamaz. Yedek parça bulmak zor ya da şaşırtıcı derecede pahalı olabilir. Hatırı sayılır miktarda eşya kafeden geldiği gibi ayrılır. Yine de çok az ziyaretçi eve hayal kırıklığıyla döner, çünkü en azından eşyanın neden bozulduğunu öğrenmişlerdir.",
-   "(4) Destekçiler, en büyük faydanın insanların biriktirdiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerileri bir zamanlar sıradan görülen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.",
+   "(4) Destekçiler, en büyük faydanın insanların tasarruf ettiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerilerinin değeri bir zamanlar bilinmeyen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.",
    "(5) Eleştirenler, bu tür etkinliklerin elektronik atık sorununu çözemeyecek kadar küçük olduğuna dikkat çeker. Bu muhtemelen doğru. Gerçek değişim, şirketlerin daha uzun ömürlü ve sıradan bir tornavidayla açılabilen ürünler tasarlamasını gerektirecek. Yine de daha çok insan tamirin mümkün olduğunu keşfettikçe tam da bunu talep etmeye başlayabilir."
   ],
   "sorular": [
@@ -1616,7 +1616,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Başkasına soracağına göre B kabul etmedi. \"Would you mind\"a \"Not at all\", \"hiç sakıncası yok\" demektir, yani kabuldür.",
-    "tr": "A: Bu cumartesi çalışır mısın? B: ... A: Merak etme, o zaman başkasına sorarım. → B: Korkarım o gün kızımın doğum günü."
+    "tr": "A: Bu cumartesi çalışmanın senin için bir sakıncası var mı? B: ... A: Merak etme, o zaman başkasına sorarım. → B: Korkarım o gün kızımın doğum günü."
    },
    {
     "kok": "A: What did you think of the service at the new restaurant?\nB: ____\nA: So did I, but the food was worth it.",
@@ -1750,7 +1750,7 @@ const SETLER = [
   "dinle": [],
   "ceviri": [
    "(1) Yirminci yüzyılın başında kurtlar Amerika Birleşik Devletleri'nde tehlike olarak görülüyordu. Çiftlik hayvanlarını öldürüyorlardı, bu yüzden hükümet onları ortadan kaldırmaları için avcılara para ödedi. 1920'lerin sonunda, ülkenin en eski milli parkı Yellowstone'da hiç kurt sürüsü kalmamıştı. O dönemde bunun bir kayıp olduğunu düşünen pek yoktu.",
-   "(2) Sonuçlar yavaş yavaş ortaya çıktı. Kurtların eskiden avladığı büyük geyik türü elklerin sayısı arttı ve nehir boylarındaki genç ağaçları yediler. Daha az ağaç, kuşların yuva yapacağı daha az yer demekti; baraj yapmak için ağaca ihtiyaç duyan kunduzlar parkın bazı bölgelerinden neredeyse yok oldu. Park görevlileri geyikleri kendileri kontrol etmeye çalıştı ama sonuçlar hiçbir zaman tatmin edici olmadı.",
+   "(2) Sonuçlar yavaş yavaş ortaya çıktı. Kurtların eskiden avladığı iri bir geyik türü olan elkler çoğaldı ve nehir kıyılarındaki genç ağaçları yedi. Daha az ağaç, kuşların yuva yapacağı daha az yer demekti; baraj yapmak için ağaca ihtiyaç duyan kunduzlar parkın bazı bölgelerinden neredeyse yok oldu. Park görevlileri geyikleri kendileri kontrol etmeye çalıştı ama sonuçlar hiçbir zaman tatmin edici olmadı.",
    "(3) 1995'te, yıllar süren tartışmaların ardından, Kanada'dan Yellowstone'a kurt getirildi. Yerel çiftçiler sığırları için endişeliydi ve bazıları projeyi durdurmak için mahkemeye gitti. Sonunda başarılı olamadılar, ama bir kuruluş kurtların öldürdüğü hayvanların parasını ödemeyi kabul etti.",
    "(4) O zamandan beri geyik sayısı düştü ve birçok yerde genç ağaçlar yeniden uzadı. Kuşlar ve kunduzlar bazı vadilere döndü. Gazeteler ve videolar bunu çoğu zaman kurdun parkı kurtardığı basit bir hikâye olarak sunar.",
    "(5) Bilim insanları daha temkinli. Kurtların önemli olduğunu kabul ediyorlar ama aynı dönemde başka şeylerin de değiştiğine dikkat çekiyorlar: ayılar çoğaldı, hava daha kuraktı ve insanlar parkın dışında geyik avladı. Üstelik zarar gören bazı alanlar hâlâ toparlanamadı. Onlara göre doğa, eksik bir parça yerine takılınca her şeyin eskisi gibi çalıştığı bir makine değildir."
@@ -1843,7 +1843,7 @@ const SETLER = [
   ],
   "dinle": [],
   "ceviri": [
-   "(1) Son yüz yılın büyük bölümünde beş günlük çalışma haftası mevsimler kadar doğal göründü. Aslında oldukça yeni bir icattır; ondan önce birçok fabrika işçisinin yalnızca pazar günü tatildi. Şimdi bazı şirketler bir sonraki adımın zamanı gelip gelmediğini soruyor: ücret kesintisi olmadan dört günlük hafta.",
+   "(1) Son yüz yılın büyük bölümünde beş günlük çalışma haftası mevsimler kadar doğal göründü. Aslında oldukça yeni bir icattır; ondan önce birçok fabrika işçisinin yalnızca pazar günü tatildi. Şimdi bazı şirketler bir sonraki adımın zamanının gelip gelmediğini soruyor: ücret kesintisi olmadan dört günlük hafta.",
    "(2) 2022'de Birleşik Krallık'ta altmış bir şirket altı aylık bir denemeye katıldı. Bu şirketlerin toplam yaklaşık 2.900 çalışanı vardı. Çalışanlar ortalama olarak daha az saat çalıştı ama maaşlarını tam aldı. Karşılığında eskisi kadar üretmeye çalışacaklarına söz verdiler.",
    "(3) Düzenleyenler umut verici sonuçlar bildirdi. Rakamlarını paylaşan şirketlerde gelir ortalama olarak yaklaşık aynı kaldı; birçok çalışan ise daha az stresli hissettiğini ve işiyle aile hayatını birleştirmeyi daha kolay bulduğunu söyledi. İşten ayrılanların sayısı da düştü. Deneme bitince şirketlerin çoğu daha kısa haftayla devam etmeye karar verdi.",
    "(4) Aynı işi daha kısa sürede yapmak nasıl mümkün olur? Şirketler insanlardan yalnızca daha hızlı çalışmalarını istemedi. Boşa giden zamanı aradılar. Toplantılar kısaltıldı ya da yerine kısa mesajlar geldi; bazı ofisler kimsenin bir iş arkadaşını bölmesine izin verilmeyen \"sessiz saatler\" başlattı.",
@@ -1961,13 +1961,13 @@ const SETLER = [
    "Sunucu: City Voices'a yeniden hoş geldiniz. Bugünkü konuğum, ekmek yapmak için hukuk kariyerini bırakan Laura Bennett. Laura, fırıncılık hep hayalin miydi?",
    "Laura: Hiç de değil. Çocukken veteriner olmak istiyordum. Fırıncılığa ancak üniversitede başladım, çünkü öğrenci mutfağımızdaki ekmek berbattı.",
    "Sunucu: Peki avukatlığı neden bıraktın?",
-   "Laura: İnsanlar stres ya da uzun saatler yüzünden sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmekte ise iyi iş çıkarıp çıkarmadığını öğlene kadar bilirsin.",
+   "Laura: İnsanlar stres ya da uzun çalışma saatleri yüzünden bıraktığımı sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmek yaparken ise iyi iş çıkarıp çıkarmadığını en geç öğle vakti anlarsın.",
    "Sunucu: Ailen nasıl tepki verdi?",
    "Laura: Annem şaşırtıcı derecede sakindi. Babam haftalarca bu konuda benimle konuşmadı. Eğitimimin parasını o ödemişti, anlarsın. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!",
    "Sunucu: İlk yılın en zor kısmı neydi?",
    "Laura: Herkes seni sabahın üçünde kalkmak konusunda uyarır ama ben buna çabuk alıştım. Beni asıl şaşırtan evrak işiydi. Onu geride bıraktığımı sanıyordum. Neyse ki hukuk eğitimim işe yaradı, böylece bunu yapması için kimseye para ödemek zorunda kalmadım.",
    "Sunucu: Ekmeklerini de bisikletle mi dağıtıyorsun?",
-   "Laura: Evet. Para biriktirmek için başladı, çünkü minibüs alacak param yoktu. Sonra müşteriler bisikletin fotoğrafını çekmeye başladı ve en iyi reklamımız oldu. Şimdi minibüs alabilirim ama almayacağım.",
+   "Laura: Evet. Masrafı azaltmak için başladı, çünkü kamyonet alacak param yoktu. Sonra müşteriler bisikletin fotoğrafını çekmeye başladı ve en iyi reklamımız oldu. Şimdi kamyonet alabilirim ama almayacağım.",
    "Sunucu: Sırada ne var? Yeni dükkânlar mı?",
    "Laura: İki kişi yeni şube açmam için para teklif etti ama hayır dedim. Onun yerine insanlar evde ekmek yapabilsin diye akşam kursları vermek isterim.",
    "Sunucu: Böyle müşteri kaybetmez misin?",
@@ -2105,7 +2105,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Üçü de söyleniyor; \"Above all\" en önemlisini gösterir.",
-    "tr": "Bu adanın seçilmesinin en önemli nedeni nedir? → Tohumların çevresindeki kaya hep donmuştur."
+    "tr": "Bu adanın seçilmesinin en önemli nedeni nedir? → Tohumların çevresindeki kaya sürekli donmuş hâlde kalır."
    },
    {
     "kok": "Who owns the seeds in the vault?",
@@ -2149,7 +2149,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"No seeds were damaged.\"",
-    "tr": "2016'da sıcak hava neye yol açtı? → Tünele su girmesine"
+    "tr": "2016'da sıcak hava ... → tünele su girmesine yol açtı."
    }
   ]
  },
@@ -2169,7 +2169,7 @@ const SETLER = [
    "Eleştirmen: Hikâye yavaş ilerliyor ve ilk iki bölümde sabırlı olmanız gerekecek. Ama ondan sonra izlemeyi bir türlü bırakamadım. Onu özel yapan şey sesi: rüzgâr, dalgalar, uzun sessizlikler. Mümkünse iyi bir kulaklıkla izleyin. Tek zayıf yanı sonu, çünkü fazla açıklıyor. Biraz gizem kalmasını tercih ederdim.",
    "Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Şakalar hızlı geliyor ve her bölüm yalnızca yirmi beş dakika.",
    "Eleştirmen: Eleştirmenler hikâyenin pek özgün olmadığından yakındı ve haklılar: öfkeli aşçıları hepimiz daha önce gördük. Ama aile gerçek gibi, muhtemelen oyuncuların üçü gerçekten kardeş olduğu için. Çocuklarım bayıldı, annem de öyle; bu neredeyse hiç olmaz.",
-   "Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi alın."
+   "Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi seçin."
   ],
   "sorular": [
    {

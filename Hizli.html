@@ -12,7 +12,7 @@ const oku=()=>{try{const v=JSON.parse(localStorage.getItem('muyyes-kart'));retur
 const yaz=v=>{gecici.v=v;try{localStorage.setItem('muyyes-kart',JSON.stringify(v))}catch{}}
 const ad=(d,k)=>d.id+'/'+k[0]
 // Arama: kartlar, konu testleri ve okuma metni. 2. deneme cevabı bozmasın diye dışarıda.
-const CUMLE=[...DESTELER.flatMap(d=>d.kartlar.flatMap(k=>[[k[0],k[1]],...(k[2]&&k[3]?[[k[2],k[3]]]:k[2]?[[k[2],k[1]]]:[])])),
+const CUMLE=[...DESTELER.flatMap(d=>d.kartlar.flatMap(k=>k[2]&&k[3]?[[k[0],k[1]],[k[2],k[3]]]:[[k[0]+(k[2]?' · '+k[2]:''),k[1]+(k[2]||!k[3]?'':' · '+k[3])]])),
   ...SETLER.filter(s=>!s.id.startsWith('d2-')).flatMap(s=>[...s.metin.map((p,i)=>[p,s.ceviri[i]]),...s.sorular.filter(q=>!/^\(\d+\)$/.test(q.kok)).map(q=>[q.kok.includes('____')&&!q.kok.includes('refers to')?q.kok.replace('____',q.siklar[q.dogru]):q.kok,q.tr])])]
 const duz=t=>t.toLocaleLowerCase('en').replace(/i̇/g,'i').replace(/’/g,"'")
 function arama(){

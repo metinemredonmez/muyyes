@@ -217,7 +217,7 @@ D) interest
 5. **B** · run out of: bitmek, tükenmek.<br>*Türkçesi:* Sütümüz bitti, bu yüzden markete gidiyorum.
 6. **D** · take measures: önlem almak.<br>*Türkçesi:* Hükümet trafiği azaltmak için yeni önlemler aldı.
 7. **C** · apologise for + Ving (neden), apologise to + kişi.<br>*Türkçesi:* Geç kaldığı için özür diledi.
-8. **B** · hand in: teslim etmek.<br>*Türkçesi:* Öğretmen ödevlerimizi cumaya kadar teslim etmemizi istedi.
+8. **B** · hand in: teslim etmek.<br>*Türkçesi:* Öğretmen kompozisyonlarımızı cumaya kadar teslim etmemizi istedi.
 9. **B** · depend on: -e bağlı olmak.<br>*Türkçesi:* Kasabamız turizme bağlı.
 10. **A** · pay attention to: dikkat etmek. (take care, take notice)<br>*Türkçesi:* Trafik levhalarına dikkat etmelisin.
 
