@@ -13,16 +13,27 @@ const YAKIN='Boşluk olmayan sorularda anlamca en yakın cümleyi seç.', YONERG
 const ad=Object.assign(Object.create(null),Object.fromEntries(SETLER.map(s=>[s.id,s]))), ana=document.getElementById('ana')
 const el=(t,o={},...c)=>{const e=Object.assign(document.createElement(t),o);e.append(...c);return e}
 let tik, son=0, acik=''
+const sureAnahtari='muyyes-deneme2-son'
+try{const t=Number(sessionStorage.getItem(sureAnahtari));if(t>0&&t<=Date.now()+36e5)son=t}catch{}
+function sureyiKaydet(t){
+  son=t
+  try{if(t)sessionStorage.setItem(sureAnahtari,t);else sessionStorage.removeItem(sureAnahtari)}catch{saklanmiyor()}
+}
 
 // Her testin kaydı ayrıdır, sekmeler birbirini ezmez. Cevap şıkkın metniyle saklanır: soru değişirse eski cevap boş sayılır.
 const nesne=v=>v&&typeof v==='object'&&!Array.isArray(v)?v:{}, sayi=x=>typeof x==='number'&&x>=0&&x<=100?x:null
 const saklanmiyor=()=>{document.getElementById('kayit').hidden=false}
+const gecici=new Map()
 function oku(id,setler=[id]){
-  let v;try{v=JSON.parse(localStorage.getItem('muyyes-test-'+id))}catch{}
+  let v=gecici.get(id)
+  if(!v)try{v=JSON.parse(localStorage.getItem('muyyes-test-'+id))}catch{}
   v=nesne(v);const c=nesne(v.c), gecerli=setler.every(x=>ad[x].sorular.every((q,i)=>c[x+'/'+i]===undefined||q.siklar.includes(c[x+'/'+i])))
-  return {c,bitti:v.bitti===1&&gecerli?1:0,puan:sayi(v.puan),w:sayi(v.w)}
+  return {c,bitti:v.bitti===1&&gecerli?1:0,puan:gecerli?sayi(v.puan):null,w:sayi(v.w)}
 }
-function yaz(id,k){try{localStorage.setItem('muyyes-test-'+id,JSON.stringify(k))}catch{saklanmiyor()}}
+function yaz(id,k){
+  try{localStorage.setItem('muyyes-test-'+id,JSON.stringify(k));gecici.delete(id)}
+  catch{gecici.set(id,k);saklanmiyor()}
+}
 try{localStorage.setItem('muyyes-dene','1');localStorage.removeItem('muyyes-dene')}catch{saklanmiyor()}
 const TUM=DENEME.flatMap(d=>d[1])
 
@@ -43,7 +54,7 @@ function soruKutusu(kayit,id,s,q,i,no,sinav){
   const anahtar=s.id+'/'+i, f=el('fieldset'), bos=/^\(\d+\)$/.test(q.kok)
   f.append(el('legend',{},no+'. '+(bos?'':q.kok)))
   q.siklar.forEach((o,j)=>{const r=el('input',{type:'radio',name:anahtar,value:j,checked:kayit.c[anahtar]===o});r.onchange=()=>{kayit.c[anahtar]=o;yaz(id,kayit)};f.append(el('label',{},r,' '+'ABCD'[j]+') '+o))})
-  if(q.tr)f.append(turkce(q.tr.split(' → ')[0],sinav))
+  if(q.tr)f.append(turkce(bos?q.tr.split(' = ').pop():q.tr.split(' → ')[0],sinav))
   return f
 }
 function degerlendir(kutu,s,kayit){
@@ -105,26 +116,38 @@ function tek(s){
 }
 function deneme(){
   const kayit=oku('deneme2',TUM), say=el('div',{id:'sayac'},'Süre başlamadı'),bs=el('button',{type:'button'},'60 dakikayı başlat')
-  const isle=()=>{clearInterval(tik);const f=()=>{const t=Math.max(0,Math.ceil((son-Date.now())/1000));say.textContent=t?Math.floor(t/60)+':'+String(t%60).padStart(2,'0')+' kaldı · Use of English 20 dk, Reading 40 dk':'Süre bitti, Listening’e geç';if(!t)clearInterval(tik)};f();tik=setInterval(f,500)}
-  bs.onclick=()=>{son=Date.now()+36e5;isle()}
+  const isle=()=>{clearInterval(tik);const f=()=>{const t=Math.max(0,Math.ceil((son-Date.now())/1000));say.textContent=t?Math.floor(t/60)+':'+String(t%60).padStart(2,'0')+' kaldı · Use of English 20 dk, Reading 40 dk':'Süre bitti, Listening’e geç';bs.disabled=t>0;if(!t)clearInterval(tik)};tik=setInterval(f,500);f()}
+  bs.onclick=()=>{sureyiKaydet(Date.now()+36e5);isle()}
   ana.append(say,el('section',{},el('h2',{},'2. deneme'),el('p',{},'1. Önce Writing: 50 dakika, en az 250 kelime. Sayaç ve kelime sayacı için ',el('a',{href:'Basla.html',target:'_blank'},'çalışma defterini'),' aç. Bir konu seç:'),
     el('ul',{},el('li',{},'Some people think that university students should work part-time while they are studying. Do you agree or disagree?'),el('li',{},'What are the causes and/or effects of stress among young people?')),
     el('p',{},'2. Sonra Use of English ve Reading: 60 dakika. 3. En son Listening. Sınavda Listening başlayınca geri dönülmez.'),bs))
   const kutular=[]
   for(const [ad1,idler] of DENEME){let no=1;for(const id of idler){const s=ad[id],k=testKutusu(kayit,'deneme2',s,no,true);no+=s.sorular.length;kutular.push([ad1,s,k]);ana.append(k)}}
-  const w=el('input',{type:'number',min:0,max:100,placeholder:'0–100',value:kayit.bitti?kayit.w??'':''}),out=el('div',{className:'sonuc'});w.setAttribute('aria-label','Writing notu');out.setAttribute('role','status')
+  const w=el('input',{type:'number',min:0,max:100,step:'any',placeholder:'0–100',value:kayit.w??''}),out=el('div',{className:'sonuc'});w.setAttribute('aria-label','Writing notu');out.setAttribute('role','status')
   const b=el('button',{type:'button'},'Denemeyi bitir'),y=el('button',{type:'button',className:'ikinci'},'Baştan çöz')
   const goster=()=>{const t={};let bos=0;for(const [a,s,k] of kutular){const [d,x]=degerlendir(k,s,kayit);t[a]=(t[a]||0)+5*d;bos+=x}
     const top=Object.values(t).reduce((a,c)=>a+c),n=w.value===''?null:+w.value
     out.replaceChildren(...Object.entries(t).map(([a,p])=>el('p',{},a+': '+p+'/100')),el('p',{},n!==null?'Ortalama: '+(top+n)/4+(top+n>=240?' · Baraj geçildi':' · Baraj için toplam '+(240-top-n)+' puan daha gerekli'):240-top>100?'Writing’den 100 alsan bile 60 ortalamaya yetmiyor.':'60 ortalama için Writing’den en az '+Math.max(0,240-top)+' gerekli.'),...(bos?[el('p',{className:'uyari'},bos+' soru boş. Yanlış doğruyu götürmediği için sınavda hiçbirini boş bırakma.')]:[]))
-    clearInterval(tik);son=0;say.textContent='Deneme bitti';bs.disabled=true
+    clearInterval(tik);sureyiKaydet(0);say.textContent='Deneme bitti';bs.disabled=true
     return [n===null?null:(top+n)/4,n]}
-  b.onclick=()=>{if(w.validity.badInput||w.value!==''&&!(+w.value>=0&&+w.value<=100)){out.textContent='Writing notu 0 ile 100 arasında olmalı. Bilmiyorsan boş bırak.';w.focus();return}
-    dur();[kayit.puan,kayit.w]=goster();kayit.bitti=1;yaz('deneme2',kayit)}
-  y.onclick=()=>{son=0;yaz('deneme2',{c:{},bitti:0,puan:null,w:null});ciz()}
+  function bitir(){
+    if(!w.validity.valid){out.textContent='Writing notu 0 ile 100 arasında olmalı. Bilmiyorsan boş bırak.';w.focus();return}
+    if(!kayit.bitti)dur()
+    ;[kayit.puan,kayit.w]=goster()
+    kayit.bitti=1
+    yaz('deneme2',kayit)
+  }
+  b.onclick=bitir
+  w.oninput=()=>{
+    if(kayit.bitti){bitir();return}
+    out.replaceChildren()
+    kayit.w=w.validity.valid?sayi(w.valueAsNumber):null
+    yaz('deneme2',kayit)
+  }
+  y.onclick=()=>{sureyiKaydet(0);yaz('deneme2',{c:{},bitti:0,puan:null,w:null});ciz()}
   ana.append(el('section',{},el('h2',{},'Sonuç'),el('p',{},'Writing notunu Ders 10’daki tabloyla kendin ver, bilmiyorsan boş bırak. ',w),b,y,out))
-  if(kayit.bitti)goster();else if(son>Date.now())isle()
+  if(kayit.bitti)goster();else if(son)isle()
 }
 function ciz(){dur();clearInterval(tik);ana.replaceChildren();const h=location.hash.slice(1);acik=h;h==='deneme2'?deneme():ad[h]&&!h.startsWith('d2-')?tek(ad[h]):liste();scrollTo(0,0)}
-addEventListener('hashchange',ciz);addEventListener('pagehide',()=>dur());addEventListener('storage',e=>{if(e.key==='muyyes-test-'+acik)ciz()});ciz()
+addEventListener('hashchange',ciz);addEventListener('pagehide',()=>dur());addEventListener('storage',e=>{if(e.key==='muyyes-test-'+acik||(!acik&&e.key?.startsWith('muyyes-test-')))ciz()});ciz()
 </script></html>
