@@ -1,8 +1,8 @@
 <!doctype html><html lang=tr><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>MÜYYES • İngilizce çalışma defteri</title>
-<style>body{background:#edf3f6;color:#132d43;font:17px/1.55 system-ui;margin:24px auto;max-width:920px;padding:0 12px}section,header{background:white;padding:22px;border-radius:15px;margin-bottom:15px}header{background:#123755;color:white}h1,h2,p{margin:0 0 12px}a{color:#08635e;font-weight:650}header a{color:#aff5de}button,select,input{font:inherit;padding:7px;border-radius:6px;border:1px solid #789}button{background:#07675f;color:white;cursor:pointer}audio{width:100%}textarea{width:96%;min-height:180px;padding:8px;font:inherit}label{display:inline-block;margin:4px;font-size:15px}output{display:block;font-weight:bold;margin-top:10px}small{letter-spacing:1px}table{border-collapse:collapse;width:100%;margin-bottom:12px}th,td{text-align:left;vertical-align:top;padding:8px 6px;border-top:1px solid #d5dfe5}th{white-space:nowrap;width:5.6em}td{overflow-wrap:anywhere}td:last-child,th:last-child{width:3.6em;font-size:15px;white-space:normal}summary{cursor:pointer;font-weight:bold}</style>
+<style>body{background:#edf3f6;color:#132d43;font:17px/1.55 system-ui;margin:24px auto;max-width:920px;padding:0 12px}section,header{background:white;padding:22px;border-radius:15px;margin-bottom:15px}header{background:#123755;color:white}h1,h2,p{margin:0 0 12px}a{color:#08635e;font-weight:650}header a{color:#aff5de}button,select,input{font:inherit;padding:7px;border-radius:6px;border:1px solid #789}button{background:#07675f;color:white;cursor:pointer}audio{width:100%}textarea{width:96%;min-height:180px;padding:8px;font:inherit}label{display:inline-block;margin:4px;font-size:15px}output{display:block;font-weight:bold;margin-top:10px}small{letter-spacing:1px}table{border-collapse:collapse;width:100%;margin-bottom:12px}th,td{text-align:left;vertical-align:top;padding:8px 6px;border-top:1px solid #d5dfe5}th{white-space:nowrap;width:5.6em}td{overflow-wrap:anywhere}td:last-child,th:last-child{width:3.6em;font-size:15px;white-space:normal}summary{cursor:pointer;font-weight:bold;padding:7px 0}#turkce li{margin-bottom:8px}#turkce details{border-top:1px solid #d5dfe5}#turkce h3{margin:18px 0 10px}</style>
 <header><small>MARMARA • İNGİLİZCE HAZIRLIK</small><h1>MÜYYES çalışma defteri</h1>
 <p>Önce <a href="Deneme.pdf" target="_blank">örnek sınavı</a> ve <a href="Writing.pdf" target="_blank">yazma sorularını</a> ayrı sekmelerde aç. Bu sayfa kişisel çalışma içindir. Üniversitenin örnekleri geçmiş sınav kitapçığı olarak doğrulanmadı.</p>
-Sınav 15 Ocak 2027 Cuma · Baraj 60/100 · Çalışma hedefi 70 · <a href="#plan">Günlük plan</a> · <a href="Test.html">Testler ve 2. deneme</a> · <a href="Hizli.html">Hızlı hazırlık kartları</a> · <a href="https://github.com/metinemredonmez/muyyes#dersler" target="_blank">Dersler</a> · <a href="Kis2026.pdf" target="_blank">Geçen yılın yönergesi (Ocak 2026)</a></header>
+Sınav 15 Ocak 2027 Cuma · Baraj 60/100 · Çalışma hedefi 70 · <a href="#plan">Günlük plan</a> · <a href="#turkce">Örneklerin Türkçesi</a> · <a href="Test.html">Testler ve 2. deneme</a> · <a href="Hizli.html">Hızlı hazırlık kartları</a> · <a href="https://github.com/metinemredonmez/muyyes#dersler" target="_blank">Dersler</a> · <a href="Kis2026.pdf" target="_blank">Geçen yılın yönergesi (Ocak 2026)</a></header>
 <section><h2>01　Writing</h2>Örnekte iki konudan birini seçip 50 dakikada en az 250 kelime yazman isteniyor. İlk 5 dakikada planla, 38 dakika yaz, son 7 dakikada kontrol et.
 <p><button id="baslat" onclick="start()">50 dakika başlat</button> <b id="timer"></b></p>
 <p id="uyari" hidden role="status">Tarayıcı kaydı kullanılamıyor. Sayfadan ayrılmadan önce yazını indir.</p>
@@ -17,6 +17,193 @@ Sınav 15 Ocak 2027 Cuma · Baraj 60/100 · Çalışma hedefi 70 · <a href="#pl
 </details></section>
 <div id="tests"></div>
 <section><h2>05　Puan tahmini</h2>Her testte 20 soruyu eşit puanlı kabul ediyoruz. Yazma otomatik değerlendirilmez. Notun yoksa boş bırak, gereken puanı hesaplayalım.<p><input id="writing" type=number step="any" min=0 max=100 placeholder="0–100" aria-label="Writing notu"> <button onclick="grade()">Cevapları kontrol et</button></p><output id="result"></output><p>Yanlışlarda önce soru numarası, sonra doğru cevap gösterilir. Yazın bu tarayıcıda saklanır, test cevapların saklanmaz. Sayfayı kapatmadan önce çalışmanı indir.</p><button onclick="saveWork()">Yanıtları ve yazıyı indir</button></section>
+<section id="turkce">
+<h2>Örnek sınavların Türkçesi</h2>
+<p>Önce sınavı çöz. Burada okuma parçalarının, soru köklerinin ve doğru yanıtların Türkçesini bulabilirsin. Dinleme bölümlerinde sorular ve yanıtlar yer alıyor. Çeviriler kişisel çalışma içindir. Metinlerdeki bilgiler örnek sınavların yazıldığı dönemi yansıtır.</p>
+<h3><a href="Deneme.pdf" target="_blank">1. deneme</a></h3>
+<details>
+<summary>Use of English · 1–20 · Kargalar</summary>
+<p>Karga tanıdık bir kuş olduğundan herkes bir karga görmüş olmalı. Yüksek ve rahatsız edici gaklamaları sabah erkenden bizi uyandırır. Çevrelerini çok dikkatle gözledikleri için insanların bol miktarda çöp attığını bilirler. Bu çöpler onlar için yiyecektir. Oldukça cesur davranabilir, onlara verecek yiyeceğiniz varsa elinize kadar yaklaşabilirler. Keskin gözleri ne kadar kurnaz olduklarını gösterir. Bu sayede hiçbir şeyi gözden kaçırmazlar. Ayrıca pek arsızdırlar ve yiyecek kapmak için eve bile girerler. Yazın su ararken sivri gagaları açık uçarlar. Susuzluklarını halka açık hamamlarda ya da nehir kıyılarında giderirler. Ağaçların gölgesinde oturmayı severler.</p>
+<ol start="1">
+<li>Since → … olduğundan</li>
+<li>must have seen → görmüş olmalı</li>
+<li>much → çok miktarda</li>
+<li>because → çünkü</li>
+<li>if → eğer</li>
+<li>cunningness → kurnazlık</li>
+<li>will come → girerler (alışılmış davranış)</li>
+<li>thirst → susuzluk</li>
+<li>banks → kıyılar</li>
+<li>fond of → … yapmayı seven</li>
+<li>İnsan kaynakları müdürü ne zaman kısa bir konuşma yapacak? → Toplantı başlamadan önce.</li>
+<li>Yanına bir harita almak neden iyi bir fikir? → Kaybolma ihtimaline karşı.</li>
+<li>Fransızcam o kadar gelişti ki… → Bir restoranda yemek siparişi verebiliyorum.</li>
+<li>O restoranda masa ayırtmana gerek yok. → Rezervasyon yaptırman gerekmiyor.</li>
+<li>Haberi verdiklerinde kendini berbat hissetmiş olmalı. → Haberi duyunca kendini çok kötü hissettiğinden eminim.</li>
+<li>Neyse ki motosikletli koruyucu giysi giyiyordu ve hafif yaralarla kurtuldu. → Koruyucu giysi giymese ağır yaralanırdı.</li>
+<li>A — Hava tahminciliğinin en çok nesini seviyorsun? B — Havanın nasıl olacağını bilmesi gereken çiftçilere, denizcilere, pilotlara yardım ettiğimi hissediyorum. A — Plan yaparken sana güvenen bu kadar insan varken sorumluluğun büyük. B — Evet. Neyse ki artık ertesi günün havasını genellikle doğru tahmin ediyoruz. Çoğu zaman tahminlerimiz oldukça isabetli.</li>
+<li>A — Yalnızca meyve ve sebzelerin organik olabildiğini sanıyordum. B — Hayır. Et, tahıl ve süt ürünleri de organik olabilir. A — İlginç, etin organik olabileceğini bilmiyordum. B — Tabii ki olabilir. Kimyasal uygulanmamış toprakta yetişen otlarla beslenen hayvanlardan elde ediliyor.</li>
+<li>A — Merhaba Jenny, burada ne yapıyorsun? Londra’da üniversitedesin sanıyordum. B — Tatilde ailemin yanına döndüm. Londra’da kalmaya param yetmedi. A — Orada yarı zamanlı bir işin var sanıyordum. Annen yüzme havuzunda çalıştığını söyledi. B — Hayır, orada kurs gördüm ama henüz cankurtaranlık belgem yok. Alınca umarım cankurtaran olacağım.</li>
+<li>A — Odanın dekorasyonu nasıl gidiyor, bitti mi? B — Evet. İçeri gelip değişikliklere baksana. A — Şimdi çok daha büyük görünüyor. Ne yaparsam yapayım benim odamda bir türlü yeterince yer olmuyor. B — O kadar çok kıyafetin var ki ondan!</li>
+</ol>
+</details>
+<details>
+<summary>Reading I · 1–7 · Hayatımızdaki zeytinyağı</summary>
+<p>(1) Madridli Maria Alcala, zeytinyağsız bir yemeğin sıkıcı olacağını söylerken birçok Akdenizlinin duygularına tercüman oluyor. Akdeniz uygarlıklarının zeytini ilk ne zaman sevdiğini kimse bilmiyor. Bu, yazılı tarihten önceydi. Ancak Akdeniz çevresinde zeytin yetiştiriciliğinin yaklaşık MÖ 4000’de, Doğu Akdeniz’de zeytinden yağ üretiminin ise bundan iki bin yıl sonra başladığına dair kanıtlar var. Metne göre dünya zeytinyağı üretiminin hâlâ yüzde 99’u Akdeniz’de gerçekleşiyor. İspanya başı çekiyor, onu yüzde 25’lik payıyla İtalya izliyor.</p>
+<p>(2) Antik çağdan günümüze temel üretim süreci değişmedi. Önce zeytinler bütün hâlde eziliyor. Sonra katı maddelerle sıvı birbirinden ayrılıyor. Son olarak değerli yağ sudan ayrıştırılıyor.</p>
+<p>(3) Birçok üretici eski geleneklerini sürdürerek zeytinleri hâlâ elle topluyor. İtalya’nın Toskana bölgesinden zeytin üreticisi Don Celso, geleneksel yöntemle hasat yaptıklarını anlatıyor. Makine kullanmak daha ucuza gelecek olsa da hasadı sosyal bir etkinlik olarak görüyorlar. Yardıma yirmi kişi geliyor, karşılığında onlara zeytinyağı veriyorlar.</p>
+<p>(4) Zeytinyağı uzun tarihi boyunca çeşitli amaçlarla kullanıldı. Antik çağda para ve ilaç yerine geçiyordu. Hatta savaşta ısıtılıp saldırganların üzerine dökülüyordu. Günümüzde dinî törenlerde hâlâ kullanılıyor. Balık ve peyniri taze tutmakta da çok işe yarıyor. Zeytinyağıyla çalışan kandiller ve zeytinyağlı sabunlar bile var.</p>
+<p>(5) Metinde aktarılan önemli bir araştırmaya göre Batı toplumları arasında kalp hastalığı oranı en düşük olanlar Akdenizliler. Bu durum kısmen sık zeytinyağı tüketmeleriyle ilişkilendiriliyor. Yazar başka çalışmaların da zeytinyağıyla pişirilen yemeklerin daha sağlıklı olduğunu ve günde iki kez zeytinyağı tüketmenin kadınlarda meme kanseri riskini azalttığını gösterdiğini aktarıyor. Dünya zeytinyağının yararlarını anlamaya başlıyor. Artık Akdeniz dışındaki sofralarda görülmesi de olağan. Üretici ülkeler Avrupa, Asya, Afrika ve Kuzey Amerika’daki ülkelere büyük miktarlarda zeytinyağı satıyor.</p>
+<p>(6) Zeytinyağı her yerde insanların hayatını iyileştiriyor. Yazara göre bilimin yakın zamanda doğruladığı bu faydalar eski çağlarda da biliniyordu. Akdenizliler artık sırlarını dünyayla paylaşmaktan mutlular.</p>
+<ol start="1">
+<li>Metnin amacı nedir? → Zeytinyağının tarihini, üretimini, yararlarını ve kullanımını anlatmak.</li>
+<li>MÖ 2000 dolaylarında ne oldu? → Doğu Akdeniz halkları zeytinyağı üretmeye başladı.</li>
+<li>Üretimde ikinci adım hangisidir? → Sıvıyı katı maddelerden ayırmak.</li>
+<li>Bazı üreticiler neden elle hasat yapar? → Bu gelenekten hoşlanırlar.</li>
+<li>Hangi kullanımdan SÖZ EDİLMİYOR? → Peyniri pişirmek. Metinde taze tutmak geçiyor.</li>
+<li>Yazar araştırmalardan neden söz ediyor? → Zeytinyağı tüketimiyle sağlık arasındaki bağı göstermek için.</li>
+<li>Altıncı paragraftaki “their secret” (sırları) nedir? → Zeytinyağının yararları.</li>
+</ol>
+</details>
+<details>
+<summary>Reading II · 8–13 · Kültür şoku nedir?</summary>
+<p>(1) Kültür kelimesinin birçok anlamı vardır. En geniş anlamıyla belirli bir grubun, toplumun veya ulusun kimliğini oluşturan her şeyi kapsar. Dil, din, mutfak, toplumsal alışkanlıklar, müzik ve sanat kültürü tanımlar. Her topluluğun kültürünü pek çok etken biçimlendirir. İnsan o kültürün içine doğup alışkanlıklarını öğrendiği için her uygulama olağan görünebilir. Peki kendi kültürünüzden ayrılıp kendinizi yepyeni bir ortamda bulursanız ne olur? Cevap basit. Kültür şoku yaşarsınız.</p>
+<p>(2) Kültür şoku, tanıdık bir kültürden yabancı bir kültüre geçmenin etkisidir. Yurt dışına çalışmaya, yaşamaya veya okumaya gidenler bu deneyimi anlatır. Tatilde bile bir ölçüde hissedilebilir. Uluslararası öğrenciler dâhil herkesi etkileyebilir. Yeni bir çevre, birçok yeni insanla tanışma ve farklı bir ülkenin alışkanlıklarını öğrenme şaşkınlık yaratır. Aile, arkadaşlar, iş arkadaşları ve öğretmenler gibi önemli kişilerden ayrılmanın sarsıntısı da buna eklenir. Onlar belirsizlik anlarında konuştuğunuz, size destek olup yol gösteren insanlardır. Alıştığınız görüntüleri, sesleri, kokuları ve tatları artık bulamayınca çok özleyebilirsiniz. Kültür şoku beş aşamada ele alınabilir.</p>
+<p>(3) Balayı aşaması. Yeni bir kültüre ilk geldiğinizde farklılıklar ilginizi çeker. Heyecan, canlılık ve merak hissedebilirsiniz. Kendi kültürünüze ait anıların tazeliği sizi hâlâ korur.</p>
+<p>(4) Sıkıntı aşaması. Bir süre sonra farklılıklar etkisini gösterir. Kültürel farklılıklar hayatınıza girerken aile ve arkadaşlar gibi alıştığınız desteklere hemen ulaşamamak kafanızı karıştırabilir. Kendinizi yalnız veya yetersiz hissedebilirsiniz.</p>
+<p>(5) Yeniden bütünleşme aşaması. Karşılaştığınız farklılıkları reddedebilirsiniz. Öfkelenebilir, hayal kırıklığı yaşayabilir veya yeni kültüre düşmanlık duyabilirsiniz. Bu aşamada en çok, yeni kültürü kendi kültürünüzle karşılaştırınca ne kadar sevmediğinizi fark edebilirsiniz. Endişelenmeyin, bu oldukça sağlıklı bir tepki. Kendinizde ve kendi kültürünüzde değer verdiğiniz şeylerle yeniden bağ kuruyorsunuz.</p>
+<p>(6) Özerklik aşaması. Farklılıklar ve benzerlikler kabul edilir. Karşılaştığınız durumlara alıştıkça deneyimli biri gibi rahat ve özgüvenli hissedebilirsiniz. Artan deneyiminizle yeni durumlarla baş edebilirsiniz.</p>
+<p>(7) Bağımsızlık aşaması. Benzerlik ve farklılıkları önemli ve değerli bulursunuz. Kendinizi potansiyel dolu hissedebilir, her koşulda kendinize güvenebilirsiniz. Çoğu durum keyifli hâle gelir. Tercihlerinize ve değerlerinize göre seçim yapabilirsiniz.</p>
+<ol start="8">
+<li>İnsanlara kendi kültürlerinin uygulamaları neden olağan gelebilir? → Bunları doğduklarından beri öğrenirler.</li>
+<li>Hangisi kültür şokunun bir parçası OLMAYABİLİR? → Sağlıkla ilgili sorunlar yaşamak.</li>
+<li>Hangi aşamada yalnızlık ve kayıp duygusu hissedilir? → Sıkıntı aşamasında.</li>
+<li>Yeniden bütünleşme aşamasında ne olabilir? → Yeni kültür reddedilip eleştirilebilir.</li>
+<li>Beşinci paragraftaki “it” neye gönderme yapar? → Yeni kültüre.</li>
+<li>Bağımsızlık aşaması hakkında hangisi DOĞRU DEĞİLDİR? → Kişinin kendi kültürünü hatırlamaya ve ona özlem duymaya devam ettiği.</li>
+</ol>
+</details>
+<details>
+<summary>Reading III · 14–20 · Suzuki yöntemi</summary>
+<p>(1) Yetenek doğuştan gelen bir tesadüf değildir. Uygun ortamla doğru öğretim yöntemleri birleştiğinde henüz becerisini geliştirmemiş biri yetenekli birine dönüşebilir. Japon kemancı ve eğitimci Dr. Shinichi Suzuki’nin temel düşüncesi budur. Sekiz binden fazla öğretmen ve 250 bin öğrenci de ona katılıyor. Suzuki yöntemi veya ana dil yaklaşımı olarak bilinen özgün yöntemini izliyorlar.</p>
+<p>(2) Suzuki müziğin insanın hayatını zenginleştirebileceğine hep inanmıştı. Çok küçük çocukların ana dillerini ne kadar kolay edindiklerini gözlemlemişti. Çocuklar kendilerine güveniyor, resmî bir eğitim almadan karmaşık dil yapılarını kolayca öğreniyorlardı. Suzuki, ana dili edinmenin ilkelerinin müzik eğitimine de uygulanabileceğini düşündü. Böylece çocuklar çok küçük yaşlardan itibaren müzikle olumlu ilişkiler kurabilirdi. Amacı profesyonel müzisyenler yetiştirmekten çok çocukları erkenden müzikle tanıştırarak müziği daha iyi anlamalarını sağlamak ve hayatlarını her yönden zenginleştirecek bir duyarlılık kazandırmaktı.</p>
+<p>(3) İdeal olarak öğrenci beş yaşından önce başlar. Çocuğun beyninin hızla geliştiği bu yoğun öğrenme dönemi özenle desteklenmelidir. Yeni öğrenciler derse gelip yalnızca diğer öğrencilerin çoğunlukla keman çalmasını izler. Bir yıla kadar sürebilen bu gözlem aşamasında çocukların diğer öğrenciler kadar iyi çalmaya heveslenmeleri ve topluluk önünde çalma fikrine alışmaları amaçlanır.</p>
+<p>(4) Öğrenciler keman çalmaya hazır olunca çalacakları parçaların kayıtlarını notalara bakmadan dinler. Çocuklar kitaplarla ancak birkaç yıl konuştuktan sonra tanışır. Benzer biçimde, yazılı notalar da yeterince uzun süre çaldıktan sonra öğretilmelidir. Bu aşamanın bir diğer yararı, sesin yüksekliğini ve tonunu ayırt etme becerisinin gelişmesi ve böylece daha duyarlı çalabilmeleridir.</p>
+<p>(5) Suzuki yönteminde öğrenciler bireysel ve toplu dersler alır. Başkalarıyla birlikte çalmanın sosyal deneyiminden yararlanır, kendilerinden daha ileri düzeydeki öğrencilerden öğrenir ve ilham alırlar. Bu grup dersleri dinleyici önünde çalarken heyecanlarını yenmelerine yardım eder.</p>
+<ol start="14">
+<li>“Talent is no accident of birth” ne anlatıyor? → Yeteneklerini eğitimle geliştirebilirsin.</li>
+<li>Yöntem hangi bakımdan ana dil edinimine benzer? → Müziği başlangıçta biçimsel derslerle öğretmez.</li>
+<li>Suzuki’nin amacı neydi? → Öğrencilerine müzik duyarlılığı kazandırmak.</li>
+<li>Üçüncü paragraftaki “at this time” hangi zamanı gösterir? → Beş yaşından önceki dönemi.</li>
+<li>Gözlem aşaması öğrencilere ne kazandırır? → Dinleyici önünde çalmaya hazırlanmalarını sağlar.</li>
+<li>Bir süre çalgı çaldıktan sonra notalarla tanışmanın yararı nedir? → Müziği daha iyi algılarlar.</li>
+<li>Suzuki yönteminin ana fikri nedir? → Çalgı çalmayı öğrenmek ana dilini öğrenmeye benzer.</li>
+</ol>
+</details>
+<details>
+<summary>Listening · 1–20 · A, B ve C kayıtları</summary>
+<p>Kayıtları dinlerken en uygun şıkkı seç. Dokuzuncu soruda ifadenin doğru mu yanlış mı olduğuna karar ver.</p>
+<ol start="1">
+<li>Paul dizide oynamadan önce ne yapmıştı? → Birkaç kez televizyona çıkmıştı.</li>
+<li>Dört yıl sonra diziden neden ayrıldı? → Farklı roller istiyordu.</li>
+<li>Bu kadar ünlü olmanın hangi yanından HOŞLANMADI? → Herkes onun arkadaşı olmak istiyordu.</li>
+<li>Londra’da tiyatroda oynamaya başlayınca ne oldu? → Seyirciler onu korkuttu.</li>
+<li>Gelecekte ne istiyor? → Tiyatroda başarılı olmak.</li>
+<li>Anne babası neden endişeli? → İş bulamayabilir.</li>
+<li>Antarktika teknik olarak neden çöldür? → Çok az kar yağar.</li>
+<li>Bilim insanları Antarktika’da ne keşfetti? → Buzun altında çok sayıda buzul altı gölü.</li>
+<li>Vostok Gölü’nün varlığı 1990’ların başında doğrulandı. → Doğru.</li>
+<li>Profesör Wingham’a göre Vostok Gölü’nün en ilginç özelliği nedir? → Dış dünyadan yalıtılmış olması.</li>
+<li>Vostok Gölü’nde yaşam ne sayesinde mümkün olabilir? → Kimyasal enerji.</li>
+<li>Rus bilim insanları sondajı neden durdurdu? → Kirlenmeden korktular.</li>
+<li>Antarktika’daki göllerle ilgili başka hangi önemli keşif yapıldı? → Bazıları birbirine nehirlerle bağlı.</li>
+<li>Keşif neyle ilgili kuşku uyandırıyor? → Kirlenmenin ne kadar yayılabileceğiyle.</li>
+<li>What Happens in the Night’a ne ilham verdi? → Yönetmenin çocukluğu.</li>
+<li>Eleştirmen filmi nasıl buluyor? → Görsel açıdan etkileyici.</li>
+<li>Eleştirmen film hakkında hangisinden SÖZ ETMİYOR? → Tümüyle siyah beyaz çekildiğinden.</li>
+<li>Söylentilere göre Happy as Larry’nin yıldızları gerçek hayatta nasıl anlaşıyordu? → İyi anlaşamıyorlardı.</li>
+<li>Eleştirmene göre Sonya en çok hangi türdeki performanslarıyla tanınıyor? → Aksiyon filmleri.</li>
+<li>Eleştirmen Happy as Larry’yi kimlere öneriyor? → Romantik filmleri sevenlere.</li>
+</ol>
+</details>
+<h3><a href="100_sample_exam.pdf" target="_blank">Ek örnek</a> · <a href="100_sample_exam_key.pdf" target="_blank">Cevap anahtarı</a></h3>
+<details>
+<summary>Reading I · 1–6 · Uluslararası yardımın zararı yararından fazla mı?</summary>
+<p>(1) Afrika’nın bazı bölgelerinde yıllardır savaşlar sürüyor. Sudan, Etiyopya, Eritre, Somali ve Zaire gibi ülkelerde gündelik yaşam sürekli kesintiye uğruyor. Milyonlarca insan evlerini, okullarını, pazarlarını ve hastanelerini kaybetti. Bu koşullarda yiyecek stokları tükeniyor ve insanlar açlıkla karşılaşıyor. Son on yılda uluslararası yardım kuruluşları savaş bölgelerine yiyecek göndererek açlığı önlemek için ellerinden geleni yaptı.</p>
+<p>(2) Ancak bu kısa vadeli bir çözüm. Çoğu yardım görevlisi, savaşan bir ülkeye yiyecek vermenin geçici bir önlem olduğu görüşünde. Bazı insanları o an açlıktan kurtarabilir ama açlığa yol açan koşulları değiştirmez. Görevlilere göre ilk yapılması gereken çatışmayı durdurmaya çalışmak. Birleşmiş Milletler dâhil uluslararası toplum, savaşan grupların barış için bir yol bulmasına yardım etmeli.</p>
+<p>(3) Bazı uluslararası kuruluşlar savaşan ülkelere yardım etme biçimlerini değiştirmeyi düşünüyor. Görevliler gıda sevkiyatının savaşın sürmesine bile katkıda bulunabileceğini söylüyor. Sudan, on yedi yıllık iç savaşı boyunca milyarlarca dolarlık yardım alan bir ülke örneği. Bu yardım Sudanlıların hayatında olumsuz etkiler dışında pek bir değişiklik yaratmadı. Askerler yiyecekleri çaldı, yerel yöneticiler de bunları halkı denetim altında tutmak için kullandı. Gıda sevkiyatları zaman zaman insanları yardıma bağımlı kıldı. Örneğin bazı Sudanlı çiftçiler yiyecek aldıktan sonra ekim yapmayı bıraktı.</p>
+<p>(4) Üstelik Sudan hükûmeti gıda sevkiyatlarını başka Sudanlı gruplara karşı kullandı. Yalnızca iç savaşta hükûmeti destekleyen bölgelerde dağıtıma izin verdi. Bu yüzden bazı bölgelere hiç gıda ulaşmadı. Bunlardan biri güneydeki Nuba Dağları. Bu geniş dağlık bölgenin Sudan’ın geri kalanıyla bağlantısı sınırlı. Tarihleri ve kültürleri çok farklı olduğu için Nuba halkı genelde merkezî hükûmeti desteklemiyor. Örneğin metin, Sudan hükûmeti Müslümanken Nuba halkının Müslüman olmadığını ve diğer Sudanlılardan farklı olarak Arapça yerine kendi dillerini konuştuklarını belirtiyor.</p>
+<p>(5) Uluslararası kuruluşların baskısından sonra Sudan hükûmeti politikasını değiştirmeye ve Nuba halkının uluslararası yardım almasına izin vermeye karar verdi. Ancak Nuba liderleri gıda sevkiyatı istemiyor. Halkın çok farklı bir yardıma ihtiyaç duyduğunu söylüyorlar. Geçimlerini sağlayabilmek için yiyecek yerine tarım araçları, dokuma makineleri veya arıcılık malzemeleri gibi kaynaklara ihtiyaçları var. Her şeyden önce ailelerinin ihtiyaçlarını kendileri üretmek istiyorlar. Böylece savaşın ortasındaki insanlara uluslararası yardımla gerçekten nasıl destek olunabileceğini de gösterebilirler.</p>
+<ol start="1">
+<li>Metnin konusu nedir? → Savaşan ülkelerde uluslararası yardım.</li>
+<li>İkinci satırdaki “disrupted” sözcüğüne en yakın anlam nedir? → Kesintiye uğramış.</li>
+<li>Yardım görevlilerine göre savaşan bir ülkeye yiyecek göndermenin sınırı nedir? → Sorunu kalıcı olarak çözmez.</li>
+<li>Sudan’a yapılan yardımın olumsuz sonuçları arasında hangisi SAYILMIYOR? → Yetersiz eğitim.</li>
+<li>Nuba halkı hakkında hangi çıkarım yapılabilir? → Kendine özgü bir kültürel mirası var.</li>
+<li>Sudan hükûmeti ne yapacak? → Nuba Dağları’nda gıda yardımı dağıtılmasına izin verecek.</li>
+</ol>
+</details>
+<details>
+<summary>Reading II · 7–13 · Erkekler arasında dostluk</summary>
+<p>(1) Nigel en iyi arkadaşlarımdan biriydi. Birbirimizi tanıdığımız on yedi yılda iki arkadaşın yapacağı türden şeyler yaptık. Birlikte bir şeyler içmeye çıktık, pek de başarılı olmayan birkaç rock grubunda birlikte çaldık. Dedikleri gibi, ortak bir geçmişimiz var.</p>
+<p>(2) Kişisel bir felaket yüzünden birkaç karton kutu ve bir sırt çantasıyla sokakta kaldığımda bana yatacak bir kanepe ve dolu bir buzdolabı sunan Nigel’dı. Evlendiğimde nikâh dairesinin önünde bekleyen de Nigel’ın mürdüm rengi Rover’ıydı.</p>
+<p>(3) Ama Nigel’ı neredeyse altı aydır görmediğimi fark edince epey şaşırdım. Ne olmuştu? Aramız bozulmamıştı. Hâlâ aynı şehirde yaşıyor ve çalışıyorduk. Yirmilerinin sonlarında ve otuzlu yaşlarında milyonlarca erkeğin yaşadığı bir şeye yenik düşmüştük. Arkadaşlarımızla bağımızı kaybetmeye başlamıştık.</p>
+<p>(4) Bir zamanlar arkadaşınızla ayrılmaz ikiliydiniz. Şimdi her şeye zaman yetmiyor. İş, ev, hatta çocuklar var. Artık bir buluşmadan çok yıllar sonra bir araya gelme törenine benziyor. Görüşmeyeli o kadar uzun zaman oldu ki durum utanç vermeye başladı.</p>
+<p>(5) İşin tuhafı, neredeyse hiç görmediğiniz bu adamların dünyadaki en yakın arkadaşlarınız olduğunda ısrar edeceksiniz. Oysa artık onları tanıdık bile saymak zor. Tren istasyonunda biletinizi alan kişiyle muhtemelen daha yakınsınız.</p>
+<p>(6) Erkeklerin birlikte vakit geçirmek için somut bir nedene ihtiyaç duyduğu anlaşılıyor. Psikolog Dr. Malcolm George’a göre erkekler arkadaşlıklarını büyük ölçüde ortak bir etkinlik etrafında kuruyor. Sorun şu ki arkadaşlığın sürmesi de o etkinliğe bağlı. İş ve aile sorumlulukları artınca bu ilişkiler geri plana itiliyor.</p>
+<p>(7) Dr. George, erkek ve kadın arkadaşlıklarının doğasında temel bir fark olduğuna inanıyor. Ona göre erkeklerin arkadaşlıktan beklentileri daha sınırlı. Bunun bir nedeni kadınla erkek arasındaki ilişkinin duygusal doyuma ulaşmanın yolu olarak görülmesi. Erkeklerin diğer erkeklerle ilişkilerinin gerçek bir duygusal içeriği olmadığı düşünülüyor. Bu ilişkiler futbol takımında oynamak gibi bir işleve hizmet ediyor. Kadınlarsa duygusal hayatlarını arkadaşlarıyla paylaşmayı bekliyor. Fark burada.</p>
+<p>(8) Kimlerle arkadaş kalacağınızı eşiniz belirleyebilir. İnsanlar yeni kişilerle genellikle işte tanışır ve iş arkadaşlarını aile dostlarına dönüştürmek çok zordur. Erkekler bir ilişkiye başlayıp arkadaşlarıyla bağlarını kaybedince eksik kalan bütün arkadaşlığı eşlerinin sağlamasını bekleyerek onlardan daha fazlasını talep ediyor.</p>
+<p>(9) Çoğu kadın erkeklerin arkadaşlıklarını sürdürmesini ister, yeter ki bu arkadaşlıklar içinde kendilerini ifade edip sorunlarını konuşabilsinler. Sonuçta erkeklerin duygularını ifade edememesi ilişkilerin bocalamasına yol açan etkenlerden biridir.</p>
+<ol start="7">
+<li>Felaket yaşandığında Nigel ne yaptı? → Arkadaşını evinde misafir etti.</li>
+<li>Yazar Nigel’la görüşmeyi neden bıraktı? → Hayatlarının diğer yönleri öncelik kazandı.</li>
+<li>Üçüncü paragrafa göre otuzlu yaşlarındaki milyonlarca erkek için hangisi doğru? → Arkadaşlarıyla bağlarını kaybediyorlar.</li>
+<li>16. satırdaki “they” (onlar) kimi gösteriyor? → Yazarın neredeyse hiç görmediği insanları.</li>
+<li>20. satırdaki “mutually” sözcüğüne en yakın anlam nedir? → Ortaklaşa, birlikte.</li>
+<li>Erkekler neden erkek arkadaşlıklarından çok şey beklemiyor? → Kadınlarla ilişkileri duygusal ihtiyaçlarını karşılamalarına yardım ediyor.</li>
+<li>Kadınların çoğu erkeklerin ne yapmasını istiyor? → Arkadaşlarıyla iyi ilişkiler sürdürmesini.</li>
+</ol>
+</details>
+<details>
+<summary>Reading III · 14–20 · Suzuki yöntemi</summary>
+<p>Metnin Türkçesi için yukarıdaki “1. deneme · Reading III” bölümünü aç. İki sürümde aynı ilkeler anlatılıyor. Ek örnekte “precepts” sözcüğü ilk denemedeki “rules” sözcüğüne karşılık gelir. Bazı soru kökleri ve şıkların sıraları farklıdır.</p>
+<ol start="14">
+<li>İlk satırdaki “Talent is no accident of birth” ne anlatıyor? → Yeteneklerini eğitimle geliştirebilirsin.</li>
+<li>Yöntem hangi bakımdan ana dil edinimine benzer? → Müziği başlangıçta biçimsel derslerle öğretmez.</li>
+<li>Dokuzuncu satırdaki “precepts” ne anlama gelir? → İlkeler.</li>
+<li>Gözlem aşaması öğrencilerin ne yapmasını sağlar? → Dinleyici önünde çalmaya hazırlanmalarını.</li>
+<li>18. satırdaki “aspiration” sözcüğüne en yakın anlam nedir? → Bir şeyi başarma arzusu.</li>
+<li>Bir süre çalgı çaldıktan sonra notaları öğrenmenin yararı nedir? → Müziği daha iyi algılarlar.</li>
+<li>Metni en iyi hangi ifade sonuca bağlar? → Uygun eğitimle bütün çocuklar hem müzikte hem hayatta kendi becerilerine güvenebilir.</li>
+</ol>
+</details>
+<details>
+<summary>Listening · 21–40 · Antarktika, Ian Pearson ve film eleştirileri</summary>
+<p>Her parçayı iki kez dinle ve dinlerken soruları yanıtla. İlk ve son bölümlerde bazı sorular birinci denemeyle örtüşüyor. Soru numaralarına ve şık sırasına dikkat et.</p>
+<ol start="21">
+<li>Antarktika teknik olarak neden çöldür? → Çok az kar yağar.</li>
+<li>Bilim insanları Antarktika’da ne keşfetti? → Buzun altında çok sayıda buzul altı gölü.</li>
+<li>Vostok Gölü’nün varlığı 1990’ların başında doğrulandı. → Doğru.</li>
+<li>Profesör Wingham’a göre gölün en ilginç özelliği nedir? → Dış dünyadan yalıtılmış olması.</li>
+<li>Gölde yaşam ne sayesinde mümkün olabilir? → Kimyasal enerji.</li>
+<li>Rus bilim insanları sondajı neden durdurdu? → Kirlenmeden korktular.</li>
+<li>Antarktika’daki göllerle ilgili başka hangi önemli keşif yapıldı? → Bazıları birbirine nehirlerle bağlı.</li>
+<li>Keşif neyle ilgili kuşku uyandırıyor? → Kirlenmenin ne kadar yayılabileceğiyle.</li>
+<li>Ian Pearson hakkında ne öğreniyoruz? → Sıra dışı bir işi var.</li>
+<li>Radyo sunucusuna göre Ian’ın nasıl görüşleri var? → Bazı görüşleri tartışmalı.</li>
+<li>Ian kendi gelecek tasavvurunu nasıl değerlendiriyor? → Umut verici buluyor.</li>
+<li>Ian bilgisayarlarla ilgili neye inanıyor? → Yakında insanüstü zekâ düzeylerine ulaşabileceklerine.</li>
+<li>Ian’a göre uçaklardaki bilgisayarlar nasıl olmalı? → Uçağın düşmesinden korkabilmeliler.</li>
+<li>Ian hangi konuda küresel bir tartışma yapılmasını savunuyor? → İnsanlar kadar akıllı makinelerin üretilmesi konusunda.</li>
+<li>What Happens in the Night neye dayanıyor? → Yönetmenin çocukluğuna.</li>
+<li>Eleştirmen filmi nasıl değerlendiriyor? → Görsel açıdan çarpıcı buluyor.</li>
+<li>Eleştirmen film hakkında hangisinden SÖZ ETMİYOR? → Tümüyle siyah beyaz çekildiğinden.</li>
+<li>Happy as Larry’nin yıldızları gerçek hayatta nasıl anlaşıyordu? → İyi anlaşamıyorlardı.</li>
+<li>Eleştirmen Sonya’nın başarılı performanslarından söz ederken hangi film türünü HARİÇ tutuyor? → Romantik filmleri.</li>
+<li>Eleştirmen Happy as Larry’yi kimlere öneriyor? → Romantik filmleri sevenlere.</li>
+</ol>
+</details>
+</section>
 <section id="plan"><h2>18 günlük plan · sınav 15 Ocak 2027 Cuma</h2><p>Günde yaklaşık 2 saat. İlk 10 dakika <a href="Hizli.html">hızlı hazırlık kartları</a>. Sonra 30 dk gramer, 30 dk okuma, 30 dk dinleme, 20 dk yazma. Kayıtları iki kez dinle: ilkinde ana fikri, ikincisinde isim, sayı ve nedenleri not al. 29–31 Aralık’ta hazırlık ara sınavın varsa önce ona çalış, bu konuları 1–3 Ocak’a kaydır.</p><table><tr><th scope="col">Gün</th><th scope="col">Ne yapılacak</th><th scope="col">Kelime</th></tr><tr><th scope="row">28 Ara Pzt</th><td>YADYO’yu ara. <a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/01-sinav-haritasi.md" target="_blank">Ders 1: Sınav haritası</a>, sonra <b>1. deneme</b>: <a href="Deneme.pdf" target="_blank">Deneme.pdf</a> ve <a href="Writing.pdf" target="_blank">Writing.pdf</a> (okul üniforması konusu)</td><td>1</td></tr><tr><th scope="row">29 Ara Sal</th><td>Yanlış analizi, <a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/02-zamanlar.md" target="_blank">Ders 2: Zamanlar</a></td><td>2</td></tr><tr><th scope="row">30 Ara Çar</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/03-baglaclar.md" target="_blank">Ders 3: Bağlaçlar</a> ve 1 okuma metni</td><td>3</td></tr><tr><th scope="row">31 Ara Per</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/10-yazma.md" target="_blank">Ders 10: Yazma</a>, 1 giriş ve 1 gelişme paragrafı</td><td>4</td></tr><tr><th scope="row">1 Oca Cum</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/09-dinleme.md" target="_blank">Ders 9: Dinleme</a> ve <a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/06-bosluk-doldurma-kelime.md" target="_blank">Ders 6</a> Test 1</td><td>5</td></tr><tr><th scope="row">2 Oca Cmt</th><td><b>2. essay</b>, 50 dk: küresel ısınma. Ardından 1 dinleme</td><td>6</td></tr><tr><th scope="row">3 Oca Paz</th><td>Tekrar, yarım gün dinlenme</td><td>1–6</td></tr><tr><th scope="row">4 Oca Pzt</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/04-modals-yakin-anlam.md" target="_blank">Ders 4: Modals ve yakın anlam</a></td><td>7</td></tr><tr><th scope="row">5 Oca Sal</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/08-okuma.md" target="_blank">Ders 8: Okuma</a></td><td>8</td></tr><tr><th scope="row">6 Oca Çar</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/07-cumle-diyalog.md" target="_blank">Ders 7: Cümle ve diyalog</a> ve 1 dinleme</td><td>9</td></tr><tr><th scope="row">7 Oca Per</th><td><b>3. essay</b>, 50 dk: üniversitede yapay zekâ. Ardından 1 okuma metni</td><td>10</td></tr><tr><th scope="row">8 Oca Cum</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/05-if-passive-relative.md" target="_blank">Ders 5: If, passive, relative</a>. Saat ve salon duyurusunu kontrol et</td><td>7–10</td></tr><tr><th scope="row">9 Oca Cmt</th><td><a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/06-bosluk-doldurma-kelime.md" target="_blank">Ders 6</a> Test 2 ve 3</td><td>hepsi</td></tr><tr><th scope="row">10 Oca Paz</th><td><b>2. deneme</b>: <a href="Test.html" target="_blank">Test.html</a> ya da <a href="https://github.com/metinemredonmez/muyyes/blob/main/dersler/12-deneme-2.md" target="_blank">yazılı hali</a>, 4. essay ile birlikte</td><td>–</td></tr><tr><th scope="row">11–12 Oca</th><td>En düşük iki bölümünün derslerini ve testlerini yeniden çöz</td><td>yanlışlar</td></tr><tr><th scope="row">13 Oca Çar</th><td><b>5. essay</b> (çevrimiçi eğitim) ve <a href="100_sample_exam.pdf" target="_blank">100_sample_exam.pdf</a> metin I ve II. Metin III ilk denemeyle aynı</td><td>yanlışlar</td></tr><tr><th scope="row">14 Oca Per</th><td>Hafif tekrar. Kimlik, kalem, silgi, salon. Erken uyu</td><td>–</td></tr><tr><th scope="row">15 Oca Cum</th><td><b>SINAV</b></td><td>–</td></tr></table><p>Tarih <a href="https://takvim.marmara.edu.tr/calendar/16">Marmara akademik takviminden</a> 27 Aralık 2026’da doğrulandı. Saat ve salon o gün duyurulmamıştı. </p><p><b>Katılım şartı:</b> Geçen yıl yeni kayıtlı öğrenciler 29 Aralık–9 Ocak arasında katılım formu doldurdu; 1. dönem ortalamasının en az 60 olması ve devamsızlıktan kalmamak gerekiyordu. Eski kayıtlılar güz harç borcunu 7 Ocak’a kadar ödedi (<a href="https://ydil.marmara.edu.tr/notice/2025-2026-muyyes-kis-duyurusu">geçen yılın duyurusu</a>). Bu yılın şartını ve son tarihini <a href="https://ydil.marmara.edu.tr/">YADYO</a>’ya sor.</p>
 <h2>Ek kaynaklar</h2><p><a href="100_sample_exam.pdf" target="_blank">Eski ek örnek</a> · <a href="100_sample_exam_key.pdf" target="_blank">Anahtarı</a> • %100 İngilizce programlar için hazırlanmıştır. Okuma kısmını kullan. Bazı içerikler ana denemeyle örtüşür. Bu kitapçığa özel ses dosyaları dahil değil.</p>
 <a href="https://ydil.marmara.edu.tr/ogrenci/sikca-sorulan-sorular/">Marmara kaynakları</a> · <a href="https://ydil.marmara.edu.tr/ogrenci/sikca-sorulan-sorular/yeterlilik-sinav-ornekleri/">Ek örnek kaynağı</a><p>British Council • <a href="https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2">Gramer</a> · <a href="https://learnenglish.britishcouncil.org/free-resources/reading/b1">Okuma</a> · <a href="https://learnenglish.britishcouncil.org/free-resources/listening/b1">Dinleme</a> · <a href="https://learnenglish.britishcouncil.org/free-resources/writing/b2">Yazma</a></p></section>
