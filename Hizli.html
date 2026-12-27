@@ -3,17 +3,39 @@
 .liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}.liste a{display:block;padding:12px;border:1px solid #c6d3da;border-radius:10px;text-decoration:none}.liste span{display:block;font-weight:400;font-size:15px;color:#46606f}
 .kart{border:2px solid #c6d3da;border-radius:14px;padding:24px 18px;text-align:center;margin-bottom:14px}.kart b{display:block;font-size:26px;line-height:1.3;overflow-wrap:anywhere}.anlam{font-size:21px;font-weight:650;color:#07675f;margin:14px 0 6px}.ornek{margin:0}.soluk{color:#46606f;margin:0}#ara{width:100%;box-sizing:border-box}.sonuc{border-top:1px solid #d5dfe5;padding:10px 0}.sonuc p{margin:0}ul{margin:0 0 14px;padding-left:22px}[hidden]{display:none!important}</style>
 <header><small>MARMARA • İNGİLİZCE HAZIRLIK</small><h1>Hızlı hazırlık</h1><p>Kartı oku, anlamını düşün, sonra aç. Bilemediğin kart yeniden gelir.</p><a href="#">Bütün kartlar</a> · <a href="Test.html">Testler</a> · <a href="Basla.html">Çalışma defteri</a></header>
+<p id="uyari" role="status" hidden>Kartların yalnız bu sayfa açıkken hatırlanacak. Tarayıcı kaydı kullanılamıyor.</p>
 <main id="ana"></main>
 <script src="kartlar.js"></script><script src="sorular.js"></script>
 <script>
 const ana=document.getElementById('ana'), el=(t,o={},...c)=>{const e=Object.assign(document.createElement(t),o);e.append(...c);return e}
 let gecici={}
 const oku=()=>{if(gecici.kapali)return gecici.v;try{const v=JSON.parse(localStorage.getItem('muyyes-kart'));return Array.isArray(v)?v.filter(x=>typeof x==='string'):[]}catch{return gecici.v||[]}}
-const yaz=v=>{gecici.v=v;try{localStorage.setItem('muyyes-kart',JSON.stringify(v))}catch{gecici.kapali=true}}
+const yaz=v=>{gecici.v=v;try{localStorage.setItem('muyyes-kart',JSON.stringify(v))}catch{gecici.kapali=true;document.getElementById('uyari').hidden=false}}
 const ad=(d,k)=>d.id+'/'+k[0]
 // Arama: kartlar, konu testleri ve okuma metni. 2. deneme cevabı bozmasın diye dışarıda.
-const CUMLE=[...DESTELER.flatMap(d=>d.kartlar.flatMap(k=>k[2]&&k[3]?[[k[0],k[1]],[k[2],k[3]]]:[[k[0]+(k[2]?' · '+k[2]:''),k[2]?k[0]+' = '+k[1]:k[1]+(k[3]?' · '+k[3]:'')]])),
-  ...SETLER.filter(s=>!s.id.startsWith('d2-')).flatMap(s=>[...s.metin.map((p,i)=>[p.replace(/\((\d+)\) ____/g,(_,n)=>s.sorular[n-1].siklar[s.sorular[n-1].dogru]),s.ceviri[i]]),...s.sorular.filter(q=>!/^\(\d+\)$/.test(q.kok)).map(q=>[q.kok.includes('____')&&!q.kok.includes('refers to')?q.kok.replace('____',q.siklar[q.dogru]):q.kok,q.tr])])]
+const CUMLE=[]
+for(const d of DESTELER){
+  for(const [en,tr,ornek,not] of d.kartlar){
+    CUMLE.push([en,ornek?tr:tr+' · '+not])
+    if(ornek)CUMLE.push([ornek,not])
+  }
+}
+for(const s of SETLER){
+  if(s.id.startsWith('d2-'))continue
+  s.metin.forEach((p,i)=>CUMLE.push([p.replace(/\((\d+)\) ____/g,(_,n)=>{
+    const q=s.sorular[n-1]
+    return q.siklar[q.dogru]
+  }),s.ceviri[i]]))
+  for(const q of s.sorular){
+    if(/^\(\d+\)$/.test(q.kok))continue
+    const cevap=q.siklar[q.dogru], [kokTr,cevapTr]=q.tr.split(' → ')
+    if(q.kok.includes('____'))CUMLE.push([q.kok.replace('____',cevap),q.tr])
+    else{
+      CUMLE.push([q.kok,kokTr])
+      if(cevapTr)CUMLE.push([cevap,cevapTr])
+    }
+  }
+}
 const duz=t=>t.toLocaleLowerCase('en').replace(/i̇/g,'i').replace(/’/g,"'")
 function arama(){
   const g=el('input',{id:'ara',type:'search',placeholder:'Kelime yaz: although, afford, rağmen…'}),durum=el('p',{className:'soluk'}),c=el('div');g.setAttribute('aria-label','Kelime ya da cümle ara');durum.setAttribute('role','status')

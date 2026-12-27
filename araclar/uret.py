@@ -85,6 +85,8 @@ def doldur(yol, desen, uret):
     yol.write_text(y, encoding='utf-8'); return n
 
 setler = oku((KOK / 'araclar/sorular.txt').read_text(encoding='utf-8'))
+kontrol(sum(len(s['sorular']) for s in setler) == 165, 'README ile soru sayısı uyuşmuyor')
+kontrol(sum(len(s['ceviri']) for s in setler) == 49, 'PROJE ile çevrilmiş paragraf sayısı uyuşmuyor')
 (KOK / 'sorular.js').write_text('// araclar/uret.py üretir, elle değiştirme.\nconst SETLER = ' + json.dumps(setler, ensure_ascii=False, indent=1) + ';\n', encoding='utf-8')
 ad = {s['id']: s for s in setler}; kullanilan = []
 for b in ('d2-a d2-b', 'd2-r1 d2-r2 d2-r3', 'd2-l1 d2-l2 d2-l3'):
@@ -106,9 +108,11 @@ for l in (KOK / 'araclar/kartlar.txt').read_text(encoding='utf-8').splitlines():
         a = [x.strip() for x in l.split('|')]; kontrol(len(a) == 4 and a[0] and a[1] and a[3], f'kart: {l}'); desteler[-1]['kartlar'].append(a)
 for no, b, govde in re.findall(r'^## (\d+)\. (.+?) \(.+?\)\n(.*?)(?=^## )', (KOK / 'dersler/11-kelime-listesi.md').read_text(encoding='utf-8'), re.S | re.M):
     a = [[x.strip().replace('~~', '') for x in l.strip('| ').split('|')] for l in govde.splitlines() if l.startswith('| ')][1:]
-    kontrol(len(a) == 10 and all(len(x) == 3 for x in a), f'kelime grubu {no}')
     yanlis = 'Sanılan' in govde
-    desteler.append({'id': f'kelime-{no}', 'baslik': f'{no}. {b}', 'taktik': [], 'kartlar': [[x[0], x[1], '', f'Karıştırma: {x[2]}'] if yanlis else [x[0], x[1], x[2], ''] for x in a]})
+    kontrol(len(a) == 10 and all(len(x) == (3 if yanlis else 4) and all(x) for x in a), f'kelime grubu {no}')
+    kartlar = [[k, t, '', f'Karıştırma: {not_}'] for k, t, not_ in a] if yanlis else a
+    desteler.append({'id': f'kelime-{no}', 'baslik': f'{no}. {b}', 'taktik': [], 'kartlar': kartlar})
+kontrol(sum(len(d['kartlar']) for d in desteler[:4]) == 114, 'README ile bölüm kartı sayısı uyuşmuyor')
 kontrol(len(desteler) == 14, 'deste sayısı'); [kontrol(len({c[0] for c in d['kartlar']}) == len(d['kartlar']), f'aynı kart iki kez: {d["id"]}') for d in desteler]
 (KOK / 'kartlar.js').write_text('// araclar/uret.py üretir, elle değiştirme.\nconst DESTELER = ' + json.dumps(desteler, ensure_ascii=False, indent=1) + ';\n', encoding='utf-8')
 h = '# Hızlı hazırlık\n\nHer bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç). Kelimeler [Ders 11](11-kelime-listesi.md)\'de.\n'
