@@ -6,15 +6,15 @@
 
 | İpucu | Çoğu zaman | Örnek |
 |---|---|---|
-| every day, usually, genel doğru | Present simple | Water boils at 100 °C. |
-| now, at the moment | Present continuous | She is sleeping now. |
-| yesterday, ago, in 2015 | Past simple | He left two hours ago. |
-| while, when (süren iş) | Past continuous | While I was cooking, he called. |
-| since, yet, already, so far, in recent years; for + hâlâ süren durum | Present perfect | I have known her since 2019. |
-| for/since + hâlâ süren eylem | Present perfect continuous | It has been raining for hours. |
-| by the time + past | Past perfect | By the time I arrived, they had left. |
-| this time tomorrow | Future continuous | This time tomorrow I will be flying. |
-| by 2030, by next year | Future perfect | By June, I will have finished. |
+| every day, usually, genel doğru | Present simple | Water boils at 100 °C.<br>Su 100 °C’de kaynar. |
+| now, at the moment | Present continuous | She is sleeping now.<br>Şu anda uyuyor. |
+| yesterday, ago, in 2015 | Past simple | He left two hours ago.<br>İki saat önce ayrıldı. |
+| while, when (süren iş) | Past continuous | While I was cooking, he called.<br>Yemek yaparken aradı. |
+| since, yet, already, so far, in recent years; for + hâlâ süren durum | Present perfect | I have known her since 2019.<br>Onu 2019’dan beri tanıyorum. |
+| for/since + hâlâ süren eylem | Present perfect continuous | It has been raining for hours.<br>Saatlerdir yağmur yağıyor. |
+| by the time + past | Past perfect | By the time I arrived, they had left.<br>Ben vardığımda onlar gitmişti. |
+| this time tomorrow | Future continuous | This time tomorrow I will be flying.<br>Yarın bu saatlerde uçuyor olacağım. |
+| by 2030, by next year | Future perfect | By June, I will have finished.<br>Hazirana kadar bitirmiş olacağım. |
 
 İpucu tek başına yetmez, anlamı da kontrol et. **for** bitmiş işte past simple ile gelir: I lived there **for** two years, then I moved. (Orada iki yıl yaşadım, sonra taşındım.)
 

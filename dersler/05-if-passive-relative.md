@@ -21,34 +21,34 @@ Kural: **be + V3**. Zamana göre yalnız *be* kısmı değişir, V3 aynı kalır
 
 | Zaman | Aktif | Passive |
 |---|---|---|
-| Present simple | They make it. | It **is made**. |
-| Past simple | They made it. | It **was made**. |
-| Şu anda | They are making it. | It **is being made**. |
-| Present perfect | They have made it. | It **has been made**. |
-| Modal | They will make it. | It **will be made**. |
+| Present simple | They make it.<br>Onu yaparlar. | It **is made**.<br>Yapılır. |
+| Past simple | They made it.<br>Onu yaptılar. | It **was made**.<br>Yapıldı. |
+| Şu anda | They are making it.<br>Onu yapıyorlar. | It **is being made**.<br>Şu anda yapılıyor. |
+| Present perfect | They have made it.<br>Onu yapmışlar. | It **has been made**.<br>Yapılmış. |
+| Modal | They will make it.<br>Onu yapacaklar. | It **will be made**.<br>Yapılacak. |
 
-Sor: özne işi yapıyor mu, yoksa iş ona **başkası tarafından** mı yapılıyor? İkincisiyse passive: The window **was broken** by Tom. Kendiliğinden olan iş active kalır: The window **broke**.
+Sor: özne işi yapıyor mu, yoksa iş ona **başkası tarafından** mı yapılıyor? İkincisiyse passive: The window **was broken** by Tom. (Cam Tom tarafından kırıldı.) Kendiliğinden olan iş active kalır: The window **broke**. (Cam kırıldı.)
 
-**Başkasına yaptırmak:** have + nesne + V3. I had my hair **cut**.
+**Başkasına yaptırmak:** have + nesne + V3. I had my hair **cut**. (Saçımı kestirdim.)
 
-**People say that he is rich.** = **He is said to be** rich.
+**People say that he is rich.** = **He is said to be** rich. (Zengin olduğu söyleniyor.)
 
 ## Relative clause
 
 | Kelime | Ne için | Örnek |
 |---|---|---|
-| who | kişi | the man who called |
-| which | şey | the book which I read |
-| that | kişi / şey (virgülsüz) | the book that I read |
-| whose | sahiplik, sonra isim gelir | the girl whose bag was lost |
-| where | yer, sonra tam cümle gelir | the town where I live |
+| who | kişi | the man who called<br>arayan adam |
+| which | şey | the book which I read<br>okuduğum kitap |
+| that | kişi / şey (virgülsüz) | the book that I read<br>okuduğum kitap |
+| whose | sahiplik, sonra isim gelir | the girl whose bag was lost<br>çantası kaybolan kız |
+| where | yer, sonra tam cümle gelir | the town where I live<br>yaşadığım kasaba |
 
 Virgüllerle ayrılan ve ek bilgi veren relative clause içinde **that** kullanılmaz. Yer adı yan cümlenin öznesiyse **which** kullanabilirsin. Örneğin “the town **which** is famous” ünlü kasabayı, “the town **where** I live” yaşadığım kasabayı anlatır.
 
 ## Dolaylı anlatım
 
-- Zaman genellikle bir geri gider: "I **am** tired" → He said he **was** tired.
-- Soruda düz cümle düzeni: She asked where **I lived**.
+- Zaman genellikle bir geri gider: "I **am** tired" → He said he **was** tired. (“Yorgunum.” → Yorgun olduğunu söyledi.)
+- Soruda düz cümle düzeni: She asked where **I lived**. (Nerede yaşadığımı sordu.)
 
 ## Test
 

@@ -116,14 +116,14 @@ D) when they get married
 
 | Sonraki cümle | Boşlukta ne vardı |
 |---|---|
-| That's a good idea. | öneri |
-| You're right. | görüş ya da tavsiye |
-| What a pity! | kötü haber |
-| So did I. | past simple olumlu cümle |
-| No, I'd prefer ... | teklif |
-| Don't worry, I'll ask somebody else. | ret |
+| That's a good idea.<br>İyi fikir. | öneri |
+| You're right.<br>Haklısın. | görüş ya da tavsiye |
+| What a pity!<br>Ne yazık! | kötü haber |
+| So did I.<br>Ben de öyle yaptım. | past simple olumlu cümle |
+| No, I'd prefer ...<br>Hayır, … tercih ederim. | teklif |
+| Don't worry, I'll ask somebody else.<br>Merak etme, başka birine sorarım. | ret |
 
-Zamirlere dikkat et: sonraki cümlede *it, them, there* varsa neyi gösterdiğini bul. Önceki cümlelerde yoksa adı boşlukta geçmelidir. *It is raining*, *there is* gibi kalıplar hiçbir şeyi göstermez.
+Zamirlere dikkat et: sonraki cümlede *it, them, there* varsa neyi gösterdiğini bul. Önceki cümlelerde yoksa boşlukta adı geçen kişi veya nesneleri kontrol et. *It is raining*, *there is* gibi kalıplar hiçbir şeyi göstermez.
 
 **Would you mind + Ving?** sorusuna kabul cevabı **"Not at all."** olabilir. Türkçede “Hiç sakıncası yok.” anlamına gelir.
 

@@ -14,25 +14,25 @@ En az **250 kelime**. 270–300 hedefle, kısa kalma.
 | 4. Karşı görüş (opinion) | Karşı görüş + cevabın | 40 |
 | 5. Sonuç | Görüşünü başka kelimelerle tekrar et | 35 |
 
-Neden–sonuç essay'inde 2. paragraf nedenler, 3. paragraf sonuçlar olur. Karşı görüş yerine çözüm yazabilirsin.
+Neden–sonuç yazısında sorunun kapsamını kontrol et. İkisi de isteniyorsa ikinci paragrafta nedenleri, üçüncüde sonuçları ele al. Yalnızca neden veya sonuç isteniyorsa iki gelişme paragrafını da o başlığa ayır. Karşı görüş yerine konuyla ilgili bir çözüm yazabilirsin.
 
 ## Gelişme paragrafı için dört cümlelik şablon
 
 1. **Topic sentence:** paragrafın tek fikri
 2. **Açıklama:** neden böyle?
-3. **Örnek:** For example, ...
-4. **Bağlama:** This means that ... / As a result, ...
+3. **Örnek:** For example, ... (Örneğin …)
+4. **Bağlama:** This means that ... / As a result, ... (Bu, … demektir. / Bunun sonucunda …)
 
 ## Hazır kalıplar
 
 | Görev | Kalıp |
 |---|---|
-| Giriş | It is often argued that ... / In my opinion, ... |
-| Neden sırası | The first reason is that ... / Another important reason is that ... |
-| Sebep | One of the main causes of ... is ... / This is mainly due to ... |
-| Sonuç | As a result, ... / This leads to ... |
-| Karşı görüş | Some people believe that ... However, ... |
-| Bitiş | In conclusion, ... / For these reasons, I believe that ... |
+| Giriş | It is often argued that ... / In my opinion, ...<br>Sık sık … olduğu savunulur. / Bence … |
+| Neden sırası | The first reason is that ... / Another important reason is that ...<br>İlk neden … / Diğer önemli neden … |
+| Sebep | One of the main causes of ... is ... / This is mainly due to ...<br>… başlıca nedenlerinden biri … / Bu, esas olarak … kaynaklanır. |
+| Sonuç | As a result, ... / This leads to ...<br>Bunun sonucunda … / Bu, … yol açar. |
+| Karşı görüş | Some people believe that ... However, ...<br>Bazı insanlar … olduğuna inanıyor. Ancak … |
+| Bitiş | In conclusion, ... / For these reasons, I believe that ...<br>Sonuç olarak … / Bu nedenlerle … olduğuna inanıyorum. |
 
 Kalıp iskelettir, not getiren şey aradaki **senin** cümlelerindir. Hazır paragraf ezberleme: konu tutmazsa hemen belli olur.
 
@@ -40,15 +40,15 @@ Kalıp iskelettir, not getiren şey aradaki **senin** cümlelerindir. Hazır par
 
 | Yanlış | Doğru |
 |---|---|
-| Although it is cheap, but ... | Although it is cheap, ... |
-| People is ... | People **are** ... |
-| informations, homeworks | information, homework |
-| I am agree | I agree |
-| Students must to wear | Students must wear |
-| It is depend on | It depends on |
-| In Turkey has many problems | **There are** many problems in Turkey |
-| according to me | in my opinion |
-| He go to school | He **goes** to school |
+| Although it is cheap, but ... | Although it is cheap, ...<br>Ucuz olmasına rağmen … |
+| People is ... | People **are** ...<br>İnsanlar … |
+| informations, homeworks | information, homework<br>bilgi, ev ödevi |
+| I am agree | I agree<br>Katılıyorum. |
+| Students must to wear | Students must wear<br>Öğrenciler … giymeli. |
+| It is depend on | It depends on<br>… bağlıdır. |
+| In Turkey has many problems | **There are** many problems in Turkey<br>Türkiye’de birçok sorun var. |
+| according to me | in my opinion<br>bence |
+| He go to school | He **goes** to school<br>Okula gider. |
 
 ## Son 7 dakika kontrol listesi
 
