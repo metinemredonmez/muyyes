@@ -95,16 +95,16 @@ D) when they get married
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **C** · Zaman cümleciğinde "will" gelmez: as soon as I arrive.
-2. **C** · so + sıfat + that + sonuç.
-3. **B** · Zıtlık + isim grubu: despite.
-4. **C** · Not only ..., but (özne) also ...
-5. **C** · Hırsızlar polis gelmeden önce kaçmış. Önce olan iş past perfect olur.
-6. **B** · The more ..., the more ...: ne kadar ... o kadar ...
-7. **D** · If + had V3 → would have + V3.
-8. **A** · in order to + V1. so that'ten sonra özne gerekir.
-9. **C** · "Neredeyse kimse gelmedi, çünkü iyi duyurulmamıştı." Anlam ve dilbilgisi birlikte uyan tek şık.
-10. **B** · since + başlangıç noktası, for + süre.
+1. **C** · Zaman cümleciğinde "will" gelmez: as soon as I arrive.<br>*Türkçesi:* Güvende olduğumu haber vermek için seni ... arayacağım. → otele varır varmaz
+2. **C** · so + sıfat + that + sonuç.<br>*Türkçesi:* Film o kadar sıkıcıydı ki ... → seyircilerin yarısı çıktı.
+3. **B** · Zıtlık + isim grubu: despite.<br>*Türkçesi:* ... maratonu bitirmeyi başardı. → Dizindeki ağrıya rağmen
+4. **C** · Not only ..., but (özne) also ...<br>*Türkçesi:* Yalnızca üç dil konuşmakla kalmıyor, ... → aynı zamanda roman da yazıyor.
+5. **C** · Hırsızlar polis gelmeden önce kaçmış. Önce olan iş past perfect olur.<br>*Türkçesi:* Polis gelene kadar ... → hırsızlar pencereden kaçmıştı.
+6. **B** · The more ..., the more ...: ne kadar ... o kadar ...<br>*Türkçesi:* Ne kadar çok pratik yaparsan ... → o kadar özgüvenli olursun.
+7. **D** · If + had V3 → would have + V3.<br>*Türkçesi:* Trafiği bilseydim ... → metroya binerdim.
+8. **A** · in order to + V1. so that'ten sonra özne gerekir.<br>*Türkçesi:* ... daha küçük bir daireye taşındı. → Para biriktirmek için
+9. **C** · "Neredeyse kimse gelmedi, çünkü iyi duyurulmamıştı." Anlam ve dilbilgisi birlikte uyan tek şık.<br>*Türkçesi:* Konsere neredeyse hiç kimse gelmedi ... → çünkü iyi duyurulmamıştı.
+10. **B** · since + başlangıç noktası, for + süre.<br>*Türkçesi:* Annemle babam ... aynı evde yaşıyor. → evlendiklerinden beri
 
 </details>
 
@@ -206,14 +206,14 @@ D) Sure, what time shall we meet?
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **D** · "That's a good idea" bir öneriye cevaptır.
-2. **A** · "too long" süre söylendiğini gösterir.
-3. **B** · "taken" = dolu. A oturabildiğine göre yer boş.
-4. **B** · "them" ve "music" ipucu: komşular ve parti.
-5. **D** · "hated science" cevabın fen dalı olduğunu gösterir.
-6. **B** · "You're right" + "mechanic": bir tavsiyeye cevap.
-7. **D** · "opening hours" kapalı olduğunu gösterir.
-8. **A** · Evde yemek yapılacağına göre dışarı çıkma teklifi reddedildi.
+1. **D** · "That's a good idea" bir öneriye cevaptır.<br>*Türkçesi:* A: Yarın iş görüşmem var ve çok gerginim. B: ... A: İyi fikir. Şimdi bana birkaç soru sorar mısın? → B: Neden birlikte prova yapmıyoruz?
+2. **A** · "too long" süre söylendiğini gösterir.<br>*Türkçesi:* A: Dizüstü bilgisayarımın tamiri ne kadar sürer? B: ... A: Bu çok uzun. Cuma günkü sunum için lazım. → B: Korkarım en az on gün.
+3. **B** · "taken" = dolu. A oturabildiğine göre yer boş.<br>*Türkçesi:* A: Affedersiniz, burası dolu mu? B: ... A: Teşekkürler. Bu kadar kalabalık bir trende oturmak rahatlatıcı. → B: Hayır, buyurun oturun.
+4. **B** · "them" ve "music" ipucu: komşular ve parti.<br>*Türkçesi:* A: Yorgun görünüyorsun. İyi uyumadın mı? B: ... A: Belki müziğin sesini kısmalarını istemelisin. → B: Pek sayılmaz. Komşularım üçe kadar parti verdi.
+5. **D** · "hated science" cevabın fen dalı olduğunu gösterir.<br>*Türkçesi:* A: Üniversitede ne okuyacağına karar verdin mi? B: ... A: Gerçekten mi? Ama sen fenden hep nefret ettin! → B: Evet, biyolojiyi seçtim.
+6. **B** · "You're right" + "mechanic": bir tavsiyeye cevap.<br>*Türkçesi:* A: İkinci el araba almayı düşünüyorum. B: ... A: Haklısın. Amcama sorarım; o tamirci. → B: Önce birinin motoru kontrol etmesini sağla.
+7. **D** · "opening hours" kapalı olduğunu gösterir.<br>*Türkçesi:* A: Müzeyi beğendin mi? B: ... A: Ne yazık! Açılış saatlerine internetten bakmalıydın. → B: Kapalı olduğu için içeri bile giremedik.
+8. **A** · Evde yemek yapılacağına göre dışarı çıkma teklifi reddedildi.<br>*Türkçesi:* A: Bu akşam dışarıda yiyelim mi? B: ... A: Tamam. O zaman ben yemek yaparım, sen de bulaşıkları yıkarsın. → B: Evde kalmayı tercih ederim; para biriktirmeye çalışıyorum.
 
 </details>
 

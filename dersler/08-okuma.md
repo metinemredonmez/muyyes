@@ -42,6 +42,21 @@ Süre: 13 dakika.
 >
 > (5) Critics point out that such events are too small to solve the problem of electronic waste. That is probably true. Real change will require companies to design products that last longer and can be opened with an ordinary screwdriver. Nevertheless, as more people discover that repair is possible, they may begin to demand exactly that.
 
+<details>
+<summary>Metnin Türkçesi (önce kendin oku)</summary>
+
+(1) Bir ekmek kızartma makinesi bozulunca çoğu insan onu atıp yenisini alır. Tamir ettirmek çoğu zaman yenisini almaktan pahalıdır ve birçok dükkân artık hiç tamir yapmıyor. Ancak 2009'da Martine Postma adlı Hollandalı bir gazeteci bu konuda bir şey yapmaya karar verdi. Amsterdam'da, gönüllülerin ziyaretçilere bozuk eşyalarını ücretsiz tamir etmede yardım ettiği bir etkinlik düzenledi. Adını "tamir kafesi" koydu. Bugün dünyada binlerce benzer etkinlik var.
+
+(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Eli alet tutan gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.
+
+(3) Her şey kurtarılamaz. Bazı modern ürünler yapıştırılmıştır, bu yüzden kırılmadan açılamaz. Yedek parça bulmak zor ya da şaşırtıcı derecede pahalı olabilir. Hatırı sayılır miktarda eşya kafeden geldiği gibi ayrılır. Yine de çok az ziyaretçi eve hayal kırıklığıyla döner, çünkü en azından eşyanın neden bozulduğunu öğrenmişlerdir.
+
+(4) Destekçiler, en büyük faydanın insanların biriktirdiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerileri bir zamanlar sıradan görülen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.
+
+(5) Eleştirenler, bu tür etkinliklerin elektronik atık sorununu çözemeyecek kadar küçük olduğuna dikkat çeker. Bu muhtemelen doğru. Gerçek değişim, şirketlerin daha uzun ömürlü ve sıradan bir tornavidayla açılabilen ürünler tasarlamasını gerektirecek. Yine de daha çok insan tamirin mümkün olduğunu keşfettikçe tam da bunu talep etmeye başlayabilir.
+
+</details>
+
 **1.** What is the main purpose of the text?
 
 A) To persuade readers to become professional repairers  
@@ -94,13 +109,13 @@ D) a larger number of repair cafés
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **C** · Metin hem yararlarını (2. ve 4. paragraf) hem sınırlarını (3. ve 5.) anlatıyor. Diğer şıklar ya çok dar ya da metinde yok.
-2. **A** · "Repairing it often costs more than replacing it."
-3. **A** · "expected to watch, ask questions and, if possible, do part of the work themselves."
-4. **A** · Gönüllüler kiminle oturuyor? Eşya getiren kişilerle.
-5. **C** · "they have at least learned why the object failed."
-6. **A** · Eskiden değeri bilinmeyen beceriler (taken for granted) şimdi gençlerin öğrenmek istediği şey.
-7. **B** · Bir önceki cümle: "products that last longer and can be opened with an ordinary screwdriver."
+1. **C** · Metin hem yararlarını (2. ve 4. paragraf) hem sınırlarını (3. ve 5.) anlatıyor. Diğer şıklar ya çok dar ya da metinde yok.<br>*Türkçesi:* Metnin ana amacı nedir? → Bir tamir hareketini, neyi başarıp neyi başaramayacağını anlatmak
+2. **A** · "Repairing it often costs more than replacing it."<br>*Türkçesi:* 1. paragrafa göre insanlar bozuk eşyaları neden genellikle yeniler? → Çoğu zaman tamirden ucuzdur.
+3. **A** · "expected to watch, ask questions and, if possible, do part of the work themselves."<br>*Türkçesi:* Ziyaretçilerden ne beklenir? → Ellerinden geldiğince tamire katılmaları
+4. **A** · Gönüllüler kiminle oturuyor? Eşya getiren kişilerle.<br>*Türkçesi:* "sit down with them" ifadesindeki "them" (2. paragraf) kimi gösterir? → Bozuk eşya getiren insanları
+5. **C** · "they have at least learned why the object failed."<br>*Türkçesi:* Bir eşya tamir edilemediğinde neden az ziyaretçi hayal kırıklığına uğrar? → Eşyanın nesi olduğunu anlarlar.
+6. **A** · Eskiden değeri bilinmeyen beceriler (taken for granted) şimdi gençlerin öğrenmek istediği şey.<br>*Türkçesi:* 4. paragraftan emekli mühendisler ve terziler hakkında ne çıkarılabilir? → Bilgilerine artık değer verildiğini hissederler.
+7. **B** · Bir önceki cümle: "products that last longer and can be opened with an ordinary screwdriver."<br>*Türkçesi:* Metnin sonundaki "that" neyi gösterir? → Daha uzun ömürlü ve kolay açılabilen ürünleri
 
 </details>
 

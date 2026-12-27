@@ -17,7 +17,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"By the time + past simple\" varsa önce biten iş past perfect olur (had + V3).",
-    "tr": ""
+    "tr": "Biz sinemaya varana kadar film çoktan başlamıştı."
    },
    {
     "kok": "For three weeks now, I ____ this book every evening, and I still haven't finished it.",
@@ -29,7 +29,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"for three weeks now\", hâlâ sürüyor: present perfect continuous.",
-    "tr": ""
+    "tr": "Üç haftadır her akşam bu kitabı okuyorum ve hâlâ bitirmedim."
    },
    {
     "kok": "While my sister ____ dinner, the lights suddenly went out.",
@@ -41,7 +41,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Süren iş past continuous, onu bölen kısa olay past simple.",
-    "tr": ""
+    "tr": "Kız kardeşim akşam yemeğini hazırlarken ışıklar aniden söndü."
    },
    {
     "kok": "The number of people who work from home ____ sharply since 2020.",
@@ -53,7 +53,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"since 2020\" bugüne kadar demektir: present perfect. \"The number of\" tekil fiil alır.",
-    "tr": ""
+    "tr": "Evden çalışan insanların sayısı 2020'den beri hızla arttı."
    },
    {
     "kok": "This time next week we ____ on a beach in Antalya.",
@@ -65,7 +65,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"This time next week\" o anda sürüyor olacak iş: future continuous.",
-    "tr": ""
+    "tr": "Gelecek hafta bu saatlerde Antalya'da bir plajda uzanıyor olacağız."
    },
    {
     "kok": "By the end of next year, the company ____ more than fifty new shops.",
@@ -77,7 +77,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"By + gelecek zaman\" o tarihe kadar bitmiş olacak iş: future perfect.",
-    "tr": ""
+    "tr": "Şirket gelecek yılın sonuna kadar elliden fazla yeni mağaza açmış olacak."
    },
    {
     "kok": "When the teacher finally walked in, the students ____ for almost half an hour, so they were bored.",
@@ -89,7 +89,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Geçmişteki bir andan önce süren iş: past perfect continuous.",
-    "tr": ""
+    "tr": "Öğretmen sonunda içeri girdiğinde öğrenciler neredeyse yarım saattir bekliyordu, bu yüzden sıkılmışlardı."
    },
    {
     "kok": "Water ____ at a lower temperature in the mountains than at sea level.",
@@ -101,7 +101,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Genel doğru: present simple.",
-    "tr": ""
+    "tr": "Su dağlarda, deniz seviyesine göre daha düşük sıcaklıkta kaynar."
    },
    {
     "kok": "I'm sorry, but the manager ____ her office ten minutes ago.",
@@ -113,7 +113,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"ten minutes ago\" geçmişte belli bir an ve iş bitmiş: past simple. Present perfect \"ago\" ile kullanılmaz.",
-    "tr": ""
+    "tr": "Üzgünüm ama müdür on dakika önce ofisinden ayrıldı."
    },
    {
     "kok": "As soon as you ____ the results, please give me a call.",
@@ -125,7 +125,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Zaman cümleciğinde (when, as soon as, until, before, after) gelecek anlamında bile \"will\" gelmez.",
-    "tr": ""
+    "tr": "Sonuçları alır almaz lütfen beni ara."
    },
    {
     "kok": "My grandfather ____ to work by bicycle when he was young, but now he takes the bus.",
@@ -137,7 +137,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"used to + V1\" bırakılmış eski alışkanlık. \"be used to + Ving\" alışkın olmak.",
-    "tr": ""
+    "tr": "Büyükbabam gençken işe bisikletle giderdi ama şimdi otobüse biniyor."
    },
    {
     "kok": "It is the first time she ____ abroad on her own.",
@@ -149,7 +149,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"It is the first time...\" kalıbı present perfect ister. \"It was the first time...\" olsaydı past perfect olurdu.",
-    "tr": ""
+    "tr": "Bu, onun yurt dışına ilk kez tek başına çıkışı."
    }
   ]
  },
@@ -170,7 +170,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Boşluktan sonra tam cümle (özne + fiil) var ve zıtlık gerekiyor: although.",
-    "tr": ""
+    "tr": "Hava berbat olmasına rağmen gezinin tadını çıkardık."
    },
    {
     "kok": "____ her lack of experience, she got the job.",
@@ -182,7 +182,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Boşluktan sonra cümle değil isim var. Zıtlık + isim/Ving: despite / in spite of.",
-    "tr": ""
+    "tr": "Deneyimsizliğine rağmen işi aldı."
    },
    {
     "kok": "The flight was cancelled ____ heavy snow.",
@@ -194,7 +194,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"heavy snow\" isim grubu: because of. Cümle gelseydi because olurdu.",
-    "tr": ""
+    "tr": "Uçuş yoğun kar yağışı yüzünden iptal edildi."
    },
    {
     "kok": "You won't pass the exam ____ you study regularly.",
@@ -206,7 +206,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "unless = if not. \"Düzenli çalışmazsan geçemezsin.\"",
-    "tr": ""
+    "tr": "Düzenli çalışmazsan sınavı geçemezsin."
    },
    {
     "kok": "Take an umbrella ____ it rains later.",
@@ -218,7 +218,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "in case: olur da, önlem için.",
-    "tr": ""
+    "tr": "Daha sonra yağmur yağar diye yanına şemsiye al."
    },
    {
     "kok": "She spoke quietly ____ she wouldn't wake the baby.",
@@ -230,7 +230,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Amaç + özne + modal: so that. \"in order to\"dan sonra V1 gelir.",
-    "tr": ""
+    "tr": "Bebeği uyandırmamak için alçak sesle konuştu."
    },
    {
     "kok": "The city is expensive to live in. ____, it offers excellent job opportunities.",
@@ -242,7 +242,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "İki ayrı cümle arasında zıtlık: However + virgül.",
-    "tr": ""
+    "tr": "Şehirde yaşamak pahalı. Ancak şehir mükemmel iş fırsatları sunuyor."
    },
    {
     "kok": "My brother loves crowded places, ____ I prefer quiet ones.",
@@ -254,7 +254,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "whereas / while: iki kişiyi ya da şeyi karşılaştırır.",
-    "tr": ""
+    "tr": "Erkek kardeşim kalabalık yerleri çok sever, bense sakin yerleri tercih ederim."
    },
    {
     "kok": "He had ____ a bad headache that he couldn't concentrate.",
@@ -266,7 +266,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "such + (a/an) + sıfat + isim + that.",
-    "tr": ""
+    "tr": "Başı o kadar kötü ağrıyordu ki dikkatini toplayamadı."
    },
    {
     "kok": "The soup was ____ salty that nobody could eat it.",
@@ -278,7 +278,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "so + sıfat + that. İsim yoksa such kullanılmaz.",
-    "tr": ""
+    "tr": "Çorba o kadar tuzluydu ki kimse içemedi."
    },
    {
     "kok": "Prices have gone up; ____, many families have cut their spending.",
@@ -290,7 +290,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "İkinci cümle birincinin sonucu: as a result / therefore / consequently.",
-    "tr": ""
+    "tr": "Fiyatlar arttı; bunun sonucunda birçok aile harcamalarını kıstı."
    },
    {
     "kok": "You can borrow my car ____ you bring it back before six.",
@@ -302,7 +302,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "as long as / provided that: şartıyla.",
-    "tr": ""
+    "tr": "Altıdan önce geri getirmen şartıyla arabamı ödünç alabilirsin."
    }
   ]
  },
@@ -323,7 +323,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Olumsuz kesin tahmin \"mustn't\" değil \"can't\" ile yapılır.",
-    "tr": ""
+    "tr": "Işıklar kapalı ve kapıya kimse bakmıyor, yani evde olamazlar."
    },
    {
     "kok": "You ____ bring any food, but you can if you like.",
@@ -335,7 +335,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "don't have to = gerek yok. mustn't = yasak. En sık karıştırılan ikili budur.",
-    "tr": ""
+    "tr": "Yiyecek getirmek zorunda değilsin ama istersen getirebilirsin."
    },
    {
     "kok": "I failed the exam. I ____ harder.",
@@ -347,7 +347,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "should have + V3: yapmalıydım ama yapmadım (pişmanlık).",
-    "tr": ""
+    "tr": "Sınavda kaldım. Daha çok çalışmalıydım."
    },
    {
     "kok": "You needn't have waited for me.",
@@ -359,7 +359,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "needn't have + V3: gereksizdi ama yapıldı.",
-    "tr": ""
+    "tr": "Beni beklemene gerek yoktu (ama bekledin)."
    },
    {
     "kok": "Tom must have missed the bus.",
@@ -371,7 +371,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Burada must have + V3 zorunluluk değil, geçmişe dair güçlü tahmindir.",
-    "tr": ""
+    "tr": "Tom otobüsü kaçırmış olmalı."
    },
    {
     "kok": "You had better see a doctor.",
@@ -383,7 +383,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "had better = güçlü tavsiye. \"daha iyi\" anlamıyla ilgisi yoktur.",
-    "tr": ""
+    "tr": "Bir doktora görünsen iyi olur."
    },
    {
     "kok": "It is possible that she forgot about the meeting.",
@@ -395,7 +395,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "possible = may / might / could have + V3.",
-    "tr": ""
+    "tr": "Toplantıyı unutmuş olabilir."
    },
    {
     "kok": "The test was too difficult for me to finish.",
@@ -407,7 +407,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "too + sıfat + to V1 = so + sıfat + that + can't/couldn't.",
-    "tr": ""
+    "tr": "Sınav benim için bitiremeyeceğim kadar zordu."
    },
    {
     "kok": "I haven't seen Ali for two years.",
@@ -419,7 +419,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"haven't ... for\" = \"the last time ... ago\".",
-    "tr": ""
+    "tr": "Ali'yi iki yıldır görmedim."
    },
    {
     "kok": "She regrets not accepting the job offer.",
@@ -431,7 +431,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Geçmiş pişmanlık: wish + past perfect. \"not accepting\" olduğuna dikkat: işi kabul etmedi.",
-    "tr": ""
+    "tr": "İş teklifini kabul etmediğine pişman."
    },
    {
     "kok": "No other student in the class is as hardworking as Elif.",
@@ -443,7 +443,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "No other ... as ... as = en üstünlük (the most).",
-    "tr": ""
+    "tr": "Sınıfta başka hiçbir öğrenci Elif kadar çalışkan değil."
    },
    {
     "kok": "Students are not allowed to use their phones during the exam.",
@@ -455,7 +455,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "not allowed = yasak = mustn't.",
-    "tr": ""
+    "tr": "Öğrencilerin sınav sırasında telefon kullanmasına izin verilmez."
    }
   ]
  },
@@ -476,7 +476,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Type 2 (hayali şimdi): If + past, would + V1. \"If I were you\" kalıptır.",
-    "tr": ""
+    "tr": "Senin yerinde olsam teklifi kabul ederdim."
    },
    {
     "kok": "If she had left home earlier, she ____ the train.",
@@ -488,7 +488,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Type 3 (geçmişte olmadı): If + had V3, would have + V3.",
-    "tr": ""
+    "tr": "Evden daha erken çıkmış olsaydı treni kaçırmazdı."
    },
    {
     "kok": "If water ____ to 100 °C at sea level, it boils.",
@@ -500,7 +500,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Type 0 (genel doğru): iki taraf da present. Su ısıtılır, bu yüzden passive.",
-    "tr": ""
+    "tr": "Su deniz seviyesinde 100 °C'ye ısıtılırsa kaynar."
    },
    {
     "kok": "I wish I ____ more time to read, but I work every day.",
@@ -512,7 +512,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Şimdiki durum için dilek: wish + past simple.",
-    "tr": ""
+    "tr": "Keşke okumak için daha çok vaktim olsa ama her gün çalışıyorum."
    },
    {
     "kok": "The old bridge ____ by a French engineer in 1890.",
@@ -524,7 +524,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Köprü yapmaz, yapılır: passive. \"in 1890\" belli tarih: past simple passive.",
-    "tr": ""
+    "tr": "Eski köprü 1890'da bir Fransız mühendis tarafından inşa edildi."
    },
    {
     "kok": "The report ____ at the moment, so you can't read it yet.",
@@ -536,7 +536,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Şu anda yapılıyor: am/is/are being + V3.",
-    "tr": ""
+    "tr": "Rapor şu anda yazılıyor, bu yüzden henüz okuyamazsın."
    },
    {
     "kok": "The woman ____ car was stolen called the police.",
@@ -548,7 +548,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Boşluktan sonra ona ait bir isim (car) var: whose.",
-    "tr": ""
+    "tr": "Arabası çalınan kadın polisi aradı."
    },
    {
     "kok": "My hometown, ____ is famous for its castle, attracts many tourists.",
@@ -560,7 +560,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Virgüllü (ek bilgi) cümlede \"that\" kullanılmaz. Hemen fiil geldiği için \"where\" de olmaz.",
-    "tr": ""
+    "tr": "Kalesiyle ünlü olan memleketim çok sayıda turist çeker."
    },
    {
     "kok": "This is the café ____ we first met.",
@@ -572,7 +572,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Yer + tam cümle (we first met): where.",
-    "tr": ""
+    "tr": "Burası ilk tanıştığımız kafe."
    },
    {
     "kok": "She asked me where ____.",
@@ -584,7 +584,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Dolaylı soruda soru düzeni kalkar: özne + fiil.",
-    "tr": ""
+    "tr": "Bana nerede yaşadığımı sordu."
    },
    {
     "kok": "He told me that he ____ the email the day before.",
@@ -596,7 +596,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Dolaylı anlatımda zaman genellikle bir geri gider: sent → had sent. \"yesterday\" → \"the day before\".",
-    "tr": ""
+    "tr": "Bana e-postayı bir önceki gün gönderdiğini söyledi."
    },
    {
     "kok": "I can't repair the computer myself, so I'm going to ____.",
@@ -608,7 +608,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Başkasına yaptırmak: have + nesne + V3.",
-    "tr": ""
+    "tr": "Bilgisayarı kendim tamir edemiyorum, bu yüzden tamir ettireceğim."
    },
    {
     "kok": "People say that he is very rich.",
@@ -620,7 +620,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "People say that he is... = He is said to be... Zaman aynı kalır; \"was said to have been\" geçmişi anlatır.",
-    "tr": ""
+    "tr": "İnsanlar onun çok zengin olduğunu söylüyor."
    },
    {
     "kok": "____ in a small village, he wasn't used to the noise of the city.",
@@ -632,7 +632,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).",
-    "tr": ""
+    "tr": "Küçük bir köyde büyüdüğü için şehrin gürültüsüne alışık değildi."
    }
   ]
  },
@@ -643,7 +643,9 @@ const SETLER = [
    "Most adults need between seven and eight hours of sleep, (1) ____ many people get far less. Scientists have found that a lack of sleep has a negative (2) ____ on memory and concentration. When we sleep, the brain organises the information it has (3) ____ in during the day. (4) ____ we sleep too little, this process is interrupted and we forget things more easily. Sleep is also important (5) ____ our physical health. People who regularly sleep less than six hours are more (6) ____ to catch colds. One common reason for poor sleep is the use of phones in bed, because the light (7) ____ screens tells the brain that it is still daytime. Experts therefore advise people to (8) ____ off their devices an hour before bedtime. It is also a good idea to go to bed (9) ____ the same time every night. If you follow this advice, you will probably feel much (10) ____ in the morning."
   ],
   "dinle": [],
-  "ceviri": [],
+  "ceviri": [
+   "Çoğu yetişkinin yedi ile sekiz saat arası uykuya ihtiyacı vardır, ama birçok insan çok daha az uyur. Bilim insanları uyku eksikliğinin hafıza ve konsantrasyon üzerinde olumsuz etkisi olduğunu buldu. Uyurken beyin, gün boyunca aldığı bilgileri düzenler. Çok az uyursak bu süreç kesintiye uğrar ve bazı şeyleri daha kolay unuturuz. Uyku beden sağlığımız için de önemlidir. Düzenli olarak altı saatten az uyuyan insanların üşütme olasılığı daha yüksektir. Kötü uykunun yaygın bir nedeni yatakta telefon kullanmaktır, çünkü ekranlardan gelen ışık beyne hâlâ gündüz olduğunu söyler. Bu yüzden uzmanlar insanlara yatmadan bir saat önce cihazlarını kapatmalarını önerir. Her gece aynı saatte yatmak da iyi bir fikirdir. Bu tavsiyeye uyarsan sabahları muhtemelen kendini çok daha iyi hissedersin."
+  ],
   "sorular": [
    {
     "kok": "(1)",
@@ -655,7 +657,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"Gerekiyor ama çok daha az uyuyorlar\": zıtlık.",
-    "tr": ""
+    "tr": "but = ama"
    },
    {
     "kok": "(2)",
@@ -667,7 +669,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "have an effect on: üzerinde etkisi olmak. \"affect\" fiildir.",
-    "tr": ""
+    "tr": "have an effect on = üzerinde etkisi olmak"
    },
    {
     "kok": "(3)",
@@ -679,7 +681,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "take in information: bilgiyi almak, özümsemek.",
-    "tr": ""
+    "tr": "take in information = bilgi almak, özümsemek"
    },
    {
     "kok": "(4)",
@@ -691,7 +693,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Koşul: çok az uyursak süreç bozulur.",
-    "tr": ""
+    "tr": "if = eğer"
    },
    {
     "kok": "(5)",
@@ -703,7 +705,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "important for: için önemli.",
-    "tr": ""
+    "tr": "important for = için önemli"
    },
    {
     "kok": "(6)",
@@ -715,7 +717,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "be likely to + V1: olasılığı yüksek olmak. \"possible\" kişi öznesiyle bu kalıpta kullanılmaz.",
-    "tr": ""
+    "tr": "be likely to + V1 = -mesi olası olmak"
    },
    {
     "kok": "(7)",
@@ -727,7 +729,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "the light from screens: ekranlardan gelen ışık.",
-    "tr": ""
+    "tr": "the light from screens = ekranlardan gelen ışık"
    },
    {
     "kok": "(8)",
@@ -739,7 +741,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "switch off: kapatmak. take off çıkarmak/havalanmak, put off ertelemek.",
-    "tr": ""
+    "tr": "switch off = kapatmak"
    },
    {
     "kok": "(9)",
@@ -751,7 +753,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "at the same time: aynı saatte.",
-    "tr": ""
+    "tr": "at the same time = aynı saatte"
    },
    {
     "kok": "(10)",
@@ -763,7 +765,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "much + karşılaştırma: much better.",
-    "tr": ""
+    "tr": "much better = çok daha iyi"
    }
   ]
  },
@@ -774,7 +776,9 @@ const SETLER = [
    "In recent years, urban gardens (1) ____ popular in many large cities. People who live in flats (2) ____ have a garden of their own, so they share a piece of land with their neighbours. Each member is responsible (3) ____ a small area (4) ____ they can grow vegetables, herbs or flowers. These gardens do more than (5) ____ fresh food. They also bring together people who would never have met (6) ____. In addition, children who (7) ____ up in the city learn where their food comes from. Of course, there are some problems. Land in city centres is expensive, and some gardens (8) ____ to close because the owners wanted to build offices. (9) ____ these difficulties, the number of urban gardens continues to grow, and many city councils now (10) ____ them with money and equipment."
   ],
   "dinle": [],
-  "ceviri": [],
+  "ceviri": [
+   "Son yıllarda şehir bahçeleri birçok büyük şehirde popüler oldu. Apartman dairesinde yaşayanların kendi bahçesi nadiren olur, bu yüzden komşularıyla bir arazi parçasını paylaşırlar. Her üye, sebze, ot ya da çiçek yetiştirebileceği küçük bir alandan sorumludur. Bu bahçeler taze yiyecek sağlamaktan fazlasını yapar. Başka türlü asla tanışmayacak insanları da bir araya getirir. Ayrıca şehirde büyüyen çocuklar yiyeceklerinin nereden geldiğini öğrenir. Elbette bazı sorunlar da var. Şehir merkezlerinde arazi pahalıdır ve sahipleri ofis yapmak istediği için bazı bahçeler kapanmak zorunda kaldı. Bu zorluklara rağmen şehir bahçelerinin sayısı artmaya devam ediyor ve birçok belediye artık onları para ve malzemeyle destekliyor."
+  ],
   "sorular": [
    {
     "kok": "(1)",
@@ -786,7 +790,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"In recent years\" → present perfect.",
-    "tr": ""
+    "tr": "have become popular = popüler oldu"
    },
    {
     "kok": "(2)",
@@ -798,7 +802,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Bahçeleri olmadığı için ortak alan kullanıyorlar: rarely (nadiren).",
-    "tr": ""
+    "tr": "rarely = nadiren"
    },
    {
     "kok": "(3)",
@@ -810,7 +814,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "responsible for: -den sorumlu.",
-    "tr": ""
+    "tr": "responsible for = -den sorumlu"
    },
    {
     "kok": "(4)",
@@ -822,7 +826,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Yer + tam cümle: where.",
-    "tr": ""
+    "tr": "where = (yer için) orada, -dığı yer"
    },
    {
     "kok": "(5)",
@@ -834,7 +838,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "do more than + V1: yapmaktan fazlasını yapmak.",
-    "tr": ""
+    "tr": "do more than provide = sağlamaktan fazlasını yapmak"
    },
    {
     "kok": "(6)",
@@ -846,7 +850,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "otherwise: başka türlü, yoksa.",
-    "tr": ""
+    "tr": "otherwise = başka türlü, yoksa"
    },
    {
     "kok": "(7)",
@@ -858,7 +862,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "grow up: büyümek. bring up: büyütmek (nesne ister).",
-    "tr": ""
+    "tr": "grow up = büyümek"
    },
    {
     "kok": "(8)",
@@ -870,7 +874,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Boşluktan sonra \"to\" var: have had to. must, should, can'den sonra \"to\" gelmez.",
-    "tr": ""
+    "tr": "have had to close = kapanmak zorunda kaldı"
    },
    {
     "kok": "(9)",
@@ -882,7 +886,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"these difficulties\" isim grubu + zıtlık: despite.",
-    "tr": ""
+    "tr": "despite these difficulties = bu zorluklara rağmen"
    },
    {
     "kok": "(10)",
@@ -894,7 +898,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "support sb with: ile desteklemek.",
-    "tr": ""
+    "tr": "support = desteklemek"
    }
   ]
  },
@@ -915,7 +919,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "turn down: reddetmek.",
-    "tr": ""
+    "tr": "Müdür teklifimizi çok düşük olduğu için reddetti."
    },
    {
     "kok": "I'm looking forward to ____ you next week.",
@@ -927,7 +931,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "look forward to + Ving. Buradaki \"to\" edattır.",
-    "tr": ""
+    "tr": "Gelecek hafta seni görmeyi dört gözle bekliyorum."
    },
    {
     "kok": "Smoking was banned in restaurants in order to ____ public health.",
@@ -939,7 +943,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "protect: korumak. prevent: önlemek (kötü bir şeyi).",
-    "tr": ""
+    "tr": "Halk sağlığını korumak için restoranlarda sigara yasaklandı."
    },
    {
     "kok": "She is very good ____ solving problems.",
@@ -951,7 +955,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "good at + Ving: -de iyi.",
-    "tr": ""
+    "tr": "Sorun çözmede çok iyidir."
    },
    {
     "kok": "We have run out ____ milk, so I'm going to the shop.",
@@ -963,7 +967,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "run out of: bitmek, tükenmek.",
-    "tr": ""
+    "tr": "Sütümüz bitti, bu yüzden markete gidiyorum."
    },
    {
     "kok": "The government has ____ new measures to reduce traffic.",
@@ -975,7 +979,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "take measures: önlem almak.",
-    "tr": ""
+    "tr": "Hükümet trafiği azaltmak için yeni önlemler aldı."
    },
    {
     "kok": "He apologised ____ being late.",
@@ -987,7 +991,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "apologise for + Ving (neden), apologise to + kişi.",
-    "tr": ""
+    "tr": "Geç kaldığı için özür diledi."
    },
    {
     "kok": "The teacher asked us to hand ____ our essays by Friday.",
@@ -999,7 +1003,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "hand in: teslim etmek.",
-    "tr": ""
+    "tr": "Öğretmen ödevlerimizi cumaya kadar teslim etmemizi istedi."
    },
    {
     "kok": "Our town depends ____ tourism.",
@@ -1011,7 +1015,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "depend on: -e bağlı olmak.",
-    "tr": ""
+    "tr": "Kasabamız turizme bağlı."
    },
    {
     "kok": "You should pay ____ to the road signs.",
@@ -1023,7 +1027,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "pay attention to: dikkat etmek. (take care, take notice)",
-    "tr": ""
+    "tr": "Trafik levhalarına dikkat etmelisin."
    }
   ]
  },
@@ -1044,7 +1048,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Zaman cümleciğinde \"will\" gelmez: as soon as I arrive.",
-    "tr": ""
+    "tr": "Güvende olduğumu haber vermek için seni ... arayacağım. → otele varır varmaz"
    },
    {
     "kok": "The film was so boring ____.",
@@ -1056,7 +1060,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "so + sıfat + that + sonuç.",
-    "tr": ""
+    "tr": "Film o kadar sıkıcıydı ki ... → seyircilerin yarısı çıktı."
    },
    {
     "kok": "____, he managed to finish the marathon.",
@@ -1068,7 +1072,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Zıtlık + isim grubu: despite.",
-    "tr": ""
+    "tr": "... maratonu bitirmeyi başardı. → Dizindeki ağrıya rağmen"
    },
    {
     "kok": "Not only does she speak three languages, ____.",
@@ -1080,7 +1084,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Not only ..., but (özne) also ...",
-    "tr": ""
+    "tr": "Yalnızca üç dil konuşmakla kalmıyor, ... → aynı zamanda roman da yazıyor."
    },
    {
     "kok": "By the time the police arrived, ____.",
@@ -1092,7 +1096,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Hırsızlar polis gelmeden önce kaçmış. Önce olan iş past perfect olur.",
-    "tr": ""
+    "tr": "Polis gelene kadar ... → hırsızlar pencereden kaçmıştı."
    },
    {
     "kok": "The more you practise, ____.",
@@ -1104,7 +1108,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "The more ..., the more ...: ne kadar ... o kadar ...",
-    "tr": ""
+    "tr": "Ne kadar çok pratik yaparsan ... → o kadar özgüvenli olursun."
    },
    {
     "kok": "If I had known about the traffic, ____.",
@@ -1116,7 +1120,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "If + had V3 → would have + V3.",
-    "tr": ""
+    "tr": "Trafiği bilseydim ... → metroya binerdim."
    },
    {
     "kok": "She moved to a smaller flat ____.",
@@ -1128,7 +1132,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "in order to + V1. so that'ten sonra özne gerekir.",
-    "tr": ""
+    "tr": "... daha küçük bir daireye taşındı. → Para biriktirmek için"
    },
    {
     "kok": "Hardly anyone came to the concert ____.",
@@ -1140,7 +1144,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"Neredeyse kimse gelmedi, çünkü iyi duyurulmamıştı.\" Anlam ve dilbilgisi birlikte uyan tek şık.",
-    "tr": ""
+    "tr": "Konsere neredeyse hiç kimse gelmedi ... → çünkü iyi duyurulmamıştı."
    },
    {
     "kok": "My parents have lived in the same house ____.",
@@ -1152,7 +1156,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "since + başlangıç noktası, for + süre.",
-    "tr": ""
+    "tr": "Annemle babam ... aynı evde yaşıyor. → evlendiklerinden beri"
    }
   ]
  },
@@ -1173,7 +1177,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"That's a good idea\" bir öneriye cevaptır.",
-    "tr": ""
+    "tr": "A: Yarın iş görüşmem var ve çok gerginim. B: ... A: İyi fikir. Şimdi bana birkaç soru sorar mısın? → B: Neden birlikte prova yapmıyoruz?"
    },
    {
     "kok": "A: How long will it take to repair my laptop?\nB: ____\nA: That's too long. I need it for a presentation on Friday.",
@@ -1185,7 +1189,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"too long\" süre söylendiğini gösterir.",
-    "tr": ""
+    "tr": "A: Dizüstü bilgisayarımın tamiri ne kadar sürer? B: ... A: Bu çok uzun. Cuma günkü sunum için lazım. → B: Korkarım en az on gün."
    },
    {
     "kok": "A: Excuse me, is this seat taken?\nB: ____\nA: Thanks. It's a relief to sit down on such a crowded train.",
@@ -1197,7 +1201,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"taken\" = dolu. A oturabildiğine göre yer boş.",
-    "tr": ""
+    "tr": "A: Affedersiniz, burası dolu mu? B: ... A: Teşekkürler. Bu kadar kalabalık bir trende oturmak rahatlatıcı. → B: Hayır, buyurun oturun."
    },
    {
     "kok": "A: You look tired. Didn't you sleep well?\nB: ____\nA: Maybe you should ask them to turn the music down.",
@@ -1209,7 +1213,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"them\" ve \"music\" ipucu: komşular ve parti.",
-    "tr": ""
+    "tr": "A: Yorgun görünüyorsun. İyi uyumadın mı? B: ... A: Belki müziğin sesini kısmalarını istemelisin. → B: Pek sayılmaz. Komşularım üçe kadar parti verdi."
    },
    {
     "kok": "A: Have you decided what to study at university?\nB: ____\nA: Really? But you've always hated science!",
@@ -1221,7 +1225,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"hated science\" cevabın fen dalı olduğunu gösterir.",
-    "tr": ""
+    "tr": "A: Üniversitede ne okuyacağına karar verdin mi? B: ... A: Gerçekten mi? Ama sen fenden hep nefret ettin! → B: Evet, biyolojiyi seçtim."
    },
    {
     "kok": "A: I'm thinking of buying a second-hand car.\nB: ____\nA: You're right. I'll ask my uncle; he is a mechanic.",
@@ -1233,7 +1237,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"You're right\" + \"mechanic\": bir tavsiyeye cevap.",
-    "tr": ""
+    "tr": "A: İkinci el araba almayı düşünüyorum. B: ... A: Haklısın. Amcama sorarım; o tamirci. → B: Önce birinin motoru kontrol etmesini sağla."
    },
    {
     "kok": "A: Did you enjoy the museum?\nB: ____\nA: What a pity! You should have checked the opening hours online.",
@@ -1245,7 +1249,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"opening hours\" kapalı olduğunu gösterir.",
-    "tr": ""
+    "tr": "A: Müzeyi beğendin mi? B: ... A: Ne yazık! Açılış saatlerine internetten bakmalıydın. → B: Kapalı olduğu için içeri bile giremedik."
    },
    {
     "kok": "A: Shall we eat out tonight?\nB: ____\nA: Fine. Then I'll cook and you can do the washing-up.",
@@ -1257,7 +1261,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Evde yemek yapılacağına göre dışarı çıkma teklifi reddedildi.",
-    "tr": ""
+    "tr": "A: Bu akşam dışarıda yiyelim mi? B: ... A: Tamam. O zaman ben yemek yaparım, sen de bulaşıkları yıkarsın. → B: Evde kalmayı tercih ederim; para biriktirmeye çalışıyorum."
    }
   ]
  },
@@ -1272,7 +1276,13 @@ const SETLER = [
    "(5) Critics point out that such events are too small to solve the problem of electronic waste. That is probably true. Real change will require companies to design products that last longer and can be opened with an ordinary screwdriver. Nevertheless, as more people discover that repair is possible, they may begin to demand exactly that."
   ],
   "dinle": [],
-  "ceviri": [],
+  "ceviri": [
+   "(1) Bir ekmek kızartma makinesi bozulunca çoğu insan onu atıp yenisini alır. Tamir ettirmek çoğu zaman yenisini almaktan pahalıdır ve birçok dükkân artık hiç tamir yapmıyor. Ancak 2009'da Martine Postma adlı Hollandalı bir gazeteci bu konuda bir şey yapmaya karar verdi. Amsterdam'da, gönüllülerin ziyaretçilere bozuk eşyalarını ücretsiz tamir etmede yardım ettiği bir etkinlik düzenledi. Adını \"tamir kafesi\" koydu. Bugün dünyada binlerce benzer etkinlik var.",
+   "(2) Fikir basit. İnsanlar ayda bir iki kez bozuk lambaları, yırtık giysileri, eski bisikletleri ya da ses vermeyen radyoları bir mahalle merkezine getirir. Eli alet tutan gönüllüler onlarla birlikte oturur ve sorunu birlikte çözmeye çalışır. Ziyaretçiler müşteri değildir; izlemeleri, soru sormaları ve mümkünse işin bir kısmını kendilerinin yapması beklenir. Beklerken kahve içip başkalarıyla sohbet edebilirler.",
+   "(3) Her şey kurtarılamaz. Bazı modern ürünler yapıştırılmıştır, bu yüzden kırılmadan açılamaz. Yedek parça bulmak zor ya da şaşırtıcı derecede pahalı olabilir. Hatırı sayılır miktarda eşya kafeden geldiği gibi ayrılır. Yine de çok az ziyaretçi eve hayal kırıklığıyla döner, çünkü en azından eşyanın neden bozulduğunu öğrenmişlerdir.",
+   "(4) Destekçiler, en büyük faydanın insanların biriktirdiği para olmadığını savunur. Tamir edilen bir lamba çöplüğe giden atığı biraz azaltır, ama bu deneyim sahibinin düşünme biçimini değiştirebilir. Bir eşyayı tamir etmiş biri, bir sonraki bozuk eşyaya farklı bakma eğilimindedir. Kafeler kuşakları da birleştirir: becerileri bir zamanlar sıradan görülen emekli mühendisler ve terziler, birden gençlerin onlardan öğrenmeye istekli olduğunu görür.",
+   "(5) Eleştirenler, bu tür etkinliklerin elektronik atık sorununu çözemeyecek kadar küçük olduğuna dikkat çeker. Bu muhtemelen doğru. Gerçek değişim, şirketlerin daha uzun ömürlü ve sıradan bir tornavidayla açılabilen ürünler tasarlamasını gerektirecek. Yine de daha çok insan tamirin mümkün olduğunu keşfettikçe tam da bunu talep etmeye başlayabilir."
+  ],
   "sorular": [
    {
     "kok": "What is the main purpose of the text?",
@@ -1284,7 +1294,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Metin hem yararlarını (2. ve 4. paragraf) hem sınırlarını (3. ve 5.) anlatıyor. Diğer şıklar ya çok dar ya da metinde yok.",
-    "tr": ""
+    "tr": "Metnin ana amacı nedir? → Bir tamir hareketini, neyi başarıp neyi başaramayacağını anlatmak"
    },
    {
     "kok": "According to paragraph 1, why do people usually replace broken things?",
@@ -1296,7 +1306,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"Repairing it often costs more than replacing it.\"",
-    "tr": ""
+    "tr": "1. paragrafa göre insanlar bozuk eşyaları neden genellikle yeniler? → Çoğu zaman tamirden ucuzdur."
    },
    {
     "kok": "What is expected of the visitors?",
@@ -1308,7 +1318,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"expected to watch, ask questions and, if possible, do part of the work themselves.\"",
-    "tr": ""
+    "tr": "Ziyaretçilerden ne beklenir? → Ellerinden geldiğince tamire katılmaları"
    },
    {
     "kok": "The word \"them\" in the phrase \"sit down with them\" (paragraph 2) refers to ____.",
@@ -1320,7 +1330,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Gönüllüler kiminle oturuyor? Eşya getiren kişilerle.",
-    "tr": ""
+    "tr": "\"sit down with them\" ifadesindeki \"them\" (2. paragraf) kimi gösterir? → Bozuk eşya getiren insanları"
    },
    {
     "kok": "Why are few visitors disappointed when an object cannot be repaired?",
@@ -1332,7 +1342,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"they have at least learned why the object failed.\"",
-    "tr": ""
+    "tr": "Bir eşya tamir edilemediğinde neden az ziyaretçi hayal kırıklığına uğrar? → Eşyanın nesi olduğunu anlarlar."
    },
    {
     "kok": "It can be inferred from paragraph 4 that retired engineers and tailors ____.",
@@ -1344,7 +1354,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Eskiden değeri bilinmeyen beceriler (taken for granted) şimdi gençlerin öğrenmek istediği şey.",
-    "tr": ""
+    "tr": "4. paragraftan emekli mühendisler ve terziler hakkında ne çıkarılabilir? → Bilgilerine artık değer verildiğini hissederler."
    },
    {
     "kok": "The word \"that\" at the end of the text refers to ____.",
@@ -1356,7 +1366,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Bir önceki cümle: \"products that last longer and can be opened with an ordinary screwdriver.\"",
-    "tr": ""
+    "tr": "Metnin sonundaki \"that\" neyi gösterir? → Daha uzun ömürlü ve kolay açılabilen ürünleri"
    }
   ]
  },
@@ -1367,7 +1377,9 @@ const SETLER = [
    "Honey bees are among the most useful insects in the world, (1) ____ not because of the honey they make. When a bee (2) ____ a flower to collect food, it carries pollen from one plant to (3) ____. Without this service, many fruits and vegetables (4) ____ disappear from our tables. In the last few decades, farmers in many countries (5) ____ that they are losing more and more of their bees. There is no single reason (6) ____ this. Chemicals used in farming, the loss of wild flowers and a small parasite all play a (7) ____. Some farmers now have to (8) ____ bees from companies which transport them from field to field in lorries. Ordinary people can help, too. Even a few pots of flowers on a balcony can (9) ____ a difference, especially if the flowers bloom (10) ____ different times of the year."
   ],
   "dinle": [],
-  "ceviri": [],
+  "ceviri": [
+   "Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeği ziyaret ettiğinde bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkede çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit, hepsi rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa."
+  ],
   "sorular": [
    {
     "kok": "(1)",
@@ -1379,7 +1391,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"Yararlılar ama nedeni bal değil\": zıtlık.",
-    "tr": ""
+    "tr": "but not because of ... = ama ... yüzünden değil"
    },
    {
     "kok": "(2)",
@@ -1391,7 +1403,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Genel doğru ve \"when\" ile başlayan zaman cümleciği: present simple.",
-    "tr": ""
+    "tr": "visit a flower = bir çiçeğe konmak"
    },
    {
     "kok": "(3)",
@@ -1403,7 +1415,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "from one plant to another: birinden ötekine. \"other\" tek başına kullanılmaz.",
-    "tr": ""
+    "tr": "from one plant to another = bir bitkiden diğerine"
    },
    {
     "kok": "(4)",
@@ -1415,7 +1427,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Without ... = if we didn't have ...: would + V1.",
-    "tr": ""
+    "tr": "would disappear = kaybolurdu"
    },
    {
     "kok": "(5)",
@@ -1427,7 +1439,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"In the last few decades\" → present perfect.",
-    "tr": ""
+    "tr": "have noticed = fark ettiler"
    },
    {
     "kok": "(6)",
@@ -1439,7 +1451,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "reason for: -in nedeni.",
-    "tr": ""
+    "tr": "a reason for = bir şeyin nedeni"
    },
    {
     "kok": "(7)",
@@ -1451,7 +1463,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "play a part / role in: rol oynamak.",
-    "tr": ""
+    "tr": "play a part = rol oynamak"
    },
    {
     "kok": "(8)",
@@ -1463,7 +1475,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "rent from: kiralamak. lend = ödünç vermek (to).",
-    "tr": ""
+    "tr": "rent = kiralamak"
    },
    {
     "kok": "(9)",
@@ -1475,7 +1487,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "make a difference: fark yaratmak.",
-    "tr": ""
+    "tr": "make a difference = fark yaratmak"
    },
    {
     "kok": "(10)",
@@ -1487,7 +1499,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "at different times: farklı zamanlarda.",
-    "tr": ""
+    "tr": "at different times = farklı zamanlarda"
    }
   ]
  },
@@ -1508,7 +1520,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"Ona yetişmek istiyorsak şimdi çıksak iyi olur.\"",
-    "tr": ""
+    "tr": "Bu gece tek otobüs kaldı ve beş dakika sonra kalkıyor. Şimdi gitsek iyi olur ... → ona yetişmek istiyorsak."
    },
    {
     "kok": "No one told me ____.",
@@ -1520,7 +1532,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "tell sb that + düz cümle düzeni, geçmişin geçmişi: had been cancelled.",
-    "tr": ""
+    "tr": "Kimse bana ... söylemedi. → toplantının iptal edildiğini"
    },
    {
     "kok": "Although he had studied medicine for six years, ____.",
@@ -1532,7 +1544,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Although cümleciğinden sonraki ana cümle \"but\" ile başlamaz.",
-    "tr": ""
+    "tr": "Altı yıl tıp okumuş olmasına rağmen ... → müzisyen olmaya karar verdi."
    },
    {
     "kok": "I'd rather you didn't smoke in here.",
@@ -1544,7 +1556,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "would rather + kişi + past simple: başkasının ne yapmasını tercih ettiğini anlatır.",
-    "tr": ""
+    "tr": "Burada sigara içmemeni tercih ederim. → Burada sigara içmeni istemiyorum."
    },
    {
     "kok": "The concert had to be put off because the singer was ill.",
@@ -1556,7 +1568,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "put off = postpone (ertelemek); as = because.",
-    "tr": ""
+    "tr": "Şarkıcı hasta olduğu için konser ertelenmek zorunda kaldı. → Şarkıcı hasta olduğundan konser ertelendi."
    },
    {
     "kok": "Unless it stops raining, we can't go hiking.",
@@ -1568,7 +1580,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "unless = if not. \"Yağmur durmazsa gidemeyiz\" = \"ancak durursa gidebiliriz\".",
-    "tr": ""
+    "tr": "Yağmur durmazsa yürüyüşe gidemeyiz. → Yalnızca yağmur durursa yürüyüşe gidebiliriz."
    },
    {
     "kok": "A: Excuse me, this jacket I bought here yesterday has a hole in the sleeve.\nB: ____\nA: No, I'd prefer to get my money back, please.",
@@ -1580,7 +1592,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"No, I'd prefer...\" bir teklifin reddidir.",
-    "tr": ""
+    "tr": "A: Affedersiniz, dün buradan aldığım bu ceketin kolunda delik var. B: ... A: Hayır, paramı geri almayı tercih ederim, lütfen. → B: Çok özür dilerim. Yerine yenisini ister misiniz?"
    },
    {
     "kok": "A: I haven't seen you at the gym lately.\nB: ____\nA: I hope it gets better soon. When can you start again?",
@@ -1592,7 +1604,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"I hope it gets better soon\" bir sağlık sorununa cevaptır.",
-    "tr": ""
+    "tr": "A: Son zamanlarda seni spor salonunda görmedim. B: ... A: Umarım yakında düzelir. Ne zaman yeniden başlayabilirsin? → B: Birkaç hafta önce sırtımı incittim."
    },
    {
     "kok": "A: Would you mind working this Saturday?\nB: ____\nA: Don't worry, I'll ask somebody else then.",
@@ -1604,7 +1616,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Başkasına soracağına göre B kabul etmedi. \"Would you mind\"a \"Not at all\", \"hiç sakıncası yok\" demektir, yani kabuldür.",
-    "tr": ""
+    "tr": "A: Bu cumartesi çalışır mısın? B: ... A: Merak etme, o zaman başkasına sorarım. → B: Korkarım o gün kızımın doğum günü."
    },
    {
     "kok": "A: What did you think of the service at the new restaurant?\nB: ____\nA: So did I, but the food was worth it.",
@@ -1616,7 +1628,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"So did I\" olumlu, past simple bir cümleye katılmaktır; \"but\" yorumun olumsuz olduğunu gösterir.",
-    "tr": ""
+    "tr": "A: Yeni restorandaki servisi nasıl buldun? B: ... A: Ben de öyle düşündüm ama yemek buna değerdi. → B: Bence çok fazla bekledik."
    }
   ]
  },
@@ -1631,7 +1643,13 @@ const SETLER = [
    "(5) Perhaps the most unexpected finding concerns the way we talk to ourselves. In one study, students who forgave themselves for putting off their preparation for a first exam procrastinated less before the next one. Those who were hard on themselves did not improve as much. Being kind to ourselves, it seems, is not an excuse for doing nothing; it may be what allows us to start again."
   ],
   "dinle": [],
-  "ceviri": [],
+  "ceviri": [
+   "(1) Hemen herkes hoş olmayan işleri zaman zaman erteler. Rapor yazmamız gerekirken mutfağı temizleriz ya da sınavdan önceki gece \"yalnız bir video daha\" izleriz. Bu alışkanlığa erteleme denir ve uzun süre yalnızca tembellik ya da kötü zaman yönetimi olarak görüldü. Bugün birçok psikolog buna farklı bakıyor.",
+   "(2) Bu araştırmacılara göre erteleme zamandan çok duygularla ilgilidir. Zor bir iş bizi sıkar, kaygılandırır ya da kendimizden emin olmamamıza yol açar. İşten kaçınarak, en azından bir süreliğine, bu duygudan kaçınırız. Rahatlama gerçektir ama uzun sürmez. İş hâlâ oradadır, yapmak için artık daha az zaman vardır ve üstelik suçluluk duyarız. Sonuç olarak başlamak eskisinden de zor hâle gelir.",
+   "(3) Bu, ajanda almak ya da sıkı bir program yapmak gibi alışılmış tavsiyelerin neden çoğu zaman işe yaramadığını açıklar. Program bize ne zaman çalışacağımızı söyler ama en başta kaçmamıza neden olan rahatsızlık için hiçbir şey yapmaz.",
+   "(4) Peki ne işe yarar? Yararlı bir yöntem, ilk adımı gülünç derecede küçültmektir: \"makaleyi yaz\" değil, \"belgeyi aç ve bir cümle yaz\". Böyle bir adım korkutucu olamayacak kadar küçüktür ve bir kez başlayınca devam etmek şaşırtıcı derecede kolaydır. Bir diğeri, ayartıcı şeyleri ortaya çıkmadan kaldırmaktır, örneğin telefonu başka bir odada bırakmak.",
+   "(5) Belki de en beklenmedik bulgu, kendimizle nasıl konuştuğumuzla ilgilidir. Bir araştırmada, ilk sınava hazırlanmayı erteledikleri için kendini affeden öğrenciler bir sonrakinden önce daha az erteledi. Kendine sert davrananlar o kadar gelişmedi. Görünüşe göre kendimize nazik olmak hiçbir şey yapmamanın bahanesi değil; yeniden başlamamızı sağlayan şey olabilir."
+  ],
   "sorular": [
    {
     "kok": "What is the main idea of the text?",
@@ -1643,7 +1661,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "2. paragraf nedeni (duygular), 4. ve 5. paragraflar çözümü veriyor.",
-    "tr": ""
+    "tr": "Metnin ana fikri nedir? → Erteleme daha çok kötü duygulardan kaçmakla ilgilidir ve azaltılabilir."
    },
    {
     "kok": "In the past, procrastination was generally thought to be ____.",
@@ -1655,7 +1673,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"seen simply as laziness or poor time management.\"",
-    "tr": ""
+    "tr": "Geçmişte erteleme genellikle ne sanılırdı? → Tembellik ya da kötü planlama belirtisi"
    },
    {
     "kok": "According to paragraph 2, when people avoid a difficult task, they ____.",
@@ -1667,7 +1685,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"The relief is real, but it does not last.\"",
-    "tr": ""
+    "tr": "2. paragrafa göre insanlar zor bir işten kaçınınca ne olur? → Yalnızca kısa süre daha iyi hissederler."
    },
    {
     "kok": "Why does the writer mention a timetable in paragraph 3?",
@@ -1679,7 +1697,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"it does nothing about the discomfort...\"",
-    "tr": ""
+    "tr": "Yazar 3. paragrafta neden programdan söz ediyor? → Sorunun asıl nedenini çözmediğini göstermek için"
    },
    {
     "kok": "The word \"Another\" in paragraph 4 refers to another ____.",
@@ -1691,7 +1709,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"One useful method is... Another (method) is...\"",
-    "tr": ""
+    "tr": "4. paragraftaki \"Another\" neyi gösterir? → Başka bir yöntemi"
    },
    {
     "kok": "The word \"temptations\" in paragraph 4 is closest in meaning to ____.",
@@ -1703,7 +1721,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Örnek ipucu veriyor: telefonu başka odaya bırakmak.",
-    "tr": ""
+    "tr": "4. paragraftaki \"temptations\" kelimesine anlamca en yakın olan hangisidir? → Bizi işimizden uzaklaştıran çekici şeyler"
    },
    {
     "kok": "The study mentioned in paragraph 5 suggests that ____.",
@@ -1715,7 +1733,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"students who forgave themselves... procrastinated less before the next one.\"",
-    "tr": ""
+    "tr": "5. paragrafta sözü edilen araştırma neyi düşündürür? → Kendini affetmek ileride daha az ertelemene yardım edebilir."
    }
   ]
  },
@@ -1730,7 +1748,13 @@ const SETLER = [
    "(5) Scientists are more careful. They agree that wolves matter, but they point out that other things changed in the same period: bears became more common, the weather was drier and people hunted elk outside the park. Moreover, some damaged areas have still not recovered. Nature, they say, is not a machine in which one missing part can be put back and everything works as before."
   ],
   "dinle": [],
-  "ceviri": [],
+  "ceviri": [
+   "(1) Yirminci yüzyılın başında kurtlar Amerika Birleşik Devletleri'nde tehlike olarak görülüyordu. Çiftlik hayvanlarını öldürüyorlardı, bu yüzden hükümet onları ortadan kaldırmaları için avcılara para ödedi. 1920'lerin sonunda, ülkenin en eski milli parkı Yellowstone'da hiç kurt sürüsü kalmamıştı. O dönemde bunun bir kayıp olduğunu düşünen pek yoktu.",
+   "(2) Sonuçlar yavaş yavaş ortaya çıktı. Kurtların eskiden avladığı büyük geyik türü elklerin sayısı arttı ve nehir boylarındaki genç ağaçları yediler. Daha az ağaç, kuşların yuva yapacağı daha az yer demekti; baraj yapmak için ağaca ihtiyaç duyan kunduzlar parkın bazı bölgelerinden neredeyse yok oldu. Park görevlileri geyikleri kendileri kontrol etmeye çalıştı ama sonuçlar hiçbir zaman tatmin edici olmadı.",
+   "(3) 1995'te, yıllar süren tartışmaların ardından, Kanada'dan Yellowstone'a kurt getirildi. Yerel çiftçiler sığırları için endişeliydi ve bazıları projeyi durdurmak için mahkemeye gitti. Sonunda başarılı olamadılar, ama bir kuruluş kurtların öldürdüğü hayvanların parasını ödemeyi kabul etti.",
+   "(4) O zamandan beri geyik sayısı düştü ve birçok yerde genç ağaçlar yeniden uzadı. Kuşlar ve kunduzlar bazı vadilere döndü. Gazeteler ve videolar bunu çoğu zaman kurdun parkı kurtardığı basit bir hikâye olarak sunar.",
+   "(5) Bilim insanları daha temkinli. Kurtların önemli olduğunu kabul ediyorlar ama aynı dönemde başka şeylerin de değiştiğine dikkat çekiyorlar: ayılar çoğaldı, hava daha kuraktı ve insanlar parkın dışında geyik avladı. Üstelik zarar gören bazı alanlar hâlâ toparlanamadı. Onlara göre doğa, eksik bir parça yerine takılınca her şeyin eskisi gibi çalıştığı bir makine değildir."
+  ],
   "sorular": [
    {
     "kok": "Wolf packs disappeared from Yellowstone because ____.",
@@ -1742,7 +1766,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"the government paid hunters to remove them.\"",
-    "tr": ""
+    "tr": "Kurt sürüleri Yellowstone'dan neden kayboldu? → Avcılara onları ortadan kaldırmaları için para ödendi."
    },
    {
     "kok": "Which of the following is NOT mentioned as a result of the growing number of elk?",
@@ -1754,7 +1778,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "NOT sorusunda üç şıkkı metinde bul, kalan cevaptır.",
-    "tr": ""
+    "tr": "Hangisi geyik sayısının artmasının sonucu olarak SÖYLENMEMİŞTİR? → Çiftçiler topraklarını kaybetti."
    },
    {
     "kok": "The word \"vanished\" in paragraph 2 is closest in meaning to ____.",
@@ -1766,7 +1790,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "vanish = disappear: yok olmak. \"almost vanished\" = neredeyse yok oldu.",
-    "tr": ""
+    "tr": "2. paragraftaki \"vanished\" kelimesine anlamca en yakın olan hangisidir? → yok oldu"
    },
    {
     "kok": "The word \"they\" in \"In the end, they were unsuccessful\" (paragraph 3) refers to ____.",
@@ -1778,7 +1802,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Bir önceki cümlenin öznesi: \"some of them went to court\".",
-    "tr": ""
+    "tr": "\"In the end, they were unsuccessful\" (3. paragraf) cümlesindeki \"they\" kimi gösterir? → Mahkemeye giden çiftçileri"
    },
    {
     "kok": "What do we learn about the project in 1995?",
@@ -1790,7 +1814,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Çiftçiler durdurmaya çalıştı ama başaramadı.",
-    "tr": ""
+    "tr": "1995'teki proje hakkında ne öğreniyoruz? → Bazı insanlar karşı olsa da gerçekleşti."
    },
    {
     "kok": "What do scientists think of the popular story about the wolf?",
@@ -1802,7 +1826,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"They agree that wolves matter, but...\" Yani tamamen yanlış değil, eksik.",
-    "tr": ""
+    "tr": "Bilim insanları kurtla ilgili yaygın hikâye hakkında ne düşünüyor? → Fazla basit."
    }
   ]
  },
@@ -1818,7 +1842,14 @@ const SETLER = [
    "(6) Even many supporters of the idea accept this. They do not claim that every workplace should close on Fridays. Their point is that we should stop measuring work by the number of hours people spend at their desks."
   ],
   "dinle": [],
-  "ceviri": [],
+  "ceviri": [
+   "(1) Son yüz yılın büyük bölümünde beş günlük çalışma haftası mevsimler kadar doğal göründü. Aslında oldukça yeni bir icattır; ondan önce birçok fabrika işçisinin yalnızca pazar günü tatildi. Şimdi bazı şirketler bir sonraki adımın zamanı gelip gelmediğini soruyor: ücret kesintisi olmadan dört günlük hafta.",
+   "(2) 2022'de Birleşik Krallık'ta altmış bir şirket altı aylık bir denemeye katıldı. Bu şirketlerin toplam yaklaşık 2.900 çalışanı vardı. Çalışanlar ortalama olarak daha az saat çalıştı ama maaşlarını tam aldı. Karşılığında eskisi kadar üretmeye çalışacaklarına söz verdiler.",
+   "(3) Düzenleyenler umut verici sonuçlar bildirdi. Rakamlarını paylaşan şirketlerde gelir ortalama olarak yaklaşık aynı kaldı; birçok çalışan ise daha az stresli hissettiğini ve işiyle aile hayatını birleştirmeyi daha kolay bulduğunu söyledi. İşten ayrılanların sayısı da düştü. Deneme bitince şirketlerin çoğu daha kısa haftayla devam etmeye karar verdi.",
+   "(4) Aynı işi daha kısa sürede yapmak nasıl mümkün olur? Şirketler insanlardan yalnızca daha hızlı çalışmalarını istemedi. Boşa giden zamanı aradılar. Toplantılar kısaltıldı ya da yerine kısa mesajlar geldi; bazı ofisler kimsenin bir iş arkadaşını bölmesine izin verilmeyen \"sessiz saatler\" başlattı.",
+   "(5) Ancak deneme, fikrin her yerde işe yarayacağını kanıtlamaz. Şirketler gönüllüydü, yani muhtemelen plana en baştan inanıyorlardı. Ayrıca bir ofiste zaman kazanmak, her gün birinin bulunması gereken bir hastane ya da okuldan daha kolaydır. Böyle yerlerde dört günlük hafta daha çok personel almak demektir, bu da para ister.",
+   "(6) Fikrin birçok destekçisi bile bunu kabul ediyor. Her iş yerinin cuma günleri kapanması gerektiğini iddia etmiyorlar. Demek istedikleri şu: işi, insanların masa başında geçirdiği saatle ölçmeyi bırakmalıyız."
+  ],
   "sorular": [
    {
     "kok": "In paragraph 1, the writer suggests that the five-day week ____.",
@@ -1830,7 +1861,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"In fact, it is a fairly recent invention.\"",
-    "tr": ""
+    "tr": "1. paragrafta yazar beş günlük hafta hakkında ne düşündürüyor? → İnsanların sandığı kadar eski değil."
    },
    {
     "kok": "During the experiment, employees generally ____.",
@@ -1842,7 +1873,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"worked fewer hours but received their full salary.\"",
-    "tr": ""
+    "tr": "Deneme sırasında çalışanlar genel olarak ne yaptı? → Aynı ücretle daha az saat çalıştı."
    },
    {
     "kok": "Which of the following is NOT reported as a result of the experiment?",
@@ -1854,7 +1885,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Gelir \"stayed about the same\": yaklaşık aynı kaldı, çok artmadı.",
-    "tr": ""
+    "tr": "Hangisi denemenin sonucu olarak BİLDİRİLMEMİŞTİR? → Şirketler çok daha fazla para kazandı."
    },
    {
     "kok": "According to paragraph 4, the companies saved time mainly by ____.",
@@ -1866,7 +1897,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"They looked for wasted time.\"",
-    "tr": ""
+    "tr": "4. paragrafa göre şirketler zamanı esas olarak nasıl kazandı? → Gereksiz işleri azaltarak"
    },
    {
     "kok": "The word \"interrupt\" in paragraph 4 is closest in meaning to ____.",
@@ -1878,7 +1909,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "\"quiet hours\" ipucu: kimse kimseyi bölmüyor.",
-    "tr": ""
+    "tr": "4. paragraftaki \"interrupt\" kelimesine anlamca en yakın olan hangisidir? → rahatsız etmek, bölmek"
    },
    {
     "kok": "Why does the writer mention that the companies had volunteered?",
@@ -1890,7 +1921,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "5. paragrafın ilk cümlesi ana fikri veriyor: her yerde işe yarayacağı kanıtlanmadı.",
-    "tr": ""
+    "tr": "Yazar şirketlerin gönüllü olduğundan neden söz ediyor? → Sonuçların her şirket için geçerli olmayabileceğini düşündürmek için"
    },
    {
     "kok": "What do supporters of the idea mainly believe?",
@@ -1902,7 +1933,7 @@ const SETLER = [
     ],
     "dogru": 3,
     "neden": "Son cümle.",
-    "tr": ""
+    "tr": "Fikrin destekçileri esas olarak neye inanıyor? → İş yalnızca saatle değerlendirilmemeli."
    }
   ]
  },
@@ -1926,7 +1957,22 @@ const SETLER = [
    "Host: Won't you lose customers that way?",
    "Laura: My accountant says so! But I think people who understand bread buy better bread."
   ],
-  "ceviri": [],
+  "ceviri": [
+   "Sunucu: City Voices'a yeniden hoş geldiniz. Bugünkü konuğum, ekmek yapmak için hukuk kariyerini bırakan Laura Bennett. Laura, fırıncılık hep hayalin miydi?",
+   "Laura: Hiç de değil. Çocukken veteriner olmak istiyordum. Fırıncılığa ancak üniversitede başladım, çünkü öğrenci mutfağımızdaki ekmek berbattı.",
+   "Sunucu: Peki avukatlığı neden bıraktın?",
+   "Laura: İnsanlar stres ya da uzun saatler yüzünden sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmekte ise iyi iş çıkarıp çıkarmadığını öğlene kadar bilirsin.",
+   "Sunucu: Ailen nasıl tepki verdi?",
+   "Laura: Annem şaşırtıcı derecede sakindi. Babam haftalarca bu konuda benimle konuşmadı. Eğitimimin parasını o ödemişti, anlarsın. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!",
+   "Sunucu: İlk yılın en zor kısmı neydi?",
+   "Laura: Herkes seni sabahın üçünde kalkmak konusunda uyarır ama ben buna çabuk alıştım. Beni asıl şaşırtan evrak işiydi. Onu geride bıraktığımı sanıyordum. Neyse ki hukuk eğitimim işe yaradı, böylece bunu yapması için kimseye para ödemek zorunda kalmadım.",
+   "Sunucu: Ekmeklerini de bisikletle mi dağıtıyorsun?",
+   "Laura: Evet. Para biriktirmek için başladı, çünkü minibüs alacak param yoktu. Sonra müşteriler bisikletin fotoğrafını çekmeye başladı ve en iyi reklamımız oldu. Şimdi minibüs alabilirim ama almayacağım.",
+   "Sunucu: Sırada ne var? Yeni dükkânlar mı?",
+   "Laura: İki kişi yeni şube açmam için para teklif etti ama hayır dedim. Onun yerine insanlar evde ekmek yapabilsin diye akşam kursları vermek isterim.",
+   "Sunucu: Böyle müşteri kaybetmez misin?",
+   "Laura: Muhasebecim öyle diyor! Ama bence ekmekten anlayan insanlar daha iyi ekmek alır."
+  ],
   "sorular": [
    {
     "kok": "Laura started baking because ____.",
@@ -1937,7 +1983,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "Çeldirici: \"was baking always your dream?\" sorusuna \"Not at all\" diyor.",
-    "tr": ""
+    "tr": "Laura fırıncılığa neden başladı? → Öğrenciyken yaşadığı yerdeki ekmek kötüydü."
    },
    {
     "kok": "Laura left her job as a lawyer because ____.",
@@ -1948,7 +1994,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"Actually, I could handle those\" iki çeldiriciyi eler.",
-    "tr": ""
+    "tr": "Laura avukatlığı neden bıraktı? → İşinin sonucunu çabuk göremiyordu."
    },
    {
     "kok": "At first, Laura's father ____.",
@@ -1959,7 +2005,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "Sakin olan anne. \"his idea\" şimdi söylediği şey; soru \"At first\" diyor.",
-    "tr": ""
+    "tr": "Laura'nın babası ilk başta nasıldı? → Kararından memnun değildi."
    },
    {
     "kok": "What surprised Laura in the first year?",
@@ -1970,7 +2016,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"What really surprised me was the paperwork.\"",
-    "tr": ""
+    "tr": "Laura'yı ilk yıl ne şaşırttı? → Yeniden evrak işi yapmak zorunda kalmak"
    },
    {
     "kok": "Laura still uses a bicycle because ____.",
@@ -1981,7 +2027,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"couldn't afford\" geçmişteydi; şimdi \"best advertisement\".",
-    "tr": ""
+    "tr": "Laura neden hâlâ bisiklet kullanıyor? → Fırın için iyi reklam oluyor."
    },
    {
     "kok": "What would Laura like to do next?",
@@ -1992,7 +2038,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"offer evening classes instead.\"",
-    "tr": ""
+    "tr": "Laura bundan sonra ne yapmak istiyor? → İnsanlara ekmek yapmayı öğretmek"
    }
   ]
  },
@@ -2008,7 +2054,14 @@ const SETLER = [
    "Narrator: Many people expected that the vault would not be needed for a very long time. In fact, the first request came in 2015. Scientists who had worked in Syria had been forced to leave their seed bank near the city of Aleppo because of the war. They took seeds out of Svalbard, planted them in Lebanon and Morocco, and later sent new seeds back.",
    "Narrator: The vault itself has had problems, too. In 2016, unusually warm weather caused water to run into the entrance tunnel. No seeds were damaged, but engineers rebuilt the tunnel to make it waterproof. It was a useful reminder: even one of the safest places on earth is not completely safe from a changing climate."
   ],
-  "ceviri": [],
+  "ceviri": [
+   "Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacından dar bir beton giriş çıkar. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.",
+   "Anlatıcı: Dünyada birçok tohum bankası var. Bilim insanları hastalığa ya da kurak havaya dayanan bitkiler geliştirebilsin diye örnekler saklarlar. Ama bu bankaların birçoğu risk altında. Bazıları savaşta, bazıları sel ya da yangında yok oldu; kimi zaman neden, bozulan bir dondurucu kadar basit. Svalbard bir yedek olarak kuruldu. Bir tohum bankası koleksiyonunu kaybederse kendi örneklerini geri isteyebilir.",
+   "Anlatıcı: Neden burası? Ada çoğu çatışmadan uzak ve depo deniz seviyesinin epey üstünde. Hepsinden önemlisi, depo odalarının çevresindeki kaya bütün yıl donmuş kalıyor. Tohumlar elektrikli soğutmayla eksi on sekiz derecede tutulur, ama elektrik kesilse kaya onları uzun süre soğuk tutar.",
+   "Anlatıcı: Depo 2008'de açıldı. Bugün hemen her ülkeden bir milyondan fazla örnek barındırıyor. Ancak tohumlar Norveç'in değil. Her kutu, onu gönderen ülkenin ya da kuruluşun malı olarak kalır ve başka kimsenin açmasına izin verilmez.",
+   "Anlatıcı: Birçok kişi depoya çok uzun süre ihtiyaç olmayacağını düşünüyordu. Aslında ilk talep 2015'te geldi. Suriye'de çalışmış bilim insanları, savaş yüzünden Halep yakınındaki tohum bankalarını terk etmek zorunda kalmıştı. Svalbard'dan tohum aldılar, Lübnan ve Fas'ta ektiler, sonra da yeni tohumları geri gönderdiler.",
+   "Anlatıcı: Deponun kendisi de sorun yaşadı. 2016'da alışılmadık derecede sıcak hava, giriş tüneline su dolmasına yol açtı. Hiçbir tohum zarar görmedi ama mühendisler tüneli su geçirmez hâle getirmek için yeniden yaptı. Bu yararlı bir hatırlatmaydı: dünyanın en güvenli yerlerinden biri bile değişen iklimden tamamen korunmuş değil."
+  ],
   "sorular": [
    {
     "kok": "The seed vault is located ____.",
@@ -2019,7 +2072,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"a tunnel leads... into the rock.\"",
-    "tr": ""
+    "tr": "Tohum deposu nerede bulunur? → Bir dağın içinde"
    },
    {
     "kok": "According to the speaker, seeds are sometimes lost because ____.",
@@ -2030,7 +2083,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"as simple as a broken freezer.\"",
-    "tr": ""
+    "tr": "Konuşmacıya göre tohumlar bazen neden kaybedilir? → Ekipman bozulur."
    },
    {
     "kok": "What is the main purpose of the vault in Svalbard?",
@@ -2041,7 +2094,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"Svalbard was built as a backup.\" Yeni bitki geliştirmek diğer bankaların işi.",
-    "tr": ""
+    "tr": "Svalbard'daki deponun ana amacı nedir? → Diğer tohum bankaları için kopya saklamak"
    },
    {
     "kok": "What is the most important reason for choosing this island?",
@@ -2052,7 +2105,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "Üçü de söyleniyor; \"Above all\" en önemlisini gösterir.",
-    "tr": ""
+    "tr": "Bu adanın seçilmesinin en önemli nedeni nedir? → Tohumların çevresindeki kaya hep donmuştur."
    },
    {
     "kok": "Who owns the seeds in the vault?",
@@ -2063,7 +2116,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"Each box remains the property of the country or organisation that sent it.\"",
-    "tr": ""
+    "tr": "Depodaki tohumlar kime ait? → Onları gönderenlere"
    },
    {
     "kok": "The first request for seeds in 2015 ____.",
@@ -2074,7 +2127,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"Many people expected... In fact...\" beklentinin tersini haber verir.",
-    "tr": ""
+    "tr": "2015'teki ilk tohum talebi nasıldı? → Birçok kişinin beklediğinden erken geldi."
    },
    {
     "kok": "What did the scientists who had worked in Syria do?",
@@ -2085,7 +2138,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"later sent new seeds back.\" Aleppo ayrıldıkları yer.",
-    "tr": ""
+    "tr": "Suriye'de çalışmış bilim insanları ne yaptı? → Sonradan depoya yeni tohum geri gönderdiler."
    },
    {
     "kok": "In 2016, warm weather ____.",
@@ -2096,7 +2149,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"No seeds were damaged.\"",
-    "tr": ""
+    "tr": "2016'da sıcak hava neye yol açtı? → Tünele su girmesine"
    }
   ]
  },
@@ -2111,7 +2164,13 @@ const SETLER = [
    "Reviewer: Critics have complained that the story is not very original, and they're right: we've all seen angry chefs before. But the family feels real, probably because three of the actors are actually brothers and sisters. My children loved it, and so did my mother, which hardly ever happens.",
    "Reviewer: So, if you want something that the whole family can enjoy on a Sunday evening, choose Table for Nine. If you prefer to watch alone in the dark, take The Last Ferry."
   ],
-  "ceviri": [],
+  "ceviri": [
+   "Eleştirmen: İyi akşamlar, Screen Time'a hoş geldiniz. Bu hafta iki yeni dizi başladı ve birbirlerinden daha farklı olamazlardı. The Last Ferry ile başlayalım; küçük bir İskoç adasında geçen bir gizem. Fırtınalı bir gecede, içinde kimse olmayan bir feribot gelir. Sıradan bir hayalet hikâyesi gibi duruyor ama değil. Yazar Helen Marsh, fikri bazı sitelerin iddia ettiği gibi bir rüyadan değil, tatilde okuduğu bir gazete haberinden aldığını söylüyor.",
+   "Eleştirmen: Hikâye yavaş ilerliyor ve ilk iki bölümde sabırlı olmanız gerekecek. Ama ondan sonra izlemeyi bir türlü bırakamadım. Onu özel yapan şey sesi: rüzgâr, dalgalar, uzun sessizlikler. Mümkünse iyi bir kulaklıkla izleyin. Tek zayıf yanı sonu, çünkü fazla açıklıyor. Biraz gizem kalmasını tercih ederdim.",
+   "Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Şakalar hızlı geliyor ve her bölüm yalnızca yirmi beş dakika.",
+   "Eleştirmen: Eleştirmenler hikâyenin pek özgün olmadığından yakındı ve haklılar: öfkeli aşçıları hepimiz daha önce gördük. Ama aile gerçek gibi, muhtemelen oyuncuların üçü gerçekten kardeş olduğu için. Çocuklarım bayıldı, annem de öyle; bu neredeyse hiç olmaz.",
+   "Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi alın."
+  ],
   "sorular": [
    {
     "kok": "The idea for The Last Ferry came from ____.",
@@ -2122,7 +2181,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"not from a dream, as some websites claim.\"",
-    "tr": ""
+    "tr": "The Last Ferry'nin fikri nereden geldi? → Bir gazete haberinden"
    },
    {
     "kok": "The reviewer says that The Last Ferry ____.",
@@ -2133,7 +2192,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"After that, though, I simply couldn't stop watching.\"",
-    "tr": ""
+    "tr": "Eleştirmen The Last Ferry hakkında ne diyor? → Yavaş başlıyor, sonra heyecanlı hâle geliyor."
    },
    {
     "kok": "What did the reviewer NOT like about The Last Ferry?",
@@ -2144,7 +2203,7 @@ const SETLER = [
     ],
     "dogru": 2,
     "neden": "\"The only weak point is the ending.\"",
-    "tr": ""
+    "tr": "Eleştirmen The Last Ferry'nin nesini BEĞENMEDİ? → Sonunu"
    },
    {
     "kok": "Marco Bellini is well known for ____.",
@@ -2155,7 +2214,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"the serious detective in City of Rain.\"",
-    "tr": ""
+    "tr": "Marco Bellini neyle tanınıyor? → Ciddi bir rolle"
    },
    {
     "kok": "The reviewer agrees with the critics that Table for Nine ____.",
@@ -2166,7 +2225,7 @@ const SETLER = [
     ],
     "dogru": 1,
     "neden": "\"and they're right.\"",
-    "tr": ""
+    "tr": "Eleştirmen, Table for Nine hakkında diğer eleştirmenlerle hangi konuda aynı fikirde? → Pek özgün değil."
    },
    {
     "kok": "The reviewer recommends Table for Nine to ____.",
@@ -2177,7 +2236,7 @@ const SETLER = [
     ],
     "dogru": 0,
     "neden": "\"something that the whole family can enjoy.\"",
-    "tr": ""
+    "tr": "Eleştirmen Table for Nine'ı kime öneriyor? → Birlikte bir şey izlemek isteyen ailelere"
    }
   ]
  }

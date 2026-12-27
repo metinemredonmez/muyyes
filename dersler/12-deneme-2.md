@@ -21,6 +21,13 @@ Bir konu seç:
 
 > Honey bees are among the most useful insects in the world, (1) \_\_\_\_ not because of the honey they make. When a bee (2) \_\_\_\_ a flower to collect food, it carries pollen from one plant to (3) \_\_\_\_. Without this service, many fruits and vegetables (4) \_\_\_\_ disappear from our tables. In the last few decades, farmers in many countries (5) \_\_\_\_ that they are losing more and more of their bees. There is no single reason (6) \_\_\_\_ this. Chemicals used in farming, the loss of wild flowers and a small parasite all play a (7) \_\_\_\_. Some farmers now have to (8) \_\_\_\_ bees from companies which transport them from field to field in lorries. Ordinary people can help, too. Even a few pots of flowers on a balcony can (9) \_\_\_\_ a difference, especially if the flowers bloom (10) \_\_\_\_ different times of the year.
 
+<details>
+<summary>Metnin Türkçesi (önce kendin oku)</summary>
+
+Bal arıları dünyadaki en faydalı böceklerdendir, ama yaptıkları bal yüzünden değil. Bir arı yiyecek toplamak için bir çiçeği ziyaret ettiğinde bir bitkiden diğerine polen taşır. Bu hizmet olmasa birçok meyve ve sebze soframızdan kaybolurdu. Son birkaç on yılda birçok ülkede çiftçiler giderek daha çok arı kaybettiklerini fark etti. Bunun tek bir nedeni yok. Tarımda kullanılan kimyasallar, yabani çiçeklerin azalması ve küçük bir parazit, hepsi rol oynuyor. Bazı çiftçiler artık arıları, onları kamyonlarla tarladan tarlaya taşıyan şirketlerden kiralamak zorunda. Sıradan insanlar da yardım edebilir. Balkondaki birkaç saksı çiçek bile fark yaratabilir, özellikle de çiçekler yılın farklı zamanlarında açıyorsa.
+
+</details>
+
 **1.** A) or · B) but · C) since · D) so
 
 **2.** A) visits · B) visited · C) will visit · D) is visited
@@ -44,16 +51,16 @@ Bir konu seç:
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **B** · "Yararlılar ama nedeni bal değil": zıtlık.
-2. **A** · Genel doğru ve "when" ile başlayan zaman cümleciği: present simple.
-3. **A** · from one plant to another: birinden ötekine. "other" tek başına kullanılmaz.
-4. **A** · Without ... = if we didn't have ...: would + V1.
-5. **C** · "In the last few decades" → present perfect.
-6. **A** · reason for: -in nedeni.
-7. **C** · play a part / role in: rol oynamak.
-8. **C** · rent from: kiralamak. lend = ödünç vermek (to).
-9. **A** · make a difference: fark yaratmak.
-10. **B** · at different times: farklı zamanlarda.
+1. **B** · "Yararlılar ama nedeni bal değil": zıtlık.<br>*Türkçesi:* but not because of ... = ama ... yüzünden değil
+2. **A** · Genel doğru ve "when" ile başlayan zaman cümleciği: present simple.<br>*Türkçesi:* visit a flower = bir çiçeğe konmak
+3. **A** · from one plant to another: birinden ötekine. "other" tek başına kullanılmaz.<br>*Türkçesi:* from one plant to another = bir bitkiden diğerine
+4. **A** · Without ... = if we didn't have ...: would + V1.<br>*Türkçesi:* would disappear = kaybolurdu
+5. **C** · "In the last few decades" → present perfect.<br>*Türkçesi:* have noticed = fark ettiler
+6. **A** · reason for: -in nedeni.<br>*Türkçesi:* a reason for = bir şeyin nedeni
+7. **C** · play a part / role in: rol oynamak.<br>*Türkçesi:* play a part = rol oynamak
+8. **C** · rent from: kiralamak. lend = ödünç vermek (to).<br>*Türkçesi:* rent = kiralamak
+9. **A** · make a difference: fark yaratmak.<br>*Türkçesi:* make a difference = fark yaratmak
+10. **B** · at different times: farklı zamanlarda.<br>*Türkçesi:* at different times = farklı zamanlarda
 
 </details>
 
@@ -146,16 +153,16 @@ D) I thought we waited far too long.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-11. **C** · "Ona yetişmek istiyorsak şimdi çıksak iyi olur."
-12. **A** · tell sb that + düz cümle düzeni, geçmişin geçmişi: had been cancelled.
-13. **A** · Although cümleciğinden sonraki ana cümle "but" ile başlamaz.
-14. **A** · would rather + kişi + past simple: başkasının ne yapmasını tercih ettiğini anlatır.
-15. **C** · put off = postpone (ertelemek); as = because.
-16. **B** · unless = if not. "Yağmur durmazsa gidemeyiz" = "ancak durursa gidebiliriz".
-17. **A** · "No, I'd prefer..." bir teklifin reddidir.
-18. **C** · "I hope it gets better soon" bir sağlık sorununa cevaptır.
-19. **D** · Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all", "hiç sakıncası yok" demektir, yani kabuldür.
-20. **D** · "So did I" olumlu, past simple bir cümleye katılmaktır; "but" yorumun olumsuz olduğunu gösterir.
+11. **C** · "Ona yetişmek istiyorsak şimdi çıksak iyi olur."<br>*Türkçesi:* Bu gece tek otobüs kaldı ve beş dakika sonra kalkıyor. Şimdi gitsek iyi olur ... → ona yetişmek istiyorsak.
+12. **A** · tell sb that + düz cümle düzeni, geçmişin geçmişi: had been cancelled.<br>*Türkçesi:* Kimse bana ... söylemedi. → toplantının iptal edildiğini
+13. **A** · Although cümleciğinden sonraki ana cümle "but" ile başlamaz.<br>*Türkçesi:* Altı yıl tıp okumuş olmasına rağmen ... → müzisyen olmaya karar verdi.
+14. **A** · would rather + kişi + past simple: başkasının ne yapmasını tercih ettiğini anlatır.<br>*Türkçesi:* Burada sigara içmemeni tercih ederim. → Burada sigara içmeni istemiyorum.
+15. **C** · put off = postpone (ertelemek); as = because.<br>*Türkçesi:* Şarkıcı hasta olduğu için konser ertelenmek zorunda kaldı. → Şarkıcı hasta olduğundan konser ertelendi.
+16. **B** · unless = if not. "Yağmur durmazsa gidemeyiz" = "ancak durursa gidebiliriz".<br>*Türkçesi:* Yağmur durmazsa yürüyüşe gidemeyiz. → Yalnızca yağmur durursa yürüyüşe gidebiliriz.
+17. **A** · "No, I'd prefer..." bir teklifin reddidir.<br>*Türkçesi:* A: Affedersiniz, dün buradan aldığım bu ceketin kolunda delik var. B: ... A: Hayır, paramı geri almayı tercih ederim, lütfen. → B: Çok özür dilerim. Yerine yenisini ister misiniz?
+18. **C** · "I hope it gets better soon" bir sağlık sorununa cevaptır.<br>*Türkçesi:* A: Son zamanlarda seni spor salonunda görmedim. B: ... A: Umarım yakında düzelir. Ne zaman yeniden başlayabilirsin? → B: Birkaç hafta önce sırtımı incittim.
+19. **D** · Başkasına soracağına göre B kabul etmedi. "Would you mind"a "Not at all", "hiç sakıncası yok" demektir, yani kabuldür.<br>*Türkçesi:* A: Bu cumartesi çalışır mısın? B: ... A: Merak etme, o zaman başkasına sorarım. → B: Korkarım o gün kızımın doğum günü.
+20. **D** · "So did I" olumlu, past simple bir cümleye katılmaktır; "but" yorumun olumsuz olduğunu gösterir.<br>*Türkçesi:* A: Yeni restorandaki servisi nasıl buldun? B: ... A: Ben de öyle düşündüm ama yemek buna değerdi. → B: Bence çok fazla bekledik.
 
 </details>
 
@@ -176,6 +183,21 @@ D) I thought we waited far too long.
 > (4) What does help, then? One useful method is to make the first step ridiculously small: not "write the essay" but "open the document and write one sentence". Such a step is too small to be frightening, and once we have begun, continuing is surprisingly easy. Another is to remove temptations before they appear, for example by leaving the phone in a different room.
 >
 > (5) Perhaps the most unexpected finding concerns the way we talk to ourselves. In one study, students who forgave themselves for putting off their preparation for a first exam procrastinated less before the next one. Those who were hard on themselves did not improve as much. Being kind to ourselves, it seems, is not an excuse for doing nothing; it may be what allows us to start again.
+
+<details>
+<summary>Metnin Türkçesi (önce kendin oku)</summary>
+
+(1) Hemen herkes hoş olmayan işleri zaman zaman erteler. Rapor yazmamız gerekirken mutfağı temizleriz ya da sınavdan önceki gece "yalnız bir video daha" izleriz. Bu alışkanlığa erteleme denir ve uzun süre yalnızca tembellik ya da kötü zaman yönetimi olarak görüldü. Bugün birçok psikolog buna farklı bakıyor.
+
+(2) Bu araştırmacılara göre erteleme zamandan çok duygularla ilgilidir. Zor bir iş bizi sıkar, kaygılandırır ya da kendimizden emin olmamamıza yol açar. İşten kaçınarak, en azından bir süreliğine, bu duygudan kaçınırız. Rahatlama gerçektir ama uzun sürmez. İş hâlâ oradadır, yapmak için artık daha az zaman vardır ve üstelik suçluluk duyarız. Sonuç olarak başlamak eskisinden de zor hâle gelir.
+
+(3) Bu, ajanda almak ya da sıkı bir program yapmak gibi alışılmış tavsiyelerin neden çoğu zaman işe yaramadığını açıklar. Program bize ne zaman çalışacağımızı söyler ama en başta kaçmamıza neden olan rahatsızlık için hiçbir şey yapmaz.
+
+(4) Peki ne işe yarar? Yararlı bir yöntem, ilk adımı gülünç derecede küçültmektir: "makaleyi yaz" değil, "belgeyi aç ve bir cümle yaz". Böyle bir adım korkutucu olamayacak kadar küçüktür ve bir kez başlayınca devam etmek şaşırtıcı derecede kolaydır. Bir diğeri, ayartıcı şeyleri ortaya çıkmadan kaldırmaktır, örneğin telefonu başka bir odada bırakmak.
+
+(5) Belki de en beklenmedik bulgu, kendimizle nasıl konuştuğumuzla ilgilidir. Bir araştırmada, ilk sınava hazırlanmayı erteledikleri için kendini affeden öğrenciler bir sonrakinden önce daha az erteledi. Kendine sert davrananlar o kadar gelişmedi. Görünüşe göre kendimize nazik olmak hiçbir şey yapmamanın bahanesi değil; yeniden başlamamızı sağlayan şey olabilir.
+
+</details>
 
 **1.** What is the main idea of the text?
 
@@ -229,13 +251,13 @@ D) forgiving yourself can help you to delay less in the future
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **A** · 2. paragraf nedeni (duygular), 4. ve 5. paragraflar çözümü veriyor.
-2. **B** · "seen simply as laziness or poor time management."
-3. **D** · "The relief is real, but it does not last."
-4. **B** · "it does nothing about the discomfort..."
-5. **A** · "One useful method is... Another (method) is..."
-6. **A** · Örnek ipucu veriyor: telefonu başka odaya bırakmak.
-7. **D** · "students who forgave themselves... procrastinated less before the next one."
+1. **A** · 2. paragraf nedeni (duygular), 4. ve 5. paragraflar çözümü veriyor.<br>*Türkçesi:* Metnin ana fikri nedir? → Erteleme daha çok kötü duygulardan kaçmakla ilgilidir ve azaltılabilir.
+2. **B** · "seen simply as laziness or poor time management."<br>*Türkçesi:* Geçmişte erteleme genellikle ne sanılırdı? → Tembellik ya da kötü planlama belirtisi
+3. **D** · "The relief is real, but it does not last."<br>*Türkçesi:* 2. paragrafa göre insanlar zor bir işten kaçınınca ne olur? → Yalnızca kısa süre daha iyi hissederler.
+4. **B** · "it does nothing about the discomfort..."<br>*Türkçesi:* Yazar 3. paragrafta neden programdan söz ediyor? → Sorunun asıl nedenini çözmediğini göstermek için
+5. **A** · "One useful method is... Another (method) is..."<br>*Türkçesi:* 4. paragraftaki "Another" neyi gösterir? → Başka bir yöntemi
+6. **A** · Örnek ipucu veriyor: telefonu başka odaya bırakmak.<br>*Türkçesi:* 4. paragraftaki "temptations" kelimesine anlamca en yakın olan hangisidir? → Bizi işimizden uzaklaştıran çekici şeyler
+7. **D** · "students who forgave themselves... procrastinated less before the next one."<br>*Türkçesi:* 5. paragrafta sözü edilen araştırma neyi düşündürür? → Kendini affetmek ileride daha az ertelemene yardım edebilir.
 
 </details>
 
@@ -254,6 +276,21 @@ D) forgiving yourself can help you to delay less in the future
 > (4) Since then, the number of elk has dropped, and in many places young trees have grown tall again. Birds and beavers have returned to some valleys. Newspapers and videos often present this as a simple story in which the wolf saved the park.
 >
 > (5) Scientists are more careful. They agree that wolves matter, but they point out that other things changed in the same period: bears became more common, the weather was drier and people hunted elk outside the park. Moreover, some damaged areas have still not recovered. Nature, they say, is not a machine in which one missing part can be put back and everything works as before.
+
+<details>
+<summary>Metnin Türkçesi (önce kendin oku)</summary>
+
+(1) Yirminci yüzyılın başında kurtlar Amerika Birleşik Devletleri'nde tehlike olarak görülüyordu. Çiftlik hayvanlarını öldürüyorlardı, bu yüzden hükümet onları ortadan kaldırmaları için avcılara para ödedi. 1920'lerin sonunda, ülkenin en eski milli parkı Yellowstone'da hiç kurt sürüsü kalmamıştı. O dönemde bunun bir kayıp olduğunu düşünen pek yoktu.
+
+(2) Sonuçlar yavaş yavaş ortaya çıktı. Kurtların eskiden avladığı büyük geyik türü elklerin sayısı arttı ve nehir boylarındaki genç ağaçları yediler. Daha az ağaç, kuşların yuva yapacağı daha az yer demekti; baraj yapmak için ağaca ihtiyaç duyan kunduzlar parkın bazı bölgelerinden neredeyse yok oldu. Park görevlileri geyikleri kendileri kontrol etmeye çalıştı ama sonuçlar hiçbir zaman tatmin edici olmadı.
+
+(3) 1995'te, yıllar süren tartışmaların ardından, Kanada'dan Yellowstone'a kurt getirildi. Yerel çiftçiler sığırları için endişeliydi ve bazıları projeyi durdurmak için mahkemeye gitti. Sonunda başarılı olamadılar, ama bir kuruluş kurtların öldürdüğü hayvanların parasını ödemeyi kabul etti.
+
+(4) O zamandan beri geyik sayısı düştü ve birçok yerde genç ağaçlar yeniden uzadı. Kuşlar ve kunduzlar bazı vadilere döndü. Gazeteler ve videolar bunu çoğu zaman kurdun parkı kurtardığı basit bir hikâye olarak sunar.
+
+(5) Bilim insanları daha temkinli. Kurtların önemli olduğunu kabul ediyorlar ama aynı dönemde başka şeylerin de değiştiğine dikkat çekiyorlar: ayılar çoğaldı, hava daha kuraktı ve insanlar parkın dışında geyik avladı. Üstelik zarar gören bazı alanlar hâlâ toparlanamadı. Onlara göre doğa, eksik bir parça yerine takılınca her şeyin eskisi gibi çalıştığı bir makine değildir.
+
+</details>
 
 **8.** Wolf packs disappeared from Yellowstone because \_\_\_\_.
 
@@ -300,12 +337,12 @@ D) It is dangerous for wolves.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-8. **B** · "the government paid hunters to remove them."
-9. **B** · NOT sorusunda üç şıkkı metinde bul, kalan cevaptır.
-10. **B** · vanish = disappear: yok olmak. "almost vanished" = neredeyse yok oldu.
-11. **C** · Bir önceki cümlenin öznesi: "some of them went to court".
-12. **A** · Çiftçiler durdurmaya çalıştı ama başaramadı.
-13. **A** · "They agree that wolves matter, but..." Yani tamamen yanlış değil, eksik.
+8. **B** · "the government paid hunters to remove them."<br>*Türkçesi:* Kurt sürüleri Yellowstone'dan neden kayboldu? → Avcılara onları ortadan kaldırmaları için para ödendi.
+9. **B** · NOT sorusunda üç şıkkı metinde bul, kalan cevaptır.<br>*Türkçesi:* Hangisi geyik sayısının artmasının sonucu olarak SÖYLENMEMİŞTİR? → Çiftçiler topraklarını kaybetti.
+10. **B** · vanish = disappear: yok olmak. "almost vanished" = neredeyse yok oldu.<br>*Türkçesi:* 2. paragraftaki "vanished" kelimesine anlamca en yakın olan hangisidir? → yok oldu
+11. **C** · Bir önceki cümlenin öznesi: "some of them went to court".<br>*Türkçesi:* "In the end, they were unsuccessful" (3. paragraf) cümlesindeki "they" kimi gösterir? → Mahkemeye giden çiftçileri
+12. **A** · Çiftçiler durdurmaya çalıştı ama başaramadı.<br>*Türkçesi:* 1995'teki proje hakkında ne öğreniyoruz? → Bazı insanlar karşı olsa da gerçekleşti.
+13. **A** · "They agree that wolves matter, but..." Yani tamamen yanlış değil, eksik.<br>*Türkçesi:* Bilim insanları kurtla ilgili yaygın hikâye hakkında ne düşünüyor? → Fazla basit.
 
 </details>
 
@@ -326,6 +363,23 @@ D) It is dangerous for wolves.
 > (5) However, the trial does not prove that the idea would work everywhere. The companies had volunteered, so they probably believed in the plan from the beginning. It is also easier to save time in an office than in a hospital or a school, where somebody has to be present every day. In such places, a four-day week would mean hiring more staff, and that costs money.
 >
 > (6) Even many supporters of the idea accept this. They do not claim that every workplace should close on Fridays. Their point is that we should stop measuring work by the number of hours people spend at their desks.
+
+<details>
+<summary>Metnin Türkçesi (önce kendin oku)</summary>
+
+(1) Son yüz yılın büyük bölümünde beş günlük çalışma haftası mevsimler kadar doğal göründü. Aslında oldukça yeni bir icattır; ondan önce birçok fabrika işçisinin yalnızca pazar günü tatildi. Şimdi bazı şirketler bir sonraki adımın zamanı gelip gelmediğini soruyor: ücret kesintisi olmadan dört günlük hafta.
+
+(2) 2022'de Birleşik Krallık'ta altmış bir şirket altı aylık bir denemeye katıldı. Bu şirketlerin toplam yaklaşık 2.900 çalışanı vardı. Çalışanlar ortalama olarak daha az saat çalıştı ama maaşlarını tam aldı. Karşılığında eskisi kadar üretmeye çalışacaklarına söz verdiler.
+
+(3) Düzenleyenler umut verici sonuçlar bildirdi. Rakamlarını paylaşan şirketlerde gelir ortalama olarak yaklaşık aynı kaldı; birçok çalışan ise daha az stresli hissettiğini ve işiyle aile hayatını birleştirmeyi daha kolay bulduğunu söyledi. İşten ayrılanların sayısı da düştü. Deneme bitince şirketlerin çoğu daha kısa haftayla devam etmeye karar verdi.
+
+(4) Aynı işi daha kısa sürede yapmak nasıl mümkün olur? Şirketler insanlardan yalnızca daha hızlı çalışmalarını istemedi. Boşa giden zamanı aradılar. Toplantılar kısaltıldı ya da yerine kısa mesajlar geldi; bazı ofisler kimsenin bir iş arkadaşını bölmesine izin verilmeyen "sessiz saatler" başlattı.
+
+(5) Ancak deneme, fikrin her yerde işe yarayacağını kanıtlamaz. Şirketler gönüllüydü, yani muhtemelen plana en baştan inanıyorlardı. Ayrıca bir ofiste zaman kazanmak, her gün birinin bulunması gereken bir hastane ya da okuldan daha kolaydır. Böyle yerlerde dört günlük hafta daha çok personel almak demektir, bu da para ister.
+
+(6) Fikrin birçok destekçisi bile bunu kabul ediyor. Her iş yerinin cuma günleri kapanması gerektiğini iddia etmiyorlar. Demek istedikleri şu: işi, insanların masa başında geçirdiği saatle ölçmeyi bırakmalıyız.
+
+</details>
 
 **14.** In paragraph 1, the writer suggests that the five-day week \_\_\_\_.
 
@@ -379,13 +433,13 @@ D) Work should not be judged by hours alone.
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-14. **B** · "In fact, it is a fairly recent invention."
-15. **D** · "worked fewer hours but received their full salary."
-16. **B** · Gelir "stayed about the same": yaklaşık aynı kaldı, çok artmadı.
-17. **D** · "They looked for wasted time."
-18. **D** · "quiet hours" ipucu: kimse kimseyi bölmüyor.
-19. **B** · 5. paragrafın ilk cümlesi ana fikri veriyor: her yerde işe yarayacağı kanıtlanmadı.
-20. **D** · Son cümle.
+14. **B** · "In fact, it is a fairly recent invention."<br>*Türkçesi:* 1. paragrafta yazar beş günlük hafta hakkında ne düşündürüyor? → İnsanların sandığı kadar eski değil.
+15. **D** · "worked fewer hours but received their full salary."<br>*Türkçesi:* Deneme sırasında çalışanlar genel olarak ne yaptı? → Aynı ücretle daha az saat çalıştı.
+16. **B** · Gelir "stayed about the same": yaklaşık aynı kaldı, çok artmadı.<br>*Türkçesi:* Hangisi denemenin sonucu olarak BİLDİRİLMEMİŞTİR? → Şirketler çok daha fazla para kazandı.
+17. **D** · "They looked for wasted time."<br>*Türkçesi:* 4. paragrafa göre şirketler zamanı esas olarak nasıl kazandı? → Gereksiz işleri azaltarak
+18. **D** · "quiet hours" ipucu: kimse kimseyi bölmüyor.<br>*Türkçesi:* 4. paragraftaki "interrupt" kelimesine anlamca en yakın olan hangisidir? → rahatsız etmek, bölmek
+19. **B** · 5. paragrafın ilk cümlesi ana fikri veriyor: her yerde işe yarayacağı kanıtlanmadı.<br>*Türkçesi:* Yazar şirketlerin gönüllü olduğundan neden söz ediyor? → Sonuçların her şirket için geçerli olmayabileceğini düşündürmek için
+20. **D** · Son cümle.<br>*Türkçesi:* Fikrin destekçileri esas olarak neye inanıyor? → İş yalnızca saatle değerlendirilmemeli.
 
 </details>
 
@@ -438,45 +492,45 @@ C) Open new branches
 <details>
 <summary>Dinleme metni (çözdükten sonra aç)</summary>
 
-Host: Welcome back to City Voices. My guest today is Laura Bennett, who gave up a career in law to bake bread. Laura, was baking always your dream?
+Host: Welcome back to City Voices. My guest today is Laura Bennett, who gave up a career in law to bake bread. Laura, was baking always your dream?<br>*Sunucu: City Voices'a yeniden hoş geldiniz. Bugünkü konuğum, ekmek yapmak için hukuk kariyerini bırakan Laura Bennett. Laura, fırıncılık hep hayalin miydi?*
 
-Laura: Not at all. As a child, I wanted to be a vet. I only started baking at university, because the bread in our student kitchen was awful.
+Laura: Not at all. As a child, I wanted to be a vet. I only started baking at university, because the bread in our student kitchen was awful.<br>*Laura: Hiç de değil. Çocukken veteriner olmak istiyordum. Fırıncılığa ancak üniversitede başladım, çünkü öğrenci mutfağımızdaki ekmek berbattı.*
 
-Host: So why did you leave your job as a lawyer?
+Host: So why did you leave your job as a lawyer?<br>*Sunucu: Peki avukatlığı neden bıraktın?*
 
-Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.
+Laura: People think it was the stress, or the long hours. Actually, I could handle those. The problem was that I never saw the result of my work. A case could take four years. With bread, you know by lunchtime whether you have done a good job.<br>*Laura: İnsanlar stres ya da uzun saatler yüzünden sanıyor. Aslında bunlarla baş edebiliyordum. Sorun, işimin sonucunu hiç görememekti. Bir dava dört yıl sürebiliyordu. Ekmekte ise iyi iş çıkarıp çıkarmadığını öğlene kadar bilirsin.*
 
-Host: How did your family react?
+Host: How did your family react?<br>*Sunucu: Ailen nasıl tepki verdi?*
 
-Laura: My mother was surprisingly calm. My father didn't speak to me about it for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!
+Laura: My mother was surprisingly calm. My father didn't speak to me about it for weeks. He had paid for my education, you see. Now he comes to the bakery every Saturday and tells the customers that it was his idea!<br>*Laura: Annem şaşırtıcı derecede sakindi. Babam haftalarca bu konuda benimle konuşmadı. Eğitimimin parasını o ödemişti, anlarsın. Şimdi her cumartesi fırına gelip müşterilere bunun kendi fikri olduğunu söylüyor!*
 
-Host: What was the hardest part of the first year?
+Host: What was the hardest part of the first year?<br>*Sunucu: İlk yılın en zor kısmı neydi?*
 
-Laura: Everyone warns you about getting up at three in the morning, but I got used to that quickly. What really surprised me was the paperwork. I thought I had left that behind. Luckily, my legal training helped, so I didn't have to pay anyone to do it.
+Laura: Everyone warns you about getting up at three in the morning, but I got used to that quickly. What really surprised me was the paperwork. I thought I had left that behind. Luckily, my legal training helped, so I didn't have to pay anyone to do it.<br>*Laura: Herkes seni sabahın üçünde kalkmak konusunda uyarır ama ben buna çabuk alıştım. Beni asıl şaşırtan evrak işiydi. Onu geride bıraktığımı sanıyordum. Neyse ki hukuk eğitimim işe yaradı, böylece bunu yapması için kimseye para ödemek zorunda kalmadım.*
 
-Host: And you deliver your bread by bicycle?
+Host: And you deliver your bread by bicycle?<br>*Sunucu: Ekmeklerini de bisikletle mi dağıtıyorsun?*
 
-Laura: Yes. It began as a way to save money, because I couldn't afford a van. Then customers started taking photos of the bike, and it became our best advertisement. I could buy a van now, but I won't.
+Laura: Yes. It began as a way to save money, because I couldn't afford a van. Then customers started taking photos of the bike, and it became our best advertisement. I could buy a van now, but I won't.<br>*Laura: Evet. Para biriktirmek için başladı, çünkü minibüs alacak param yoktu. Sonra müşteriler bisikletin fotoğrafını çekmeye başladı ve en iyi reklamımız oldu. Şimdi minibüs alabilirim ama almayacağım.*
 
-Host: What's next? More shops?
+Host: What's next? More shops?<br>*Sunucu: Sırada ne var? Yeni dükkânlar mı?*
 
-Laura: Two people have offered me money to open new branches, but I said no. I'd like to offer evening classes instead, so that people can bake at home.
+Laura: Two people have offered me money to open new branches, but I said no. I'd like to offer evening classes instead, so that people can bake at home.<br>*Laura: İki kişi yeni şube açmam için para teklif etti ama hayır dedim. Onun yerine insanlar evde ekmek yapabilsin diye akşam kursları vermek isterim.*
 
-Host: Won't you lose customers that way?
+Host: Won't you lose customers that way?<br>*Sunucu: Böyle müşteri kaybetmez misin?*
 
-Laura: My accountant says so! But I think people who understand bread buy better bread.
+Laura: My accountant says so! But I think people who understand bread buy better bread.<br>*Laura: Muhasebecim öyle diyor! Ama bence ekmekten anlayan insanlar daha iyi ekmek alır.*
 
 </details>
 
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **B** · Çeldirici: "was baking always your dream?" sorusuna "Not at all" diyor.
-2. **C** · "Actually, I could handle those" iki çeldiriciyi eler.
-3. **A** · Sakin olan anne. "his idea" şimdi söylediği şey; soru "At first" diyor.
-4. **A** · "What really surprised me was the paperwork."
-5. **A** · "couldn't afford" geçmişteydi; şimdi "best advertisement".
-6. **B** · "offer evening classes instead."
+1. **B** · Çeldirici: "was baking always your dream?" sorusuna "Not at all" diyor.<br>*Türkçesi:* Laura fırıncılığa neden başladı? → Öğrenciyken yaşadığı yerdeki ekmek kötüydü.
+2. **C** · "Actually, I could handle those" iki çeldiriciyi eler.<br>*Türkçesi:* Laura avukatlığı neden bıraktı? → İşinin sonucunu çabuk göremiyordu.
+3. **A** · Sakin olan anne. "his idea" şimdi söylediği şey; soru "At first" diyor.<br>*Türkçesi:* Laura'nın babası ilk başta nasıldı? → Kararından memnun değildi.
+4. **A** · "What really surprised me was the paperwork."<br>*Türkçesi:* Laura'yı ilk yıl ne şaşırttı? → Yeniden evrak işi yapmak zorunda kalmak
+5. **A** · "couldn't afford" geçmişteydi; şimdi "best advertisement".<br>*Türkçesi:* Laura neden hâlâ bisiklet kullanıyor? → Fırın için iyi reklam oluyor.
+6. **B** · "offer evening classes instead."<br>*Türkçesi:* Laura bundan sonra ne yapmak istiyor? → İnsanlara ekmek yapmayı öğretmek
 
 </details>
 
@@ -537,31 +591,31 @@ C) stopped the electric cooling
 <details>
 <summary>Dinleme metni (çözdükten sonra aç)</summary>
 
-Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance comes out of the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.
+Narrator: On a frozen island between Norway and the North Pole, a narrow concrete entrance comes out of the side of a mountain. Behind it, a tunnel leads more than one hundred metres into the rock. This is the Svalbard Global Seed Vault, and it protects something more valuable than gold: the seeds of the plants we eat.<br>*Anlatıcı: Norveç ile Kuzey Kutbu arasındaki buzlu bir adada, bir dağın yamacından dar bir beton giriş çıkar. Arkasında, yüz metreden uzun bir tünel kayanın içine uzanır. Burası Svalbard Küresel Tohum Deposu'dur ve altından daha değerli bir şeyi korur: yediğimiz bitkilerin tohumlarını.*
 
-Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.
+Narrator: There are many seed banks around the world. They store samples so that scientists can develop plants that survive disease or dry weather. But many of these banks are at risk. Some have been destroyed by war, others by floods or fire, and sometimes the reason is as simple as a broken freezer. Svalbard was built as a backup. If a seed bank loses its collection, it can ask for its own samples back.<br>*Anlatıcı: Dünyada birçok tohum bankası var. Bilim insanları hastalığa ya da kurak havaya dayanan bitkiler geliştirebilsin diye örnekler saklarlar. Ama bu bankaların birçoğu risk altında. Bazıları savaşta, bazıları sel ya da yangında yok oldu; kimi zaman neden, bozulan bir dondurucu kadar basit. Svalbard bir yedek olarak kuruldu. Bir tohum bankası koleksiyonunu kaybederse kendi örneklerini geri isteyebilir.*
 
-Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the rock around the storage rooms stays frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.
+Narrator: Why here? The island is far from most conflicts, and the vault is well above sea level. Above all, the rock around the storage rooms stays frozen all year. The seeds are kept at minus eighteen degrees by electric cooling, but if the power failed, the rock would keep them cold for a long time.<br>*Anlatıcı: Neden burası? Ada çoğu çatışmadan uzak ve depo deniz seviyesinin epey üstünde. Hepsinden önemlisi, depo odalarının çevresindeki kaya bütün yıl donmuş kalıyor. Tohumlar elektrikli soğutmayla eksi on sekiz derecede tutulur, ama elektrik kesilse kaya onları uzun süre soğuk tutar.*
 
-Narrator: The vault opened in 2008. Today it holds more than one million samples from almost every country. The seeds do not belong to Norway, however. Each box remains the property of the country or organisation that sent it, and no one else is allowed to open it.
+Narrator: The vault opened in 2008. Today it holds more than one million samples from almost every country. The seeds do not belong to Norway, however. Each box remains the property of the country or organisation that sent it, and no one else is allowed to open it.<br>*Anlatıcı: Depo 2008'de açıldı. Bugün hemen her ülkeden bir milyondan fazla örnek barındırıyor. Ancak tohumlar Norveç'in değil. Her kutu, onu gönderen ülkenin ya da kuruluşun malı olarak kalır ve başka kimsenin açmasına izin verilmez.*
 
-Narrator: Many people expected that the vault would not be needed for a very long time. In fact, the first request came in 2015. Scientists who had worked in Syria had been forced to leave their seed bank near the city of Aleppo because of the war. They took seeds out of Svalbard, planted them in Lebanon and Morocco, and later sent new seeds back.
+Narrator: Many people expected that the vault would not be needed for a very long time. In fact, the first request came in 2015. Scientists who had worked in Syria had been forced to leave their seed bank near the city of Aleppo because of the war. They took seeds out of Svalbard, planted them in Lebanon and Morocco, and later sent new seeds back.<br>*Anlatıcı: Birçok kişi depoya çok uzun süre ihtiyaç olmayacağını düşünüyordu. Aslında ilk talep 2015'te geldi. Suriye'de çalışmış bilim insanları, savaş yüzünden Halep yakınındaki tohum bankalarını terk etmek zorunda kalmıştı. Svalbard'dan tohum aldılar, Lübnan ve Fas'ta ektiler, sonra da yeni tohumları geri gönderdiler.*
 
-Narrator: The vault itself has had problems, too. In 2016, unusually warm weather caused water to run into the entrance tunnel. No seeds were damaged, but engineers rebuilt the tunnel to make it waterproof. It was a useful reminder: even one of the safest places on earth is not completely safe from a changing climate.
+Narrator: The vault itself has had problems, too. In 2016, unusually warm weather caused water to run into the entrance tunnel. No seeds were damaged, but engineers rebuilt the tunnel to make it waterproof. It was a useful reminder: even one of the safest places on earth is not completely safe from a changing climate.<br>*Anlatıcı: Deponun kendisi de sorun yaşadı. 2016'da alışılmadık derecede sıcak hava, giriş tüneline su dolmasına yol açtı. Hiçbir tohum zarar görmedi ama mühendisler tüneli su geçirmez hâle getirmek için yeniden yaptı. Bu yararlı bir hatırlatmaydı: dünyanın en güvenli yerlerinden biri bile değişen iklimden tamamen korunmuş değil.*
 
 </details>
 
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-7. **A** · "a tunnel leads... into the rock."
-8. **C** · "as simple as a broken freezer."
-9. **A** · "Svalbard was built as a backup." Yeni bitki geliştirmek diğer bankaların işi.
-10. **C** · Üçü de söyleniyor; "Above all" en önemlisini gösterir.
-11. **C** · "Each box remains the property of the country or organisation that sent it."
-12. **B** · "Many people expected... In fact..." beklentinin tersini haber verir.
-13. **B** · "later sent new seeds back." Aleppo ayrıldıkları yer.
-14. **A** · "No seeds were damaged."
+7. **A** · "a tunnel leads... into the rock."<br>*Türkçesi:* Tohum deposu nerede bulunur? → Bir dağın içinde
+8. **C** · "as simple as a broken freezer."<br>*Türkçesi:* Konuşmacıya göre tohumlar bazen neden kaybedilir? → Ekipman bozulur.
+9. **A** · "Svalbard was built as a backup." Yeni bitki geliştirmek diğer bankaların işi.<br>*Türkçesi:* Svalbard'daki deponun ana amacı nedir? → Diğer tohum bankaları için kopya saklamak
+10. **C** · Üçü de söyleniyor; "Above all" en önemlisini gösterir.<br>*Türkçesi:* Bu adanın seçilmesinin en önemli nedeni nedir? → Tohumların çevresindeki kaya hep donmuştur.
+11. **C** · "Each box remains the property of the country or organisation that sent it."<br>*Türkçesi:* Depodaki tohumlar kime ait? → Onları gönderenlere
+12. **B** · "Many people expected... In fact..." beklentinin tersini haber verir.<br>*Türkçesi:* 2015'teki ilk tohum talebi nasıldı? → Birçok kişinin beklediğinden erken geldi.
+13. **B** · "later sent new seeds back." Aleppo ayrıldıkları yer.<br>*Türkçesi:* Suriye'de çalışmış bilim insanları ne yaptı? → Sonradan depoya yeni tohum geri gönderdiler.
+14. **A** · "No seeds were damaged."<br>*Türkçesi:* 2016'da sıcak hava neye yol açtı? → Tünele su girmesine
 
 </details>
 
@@ -610,27 +664,27 @@ C) viewers who prefer to watch alone
 <details>
 <summary>Dinleme metni (çözdükten sonra aç)</summary>
 
-Reviewer: Good evening and welcome to Screen Time. Two new series started this week, and they couldn't be more different. Let's begin with The Last Ferry, a mystery set on a small Scottish island. On the night of a storm, a ferry arrives with nobody on board. It sounds like a typical ghost story, but it isn't. The writer, Helen Marsh, says that she got the idea from a newspaper report which she read on holiday, not from a dream, as some websites claim.
+Reviewer: Good evening and welcome to Screen Time. Two new series started this week, and they couldn't be more different. Let's begin with The Last Ferry, a mystery set on a small Scottish island. On the night of a storm, a ferry arrives with nobody on board. It sounds like a typical ghost story, but it isn't. The writer, Helen Marsh, says that she got the idea from a newspaper report which she read on holiday, not from a dream, as some websites claim.<br>*Eleştirmen: İyi akşamlar, Screen Time'a hoş geldiniz. Bu hafta iki yeni dizi başladı ve birbirlerinden daha farklı olamazlardı. The Last Ferry ile başlayalım; küçük bir İskoç adasında geçen bir gizem. Fırtınalı bir gecede, içinde kimse olmayan bir feribot gelir. Sıradan bir hayalet hikâyesi gibi duruyor ama değil. Yazar Helen Marsh, fikri bazı sitelerin iddia ettiği gibi bir rüyadan değil, tatilde okuduğu bir gazete haberinden aldığını söylüyor.*
 
-Reviewer: The story moves slowly, and you will have to be patient during the first two episodes. After that, though, I simply couldn't stop watching. What makes it special is the sound: the wind, the waves, the long silences. Watch it with good headphones if you can. The only weak point is the ending, which explains too much. I would have preferred a bit of mystery.
+Reviewer: The story moves slowly, and you will have to be patient during the first two episodes. After that, though, I simply couldn't stop watching. What makes it special is the sound: the wind, the waves, the long silences. Watch it with good headphones if you can. The only weak point is the ending, which explains too much. I would have preferred a bit of mystery.<br>*Eleştirmen: Hikâye yavaş ilerliyor ve ilk iki bölümde sabırlı olmanız gerekecek. Ama ondan sonra izlemeyi bir türlü bırakamadım. Onu özel yapan şey sesi: rüzgâr, dalgalar, uzun sessizlikler. Mümkünse iyi bir kulaklıkla izleyin. Tek zayıf yanı sonu, çünkü fazla açıklıyor. Biraz gizem kalmasını tercih ederdim.*
 
-Reviewer: Next, Table for Nine, a comedy about a family who run a restaurant together. The star is Marco Bellini. You probably know him as the serious detective in City of Rain, so it's a surprise to find out how funny he can be. The jokes come quickly, and each episode is only twenty-five minutes long.
+Reviewer: Next, Table for Nine, a comedy about a family who run a restaurant together. The star is Marco Bellini. You probably know him as the serious detective in City of Rain, so it's a surprise to find out how funny he can be. The jokes come quickly, and each episode is only twenty-five minutes long.<br>*Eleştirmen: Sırada Table for Nine var; birlikte restoran işleten bir aile hakkında bir komedi. Başrolde Marco Bellini var. Onu muhtemelen City of Rain'deki ciddi dedektif olarak tanıyorsunuz, bu yüzden ne kadar komik olabildiğini görmek şaşırtıcı. Şakalar hızlı geliyor ve her bölüm yalnızca yirmi beş dakika.*
 
-Reviewer: Critics have complained that the story is not very original, and they're right: we've all seen angry chefs before. But the family feels real, probably because three of the actors are actually brothers and sisters. My children loved it, and so did my mother, which hardly ever happens.
+Reviewer: Critics have complained that the story is not very original, and they're right: we've all seen angry chefs before. But the family feels real, probably because three of the actors are actually brothers and sisters. My children loved it, and so did my mother, which hardly ever happens.<br>*Eleştirmen: Eleştirmenler hikâyenin pek özgün olmadığından yakındı ve haklılar: öfkeli aşçıları hepimiz daha önce gördük. Ama aile gerçek gibi, muhtemelen oyuncuların üçü gerçekten kardeş olduğu için. Çocuklarım bayıldı, annem de öyle; bu neredeyse hiç olmaz.*
 
-Reviewer: So, if you want something that the whole family can enjoy on a Sunday evening, choose Table for Nine. If you prefer to watch alone in the dark, take The Last Ferry.
+Reviewer: So, if you want something that the whole family can enjoy on a Sunday evening, choose Table for Nine. If you prefer to watch alone in the dark, take The Last Ferry.<br>*Eleştirmen: Yani pazar akşamı bütün ailenin keyif alacağı bir şey istiyorsanız Table for Nine'ı seçin. Karanlıkta tek başına izlemeyi tercih ediyorsanız The Last Ferry'yi alın.*
 
 </details>
 
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-15. **C** · "not from a dream, as some websites claim."
-16. **C** · "After that, though, I simply couldn't stop watching."
-17. **C** · "The only weak point is the ending."
-18. **A** · "the serious detective in City of Rain."
-19. **B** · "and they're right."
-20. **A** · "something that the whole family can enjoy."
+15. **C** · "not from a dream, as some websites claim."<br>*Türkçesi:* The Last Ferry'nin fikri nereden geldi? → Bir gazete haberinden
+16. **C** · "After that, though, I simply couldn't stop watching."<br>*Türkçesi:* Eleştirmen The Last Ferry hakkında ne diyor? → Yavaş başlıyor, sonra heyecanlı hâle geliyor.
+17. **C** · "The only weak point is the ending."<br>*Türkçesi:* Eleştirmen The Last Ferry'nin nesini BEĞENMEDİ? → Sonunu
+18. **A** · "the serious detective in City of Rain."<br>*Türkçesi:* Marco Bellini neyle tanınıyor? → Ciddi bir rolle
+19. **B** · "and they're right."<br>*Türkçesi:* Eleştirmen, Table for Nine hakkında diğer eleştirmenlerle hangi konuda aynı fikirde? → Pek özgün değil.
+20. **A** · "something that the whole family can enjoy."<br>*Türkçesi:* Eleştirmen Table for Nine'ı kime öneriyor? → Birlikte bir şey izlemek isteyen ailelere
 
 </details>
 

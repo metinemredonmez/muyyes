@@ -3,7 +3,7 @@
 .liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}.liste a{display:block;padding:12px;border:1px solid #c6d3da;border-radius:10px;text-decoration:none}.liste span{display:block;font-weight:400;font-size:15px;color:#46606f}
 fieldset{border:0;border-top:1px solid #d5dfe5;padding:14px 0 4px;margin:0;min-width:0}legend{float:left;width:100%;font-weight:650;white-space:pre-line;margin-bottom:6px}legend+*{clear:both}fieldset label{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}fieldset label:hover{background:#f0f6f5}
 label.dogru{background:#dcf3e6}label.yanlis{background:#fbe3df}.neden{margin:6px 0 10px;padding:8px 10px;background:#f4f7f9;border-radius:8px;font-size:16px}.metin{background:#f8fafb;border-left:4px solid #9bb8c4;padding:12px 14px;margin-bottom:14px}.sonuc{font-weight:650}.uyari{background:#fff4dc;padding:10px 12px;border-radius:8px}#sayac{position:sticky;top:0;background:#123755;color:white;padding:8px 14px;border-radius:0 0 10px 10px;margin-bottom:12px;z-index:1}button.kucuk{background:white;color:#07675f;font-size:15px;padding:3px 10px}.tr{background:#eef6ff;border-radius:8px;padding:8px 10px;margin:2px 0 10px;font-size:16px}[hidden]{display:none!important}</style>
-<header><small>MARMARA • İNGİLİZCE HAZIRLIK</small><h1>Testler ve 2. deneme</h1><p>Sorular özgündür, Marmara'nın sınavından alınmamıştır. Cevapların bu tarayıcıda saklanır.</p><a href="Basla.html">Çalışma defteri ve 1. deneme</a> · <a href="#">Bütün testler</a> · <a href="https://github.com/metinemredonmez/muyyes#dersler" target="_blank">Dersler</a></header>
+<header><small>MARMARA • İNGİLİZCE HAZIRLIK</small><h1>Testler ve 2. deneme</h1><p>Sorular özgündür, Marmara'nın sınavından alınmamıştır. Cevapların bu tarayıcıda saklanır.</p><a href="Basla.html">Çalışma defteri ve 1. deneme</a> · <a href="#">Bütün testler</a> · <a href="Hizli.html">Hızlı hazırlık kartları</a> · <a href="https://github.com/metinemredonmez/muyyes#dersler" target="_blank">Dersler</a></header>
 <p id="kayit" class="uyari" hidden>Bu tarayıcı cevapları saklayamıyor. Sayfayı kapatırsan ilerlemen kaybolur.</p>
 <main id="ana"></main>
 <script src="sorular.js"></script>
@@ -43,13 +43,14 @@ function soruKutusu(kayit,id,s,q,i,no,sinav){
   const anahtar=s.id+'/'+i, f=el('fieldset'), bos=/^\(\d+\)$/.test(q.kok)
   f.append(el('legend',{},no+'. '+(bos?'':q.kok)))
   q.siklar.forEach((o,j)=>{const r=el('input',{type:'radio',name:anahtar,value:j,checked:kayit.c[anahtar]===o});r.onchange=()=>{kayit.c[anahtar]=o;yaz(id,kayit)};f.append(el('label',{},r,' '+'ABCD'[j]+') '+o))})
-  if(q.tr)f.append(turkce(q.tr,sinav))
+  if(q.tr)f.append(turkce(q.tr.split(' → ')[0],sinav))
   return f
 }
 function degerlendir(kutu,s,kayit){
   let d=0,b=0
   s.sorular.forEach((q,i)=>{const f=kutu.querySelectorAll('fieldset')[i],k=q.siklar.indexOf(kayit.c[s.id+'/'+i]),c=k<0?undefined:k;if(c===q.dogru)d++;if(c===undefined)b++
     f.querySelectorAll('label').forEach((l,j)=>{l.className=j===q.dogru?'dogru':j===c?'yanlis':'';l.firstChild.disabled=true})
+    if(q.tr)f.querySelector('.tr').textContent=q.tr
     f.querySelector('.neden')?.remove();f.append(el('div',{className:'neden'},(c===q.dogru?'Doğru. ':c===undefined?'Boş. Cevap '+'ABCD'[q.dogru]+'. ':'Yanlış. Cevap '+'ABCD'[q.dogru]+'. ')+q.neden))})
   kutu.querySelector('.dinlemeMetni')?.removeAttribute('hidden')
   kutu.querySelectorAll('.trKutu').forEach(x=>x.hidden=false)

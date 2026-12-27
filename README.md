@@ -2,7 +2,7 @@
 
 **Sınav: 15 Ocak 2027 Cuma** · Baraj 60/100 · Hedef 70 · Başlangıç 28 Aralık
 
-18 günlük, günde yaklaşık 2 saatlik eğitim: 12 ders, 165 özgün soru, 2 deneme, 5 essay ve 100 kelime.
+18 günlük, günde yaklaşık 2 saatlik eğitim: 12 ders, 165 özgün soru, 2 deneme, 5 essay ve 214 hızlı hazırlık kartı. Her sorunun ve metnin Türkçesi var.
 
 > **Önce bunu hallet.** Kış sınavına girmek geçen yıl şarta bağlıydı. Yeni kayıtlı öğrenciler 29 Aralık–9 Ocak arasında katılım formu doldurdu; 1. dönem ortalamasının en az 60 olması ve devamsızlıktan kalmamak gerekiyordu. Eski kayıtlılar güz harç borcunu 7 Ocak'a kadar ödedi. ([geçen yılın duyurusu](https://ydil.marmara.edu.tr/notice/2025-2026-muyyes-kis-duyurusu)) Bu yılın duyurusu 27 Aralık'ta sitede bulunamadı. Şartları ve son tarihi [YADYO](https://ydil.marmara.edu.tr/)'ya sor.
 
@@ -33,7 +33,7 @@ Hazırlıkta okuyorsan 29–31 Aralık'ta 2. ara sınavın var. Önce ona çalı
 | 15 Oca Cum | **SINAV** | – |
 <!-- /plan -->
 
-Kelime grupları [Ders 11](dersler/11-kelime-listesi.md)'de.
+**Her gün ilk 10 dakika:** `Hizli.html` ile o günün kelime grubu ve bir bölümün kartları. Telefonda: [Hızlı hazırlık](dersler/13-hizli-hazirlik.md) ve [Ders 11](dersler/11-kelime-listesi.md).
 
 ## Dersler
 
@@ -51,11 +51,12 @@ Kelime grupları [Ders 11](dersler/11-kelime-listesi.md)'de.
 | [10](dersler/10-yazma.md) | Yazma | 5 konu, 2 örnek essay |
 | [11](dersler/11-kelime-listesi.md) | Kelime listesi | 10 grup |
 | [12](dersler/12-deneme-2.md) | 2. deneme | 60 soru + essay |
+| [Hızlı](dersler/13-hizli-hazirlik.md) | Her bölüm için kalıplar, soru kökleri ve Türkçeleri | 114 kart |
 
 ## Nasıl çalışılır
 
 - **GitHub'da:** derslere tıkla, oku, testi çöz. Cevaplar gizlidir, üstüne basınca açılır.
-- **Bilgisayarda:** Code → Download ZIP, sonra `Basla.html` (1. deneme, sayaç, essay) ve `Test.html` (bütün testler, dinleme, puan) dosyalarını tarayıcıda aç. GitHub bu iki dosyanın yalnız kodunu gösterir.
+- **Bilgisayarda:** Code → Download ZIP, sonra `Basla.html` (1. deneme, sayaç, essay) `Test.html` (bütün testler, dinleme, puan) ve `Hizli.html` (kartlar, cümle arama) dosyalarını tarayıcıda aç. GitHub bu dosyaların yalnız kodunu gösterir.
 
 ## Resmi örnekler
 

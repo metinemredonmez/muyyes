@@ -1,4 +1,4 @@
-"""sorular.txt ve PLAN'dan sorular.js'i, derslerdeki testleri, README ve Basla.html planını üretir.
+"""sorular.txt, kartlar.txt, Ders 11 ve PLAN'dan sorular.js, kartlar.js, derslerdeki testler, hızlı hazırlık dersi ve planı üretir.
 Çalıştır: python3 araclar/uret.py"""
 import html, json, pathlib, random, re
 
@@ -54,11 +54,11 @@ def oku(metin):
     kontrol(blok is None, '@son eksik'); idler = [s['id'] for s in setler]; kontrol(len(idler) == len(set(idler)), 'aynı test iki kez')
     for s in setler:
         kontrol(s['sorular'], f'soru yok: {s["id"]}')
-        kontrol(len(s['ceviri']) in (0, len(s['metin'] + s['dinle'])), f'çeviri paragraf sayısı tutmuyor: {s["id"]}')
+        kontrol(len(s['ceviri']) == len(s['metin'] + s['dinle']), f'çeviri paragraf sayısı tutmuyor: {s["id"]}')
         for i, q in enumerate(s['sorular'], 1):
             m = re.fullmatch(r'\((\d+)\)', q['kok']); kontrol(not m or int(m[1]) == i and any(f'({i}) ____' in p for p in s['metin']), f'boşluk numarası: {s["id"]} {i}')
             n = 3 if s['dinle'] else 4
-            kontrol(q['dogru'] and q['neden'] and len(q['siklar']) == n == len(set(q['siklar'])), f'{s["id"]}: {q}')
+            kontrol(q['dogru'] and q['neden'] and q['tr'] and len(q['siklar']) == n == len(set(q['siklar'])), f'{s["id"]}: {q}')
             random.Random(s['id'] + q['kok']).shuffle(q['siklar'])
             q['dogru'] = q['siklar'].index(q['dogru'])
     return setler
@@ -68,14 +68,15 @@ kacis = lambda t: html.escape(t, quote=False).replace('_', r'\_').replace('*', r
 def md(s, bas):
     c = []
     if s['metin']: c += ['\n\n'.join('> ' + kacis(p) + '\n>' for p in s['metin']).replace('\n>\n\n>', '\n>\n>').rstrip('\n>'), '']
+    if s['ceviri'] and s['metin']: c += ['<details>', '<summary>Metnin Türkçesi (önce kendin oku)</summary>', '', '\n\n'.join(kacis(p) for p in s['ceviri']), '', '</details>', '']
     cevap = []
     for i, q in enumerate(s['sorular'], bas):
         bosluk = re.fullmatch(r'\(\d+\)', q['kok'])
         kok = '' if bosluk else ' ' + '  \n'.join(kacis(x) for x in q['kok'].split('\n'))
         sik = [f'{"ABCD"[j]}) {kacis(o)}' for j, o in enumerate(q['siklar'])]
         c += [f'**{i}.** ' + ' · '.join(sik) if bosluk else f'**{i}.**{kok}\n\n' + '  \n'.join(sik), '']
-        cevap.append(f'{i}. **{"ABCD"[q["dogru"]]}** · {kacis(q["neden"])}')
-    if s['dinle']: c += ['<details>', '<summary>Dinleme metni (çözdükten sonra aç)</summary>', '', '\n\n'.join(kacis(p) for p in s['dinle']), '', '</details>', '']
+        cevap.append(f'{i}. **{"ABCD"[q["dogru"]]}** · {kacis(q["neden"])}' + (f'<br>*Türkçesi:* {kacis(q["tr"])}' if q['tr'] else ''))
+    if s['dinle']: c += ['<details>', '<summary>Dinleme metni (çözdükten sonra aç)</summary>', '', '\n\n'.join(f'{kacis(p)}<br>*{kacis(t)}*' for p, t in zip(s['dinle'], s['ceviri'])), '', '</details>', '']
     c += ['<details>', '<summary>Cevaplar ve nedenleri</summary>', '', '\n'.join(cevap), '', '</details>']
     return '\n'.join(c)
 
@@ -95,6 +96,27 @@ for f in sorted((KOK / 'dersler').glob('*.md')):
     doldur(f, r'<!-- test:([\w-]+)( start=\d+)? -->.*?<!-- /test -->', test)
 kontrol(sorted(kullanilan) == sorted(ad), f'derslerde eksik test: {set(ad) ^ set(kullanilan)}')
 
+# Hızlı hazırlık kartları: bölüm kartları kartlar.txt'den, kelimeler Ders 11'in tablolarından
+desteler = []
+for l in (KOK / 'araclar/kartlar.txt').read_text(encoding='utf-8').splitlines():
+    if not l.strip() or l.startswith('// '): continue
+    if l.startswith('## '): k, b = (x.strip() for x in l[3:].split('|')); desteler.append({'id': k, 'baslik': b, 'taktik': [], 'kartlar': []})
+    elif l.startswith('! '): desteler[-1]['taktik'].append(l[2:])
+    else:
+        a = [x.strip() for x in l.split('|')]; kontrol(len(a) == 4 and a[0] and a[1] and a[3], f'kart: {l}'); desteler[-1]['kartlar'].append(a)
+for no, b, govde in re.findall(r'^## (\d+)\. (.+?) \(.+?\)\n(.*?)(?=^## )', (KOK / 'dersler/11-kelime-listesi.md').read_text(encoding='utf-8'), re.S | re.M):
+    a = [[x.strip().replace('~~', '') for x in l.strip('| ').split('|')] for l in govde.splitlines() if l.startswith('| ')][1:]
+    kontrol(len(a) == 10 and all(len(x) == 3 for x in a), f'kelime grubu {no}')
+    yanlis = 'Sanılan' in govde
+    desteler.append({'id': f'kelime-{no}', 'baslik': f'{no}. {b}', 'taktik': [], 'kartlar': [[x[0], x[1], '', f'Karıştırma: {x[2]}'] if yanlis else [x[0], x[1], x[2], ''] for x in a]})
+kontrol(len(desteler) == 14, 'deste sayısı'); [kontrol(len({c[0] for c in d['kartlar']}) == len(d['kartlar']), f'aynı kart iki kez: {d["id"]}') for d in desteler]
+(KOK / 'kartlar.js').write_text('// araclar/uret.py üretir, elle değiştirme.\nconst DESTELER = ' + json.dumps(desteler, ensure_ascii=False, indent=1) + ';\n', encoding='utf-8')
+h = '# Hızlı hazırlık\n\nHer bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç). Kelimeler [Ders 11](11-kelime-listesi.md)\'de.\n'
+for d in desteler[:4]:
+    h += f'\n## {d["baslik"]}\n\n' + ''.join(f'- {t}\n' for t in d['taktik']) + '\n| İngilizce | Türkçe | Örnek ya da taktik |\n|---|---|---|\n'
+    h += ''.join(f'| **{kacis(a)}** | {kacis(b)} | {kacis(c) + "<br>" if c else ""}{kacis(e)} |\n' for a, b, c, e in d['kartlar'])
+(KOK / 'dersler/13-hizli-hazirlik.md').write_text(h, encoding='utf-8')
+
 def baglanti(m):
     hedef = DEPO + m[2] if m[2].endswith('.md') else m[2]
     return f'<a href="{hedef}" target="_blank">{m[1]}</a>'
@@ -105,4 +127,4 @@ tablo = '| Gün | Ne yapılacak | Kelime grubu |\n|---|---|---|\n' + ''.join(f'|
 n = doldur(KOK / 'README.md', r'<!-- plan -->.*?<!-- /plan -->', lambda m: f'<!-- plan -->\n{tablo}<!-- /plan -->'); kontrol(n == 1, 'README planı')
 satir = '<tr><th scope="col">Gün</th><th scope="col">Ne yapılacak</th><th scope="col">Kelime</th></tr>' + ''.join(f'<tr><th scope="row">{g}</th><td>{web(t)}</td><td>{k}</td></tr>' for g, t, k in PLAN)
 n = doldur(KOK / 'Basla.html', r'<table>.*?</table>', lambda m: f'<table>{satir}</table>'); kontrol(n == 1, 'Basla planı')
-print(len(setler), 'test,', sum(len(s['sorular']) for s in setler), 'soru; doğru şık dağılımı', [sum(q['dogru'] == i for s in setler for q in s['sorular']) for i in range(4)])
+print(len(desteler), 'deste,', sum(len(d['kartlar']) for d in desteler), 'kart;', len(setler), 'test,', sum(len(s['sorular']) for s in setler), 'soru; doğru şık dağılımı', [sum(q['dogru'] == i for s in setler for q in s['sorular']) for i in range(4)])

@@ -117,18 +117,18 @@ D) as well as
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **D** · Boşluktan sonra tam cümle (özne + fiil) var ve zıtlık gerekiyor: although.
-2. **A** · Boşluktan sonra cümle değil isim var. Zıtlık + isim/Ving: despite / in spite of.
-3. **A** · "heavy snow" isim grubu: because of. Cümle gelseydi because olurdu.
-4. **D** · unless = if not. "Düzenli çalışmazsan geçemezsin."
-5. **B** · in case: olur da, önlem için.
-6. **D** · Amaç + özne + modal: so that. "in order to"dan sonra V1 gelir.
-7. **C** · İki ayrı cümle arasında zıtlık: However + virgül.
-8. **A** · whereas / while: iki kişiyi ya da şeyi karşılaştırır.
-9. **D** · such + (a/an) + sıfat + isim + that.
-10. **D** · so + sıfat + that. İsim yoksa such kullanılmaz.
-11. **C** · İkinci cümle birincinin sonucu: as a result / therefore / consequently.
-12. **A** · as long as / provided that: şartıyla.
+1. **D** · Boşluktan sonra tam cümle (özne + fiil) var ve zıtlık gerekiyor: although.<br>*Türkçesi:* Hava berbat olmasına rağmen gezinin tadını çıkardık.
+2. **A** · Boşluktan sonra cümle değil isim var. Zıtlık + isim/Ving: despite / in spite of.<br>*Türkçesi:* Deneyimsizliğine rağmen işi aldı.
+3. **A** · "heavy snow" isim grubu: because of. Cümle gelseydi because olurdu.<br>*Türkçesi:* Uçuş yoğun kar yağışı yüzünden iptal edildi.
+4. **D** · unless = if not. "Düzenli çalışmazsan geçemezsin."<br>*Türkçesi:* Düzenli çalışmazsan sınavı geçemezsin.
+5. **B** · in case: olur da, önlem için.<br>*Türkçesi:* Daha sonra yağmur yağar diye yanına şemsiye al.
+6. **D** · Amaç + özne + modal: so that. "in order to"dan sonra V1 gelir.<br>*Türkçesi:* Bebeği uyandırmamak için alçak sesle konuştu.
+7. **C** · İki ayrı cümle arasında zıtlık: However + virgül.<br>*Türkçesi:* Şehirde yaşamak pahalı. Ancak şehir mükemmel iş fırsatları sunuyor.
+8. **A** · whereas / while: iki kişiyi ya da şeyi karşılaştırır.<br>*Türkçesi:* Erkek kardeşim kalabalık yerleri çok sever, bense sakin yerleri tercih ederim.
+9. **D** · such + (a/an) + sıfat + isim + that.<br>*Türkçesi:* Başı o kadar kötü ağrıyordu ki dikkatini toplayamadı.
+10. **D** · so + sıfat + that. İsim yoksa such kullanılmaz.<br>*Türkçesi:* Çorba o kadar tuzluydu ki kimse içemedi.
+11. **C** · İkinci cümle birincinin sonucu: as a result / therefore / consequently.<br>*Türkçesi:* Fiyatlar arttı; bunun sonucunda birçok aile harcamalarını kıstı.
+12. **A** · as long as / provided that: şartıyla.<br>*Türkçesi:* Altıdan önce geri getirmen şartıyla arabamı ödünç alabilirsin.
 
 </details>
 

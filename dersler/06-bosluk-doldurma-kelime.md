@@ -37,6 +37,13 @@ Bağlaç, miktar (much, a few), zaman ve modal, anlamca doğru isim, edatlı kal
 
 > Most adults need between seven and eight hours of sleep, (1) \_\_\_\_ many people get far less. Scientists have found that a lack of sleep has a negative (2) \_\_\_\_ on memory and concentration. When we sleep, the brain organises the information it has (3) \_\_\_\_ in during the day. (4) \_\_\_\_ we sleep too little, this process is interrupted and we forget things more easily. Sleep is also important (5) \_\_\_\_ our physical health. People who regularly sleep less than six hours are more (6) \_\_\_\_ to catch colds. One common reason for poor sleep is the use of phones in bed, because the light (7) \_\_\_\_ screens tells the brain that it is still daytime. Experts therefore advise people to (8) \_\_\_\_ off their devices an hour before bedtime. It is also a good idea to go to bed (9) \_\_\_\_ the same time every night. If you follow this advice, you will probably feel much (10) \_\_\_\_ in the morning.
 
+<details>
+<summary>Metnin Türkçesi (önce kendin oku)</summary>
+
+Çoğu yetişkinin yedi ile sekiz saat arası uykuya ihtiyacı vardır, ama birçok insan çok daha az uyur. Bilim insanları uyku eksikliğinin hafıza ve konsantrasyon üzerinde olumsuz etkisi olduğunu buldu. Uyurken beyin, gün boyunca aldığı bilgileri düzenler. Çok az uyursak bu süreç kesintiye uğrar ve bazı şeyleri daha kolay unuturuz. Uyku beden sağlığımız için de önemlidir. Düzenli olarak altı saatten az uyuyan insanların üşütme olasılığı daha yüksektir. Kötü uykunun yaygın bir nedeni yatakta telefon kullanmaktır, çünkü ekranlardan gelen ışık beyne hâlâ gündüz olduğunu söyler. Bu yüzden uzmanlar insanlara yatmadan bir saat önce cihazlarını kapatmalarını önerir. Her gece aynı saatte yatmak da iyi bir fikirdir. Bu tavsiyeye uyarsan sabahları muhtemelen kendini çok daha iyi hissedersin.
+
+</details>
+
 **1.** A) so · B) but · C) because · D) unless
 
 **2.** A) cause · B) affect · C) reason · D) effect
@@ -60,16 +67,16 @@ Bağlaç, miktar (much, a few), zaman ve modal, anlamca doğru isim, edatlı kal
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **B** · "Gerekiyor ama çok daha az uyuyorlar": zıtlık.
-2. **D** · have an effect on: üzerinde etkisi olmak. "affect" fiildir.
-3. **A** · take in information: bilgiyi almak, özümsemek.
-4. **B** · Koşul: çok az uyursak süreç bozulur.
-5. **B** · important for: için önemli.
-6. **B** · be likely to + V1: olasılığı yüksek olmak. "possible" kişi öznesiyle bu kalıpta kullanılmaz.
-7. **B** · the light from screens: ekranlardan gelen ışık.
-8. **C** · switch off: kapatmak. take off çıkarmak/havalanmak, put off ertelemek.
-9. **B** · at the same time: aynı saatte.
-10. **C** · much + karşılaştırma: much better.
+1. **B** · "Gerekiyor ama çok daha az uyuyorlar": zıtlık.<br>*Türkçesi:* but = ama
+2. **D** · have an effect on: üzerinde etkisi olmak. "affect" fiildir.<br>*Türkçesi:* have an effect on = üzerinde etkisi olmak
+3. **A** · take in information: bilgiyi almak, özümsemek.<br>*Türkçesi:* take in information = bilgi almak, özümsemek
+4. **B** · Koşul: çok az uyursak süreç bozulur.<br>*Türkçesi:* if = eğer
+5. **B** · important for: için önemli.<br>*Türkçesi:* important for = için önemli
+6. **B** · be likely to + V1: olasılığı yüksek olmak. "possible" kişi öznesiyle bu kalıpta kullanılmaz.<br>*Türkçesi:* be likely to + V1 = -mesi olası olmak
+7. **B** · the light from screens: ekranlardan gelen ışık.<br>*Türkçesi:* the light from screens = ekranlardan gelen ışık
+8. **C** · switch off: kapatmak. take off çıkarmak/havalanmak, put off ertelemek.<br>*Türkçesi:* switch off = kapatmak
+9. **B** · at the same time: aynı saatte.<br>*Türkçesi:* at the same time = aynı saatte
+10. **C** · much + karşılaştırma: much better.<br>*Türkçesi:* much better = çok daha iyi
 
 </details>
 
@@ -80,6 +87,13 @@ Bağlaç, miktar (much, a few), zaman ve modal, anlamca doğru isim, edatlı kal
 <!-- test:bosluk2 -->
 
 > In recent years, urban gardens (1) \_\_\_\_ popular in many large cities. People who live in flats (2) \_\_\_\_ have a garden of their own, so they share a piece of land with their neighbours. Each member is responsible (3) \_\_\_\_ a small area (4) \_\_\_\_ they can grow vegetables, herbs or flowers. These gardens do more than (5) \_\_\_\_ fresh food. They also bring together people who would never have met (6) \_\_\_\_. In addition, children who (7) \_\_\_\_ up in the city learn where their food comes from. Of course, there are some problems. Land in city centres is expensive, and some gardens (8) \_\_\_\_ to close because the owners wanted to build offices. (9) \_\_\_\_ these difficulties, the number of urban gardens continues to grow, and many city councils now (10) \_\_\_\_ them with money and equipment.
+
+<details>
+<summary>Metnin Türkçesi (önce kendin oku)</summary>
+
+Son yıllarda şehir bahçeleri birçok büyük şehirde popüler oldu. Apartman dairesinde yaşayanların kendi bahçesi nadiren olur, bu yüzden komşularıyla bir arazi parçasını paylaşırlar. Her üye, sebze, ot ya da çiçek yetiştirebileceği küçük bir alandan sorumludur. Bu bahçeler taze yiyecek sağlamaktan fazlasını yapar. Başka türlü asla tanışmayacak insanları da bir araya getirir. Ayrıca şehirde büyüyen çocuklar yiyeceklerinin nereden geldiğini öğrenir. Elbette bazı sorunlar da var. Şehir merkezlerinde arazi pahalıdır ve sahipleri ofis yapmak istediği için bazı bahçeler kapanmak zorunda kaldı. Bu zorluklara rağmen şehir bahçelerinin sayısı artmaya devam ediyor ve birçok belediye artık onları para ve malzemeyle destekliyor.
+
+</details>
 
 **1.** A) have become · B) are become · C) became · D) had become
 
@@ -104,16 +118,16 @@ Bağlaç, miktar (much, a few), zaman ve modal, anlamca doğru isim, edatlı kal
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **A** · "In recent years" → present perfect.
-2. **A** · Bahçeleri olmadığı için ortak alan kullanıyorlar: rarely (nadiren).
-3. **A** · responsible for: -den sorumlu.
-4. **D** · Yer + tam cümle: where.
-5. **B** · do more than + V1: yapmaktan fazlasını yapmak.
-6. **A** · otherwise: başka türlü, yoksa.
-7. **B** · grow up: büyümek. bring up: büyütmek (nesne ister).
-8. **C** · Boşluktan sonra "to" var: have had to. must, should, can'den sonra "to" gelmez.
-9. **B** · "these difficulties" isim grubu + zıtlık: despite.
-10. **A** · support sb with: ile desteklemek.
+1. **A** · "In recent years" → present perfect.<br>*Türkçesi:* have become popular = popüler oldu
+2. **A** · Bahçeleri olmadığı için ortak alan kullanıyorlar: rarely (nadiren).<br>*Türkçesi:* rarely = nadiren
+3. **A** · responsible for: -den sorumlu.<br>*Türkçesi:* responsible for = -den sorumlu
+4. **D** · Yer + tam cümle: where.<br>*Türkçesi:* where = (yer için) orada, -dığı yer
+5. **B** · do more than + V1: yapmaktan fazlasını yapmak.<br>*Türkçesi:* do more than provide = sağlamaktan fazlasını yapmak
+6. **A** · otherwise: başka türlü, yoksa.<br>*Türkçesi:* otherwise = başka türlü, yoksa
+7. **B** · grow up: büyümek. bring up: büyütmek (nesne ister).<br>*Türkçesi:* grow up = büyümek
+8. **C** · Boşluktan sonra "to" var: have had to. must, should, can'den sonra "to" gelmez.<br>*Türkçesi:* have had to close = kapanmak zorunda kaldı
+9. **B** · "these difficulties" isim grubu + zıtlık: despite.<br>*Türkçesi:* despite these difficulties = bu zorluklara rağmen
+10. **A** · support sb with: ile desteklemek.<br>*Türkçesi:* support = desteklemek
 
 </details>
 
@@ -196,16 +210,16 @@ D) interest
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **D** · turn down: reddetmek.
-2. **A** · look forward to + Ving. Buradaki "to" edattır.
-3. **A** · protect: korumak. prevent: önlemek (kötü bir şeyi).
-4. **C** · good at + Ving: -de iyi.
-5. **B** · run out of: bitmek, tükenmek.
-6. **D** · take measures: önlem almak.
-7. **C** · apologise for + Ving (neden), apologise to + kişi.
-8. **B** · hand in: teslim etmek.
-9. **B** · depend on: -e bağlı olmak.
-10. **A** · pay attention to: dikkat etmek. (take care, take notice)
+1. **D** · turn down: reddetmek.<br>*Türkçesi:* Müdür teklifimizi çok düşük olduğu için reddetti.
+2. **A** · look forward to + Ving. Buradaki "to" edattır.<br>*Türkçesi:* Gelecek hafta seni görmeyi dört gözle bekliyorum.
+3. **A** · protect: korumak. prevent: önlemek (kötü bir şeyi).<br>*Türkçesi:* Halk sağlığını korumak için restoranlarda sigara yasaklandı.
+4. **C** · good at + Ving: -de iyi.<br>*Türkçesi:* Sorun çözmede çok iyidir.
+5. **B** · run out of: bitmek, tükenmek.<br>*Türkçesi:* Sütümüz bitti, bu yüzden markete gidiyorum.
+6. **D** · take measures: önlem almak.<br>*Türkçesi:* Hükümet trafiği azaltmak için yeni önlemler aldı.
+7. **C** · apologise for + Ving (neden), apologise to + kişi.<br>*Türkçesi:* Geç kaldığı için özür diledi.
+8. **B** · hand in: teslim etmek.<br>*Türkçesi:* Öğretmen ödevlerimizi cumaya kadar teslim etmemizi istedi.
+9. **B** · depend on: -e bağlı olmak.<br>*Türkçesi:* Kasabamız turizme bağlı.
+10. **A** · pay attention to: dikkat etmek. (take care, take notice)<br>*Türkçesi:* Trafik levhalarına dikkat etmelisin.
 
 </details>
 

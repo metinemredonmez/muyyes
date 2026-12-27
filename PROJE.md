@@ -11,6 +11,8 @@ Kişisel sınav çalışma deposu. Sunucu, hesap ve yönetim paneli yok; her şe
 | 165 özgün soru | `araclar/sorular.txt` | Hazır |
 | 1. deneme (resmi örnek), sayaç, essay alanı | `Basla.html` | Hazır |
 | Konu testleri, 2. deneme, dinleme, puan | `Test.html` | Hazır |
+| Türkçe anlamlar (165 soru, 49 paragraf) | `araclar/sorular.txt` | Hazır |
+| Hızlı hazırlık kartları ve cümle arama | `Hizli.html`, `araclar/kartlar.txt` | Hazır |
 | Kaynaklar | `KAYNAKLAR.md` | 27 Aralık 2026'da tarandı |
 
 Soru ya da plan değişince: `python3 araclar/uret.py`

@@ -155,20 +155,20 @@ D) He grew up
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **A** · Type 2 (hayali şimdi): If + past, would + V1. "If I were you" kalıptır.
-2. **C** · Type 3 (geçmişte olmadı): If + had V3, would have + V3.
-3. **D** · Type 0 (genel doğru): iki taraf da present. Su ısıtılır, bu yüzden passive.
-4. **B** · Şimdiki durum için dilek: wish + past simple.
-5. **C** · Köprü yapmaz, yapılır: passive. "in 1890" belli tarih: past simple passive.
-6. **D** · Şu anda yapılıyor: am/is/are being + V3.
-7. **C** · Boşluktan sonra ona ait bir isim (car) var: whose.
-8. **A** · Virgüllü (ek bilgi) cümlede "that" kullanılmaz. Hemen fiil geldiği için "where" de olmaz.
-9. **D** · Yer + tam cümle (we first met): where.
-10. **C** · Dolaylı soruda soru düzeni kalkar: özne + fiil.
-11. **D** · Dolaylı anlatımda zaman genellikle bir geri gider: sent → had sent. "yesterday" → "the day before".
-12. **C** · Başkasına yaptırmak: have + nesne + V3.
-13. **D** · People say that he is... = He is said to be... Zaman aynı kalır; "was said to have been" geçmişi anlatır.
-14. **B** · Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).
+1. **A** · Type 2 (hayali şimdi): If + past, would + V1. "If I were you" kalıptır.<br>*Türkçesi:* Senin yerinde olsam teklifi kabul ederdim.
+2. **C** · Type 3 (geçmişte olmadı): If + had V3, would have + V3.<br>*Türkçesi:* Evden daha erken çıkmış olsaydı treni kaçırmazdı.
+3. **D** · Type 0 (genel doğru): iki taraf da present. Su ısıtılır, bu yüzden passive.<br>*Türkçesi:* Su deniz seviyesinde 100 °C'ye ısıtılırsa kaynar.
+4. **B** · Şimdiki durum için dilek: wish + past simple.<br>*Türkçesi:* Keşke okumak için daha çok vaktim olsa ama her gün çalışıyorum.
+5. **C** · Köprü yapmaz, yapılır: passive. "in 1890" belli tarih: past simple passive.<br>*Türkçesi:* Eski köprü 1890'da bir Fransız mühendis tarafından inşa edildi.
+6. **D** · Şu anda yapılıyor: am/is/are being + V3.<br>*Türkçesi:* Rapor şu anda yazılıyor, bu yüzden henüz okuyamazsın.
+7. **C** · Boşluktan sonra ona ait bir isim (car) var: whose.<br>*Türkçesi:* Arabası çalınan kadın polisi aradı.
+8. **A** · Virgüllü (ek bilgi) cümlede "that" kullanılmaz. Hemen fiil geldiği için "where" de olmaz.<br>*Türkçesi:* Kalesiyle ünlü olan memleketim çok sayıda turist çeker.
+9. **D** · Yer + tam cümle (we first met): where.<br>*Türkçesi:* Burası ilk tanıştığımız kafe.
+10. **C** · Dolaylı soruda soru düzeni kalkar: özne + fiil.<br>*Türkçesi:* Bana nerede yaşadığımı sordu.
+11. **D** · Dolaylı anlatımda zaman genellikle bir geri gider: sent → had sent. "yesterday" → "the day before".<br>*Türkçesi:* Bana e-postayı bir önceki gün gönderdiğini söyledi.
+12. **C** · Başkasına yaptırmak: have + nesne + V3.<br>*Türkçesi:* Bilgisayarı kendim tamir edemiyorum, bu yüzden tamir ettireceğim.
+13. **D** · People say that he is... = He is said to be... Zaman aynı kalır; "was said to have been" geçmişi anlatır.<br>*Türkçesi:* İnsanlar onun çok zengin olduğunu söylüyor.
+14. **B** · Özneler aynıysa cümle kısalır: Having + V3 (önce büyüdü, sonra şehre geldi).<br>*Türkçesi:* Küçük bir köyde büyüdüğü için şehrin gürültüsüne alışık değildi.
 
 </details>
 

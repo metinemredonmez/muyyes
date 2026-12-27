@@ -129,18 +129,18 @@ D) travelled
 <details>
 <summary>Cevaplar ve nedenleri</summary>
 
-1. **C** · "By the time + past simple" varsa önce biten iş past perfect olur (had + V3).
-2. **B** · "for three weeks now", hâlâ sürüyor: present perfect continuous.
-3. **A** · Süren iş past continuous, onu bölen kısa olay past simple.
-4. **B** · "since 2020" bugüne kadar demektir: present perfect. "The number of" tekil fiil alır.
-5. **B** · "This time next week" o anda sürüyor olacak iş: future continuous.
-6. **C** · "By + gelecek zaman" o tarihe kadar bitmiş olacak iş: future perfect.
-7. **D** · Geçmişteki bir andan önce süren iş: past perfect continuous.
-8. **A** · Genel doğru: present simple.
-9. **C** · "ten minutes ago" geçmişte belli bir an ve iş bitmiş: past simple. Present perfect "ago" ile kullanılmaz.
-10. **D** · Zaman cümleciğinde (when, as soon as, until, before, after) gelecek anlamında bile "will" gelmez.
-11. **D** · "used to + V1" bırakılmış eski alışkanlık. "be used to + Ving" alışkın olmak.
-12. **B** · "It is the first time..." kalıbı present perfect ister. "It was the first time..." olsaydı past perfect olurdu.
+1. **C** · "By the time + past simple" varsa önce biten iş past perfect olur (had + V3).<br>*Türkçesi:* Biz sinemaya varana kadar film çoktan başlamıştı.
+2. **B** · "for three weeks now", hâlâ sürüyor: present perfect continuous.<br>*Türkçesi:* Üç haftadır her akşam bu kitabı okuyorum ve hâlâ bitirmedim.
+3. **A** · Süren iş past continuous, onu bölen kısa olay past simple.<br>*Türkçesi:* Kız kardeşim akşam yemeğini hazırlarken ışıklar aniden söndü.
+4. **B** · "since 2020" bugüne kadar demektir: present perfect. "The number of" tekil fiil alır.<br>*Türkçesi:* Evden çalışan insanların sayısı 2020'den beri hızla arttı.
+5. **B** · "This time next week" o anda sürüyor olacak iş: future continuous.<br>*Türkçesi:* Gelecek hafta bu saatlerde Antalya'da bir plajda uzanıyor olacağız.
+6. **C** · "By + gelecek zaman" o tarihe kadar bitmiş olacak iş: future perfect.<br>*Türkçesi:* Şirket gelecek yılın sonuna kadar elliden fazla yeni mağaza açmış olacak.
+7. **D** · Geçmişteki bir andan önce süren iş: past perfect continuous.<br>*Türkçesi:* Öğretmen sonunda içeri girdiğinde öğrenciler neredeyse yarım saattir bekliyordu, bu yüzden sıkılmışlardı.
+8. **A** · Genel doğru: present simple.<br>*Türkçesi:* Su dağlarda, deniz seviyesine göre daha düşük sıcaklıkta kaynar.
+9. **C** · "ten minutes ago" geçmişte belli bir an ve iş bitmiş: past simple. Present perfect "ago" ile kullanılmaz.<br>*Türkçesi:* Üzgünüm ama müdür on dakika önce ofisinden ayrıldı.
+10. **D** · Zaman cümleciğinde (when, as soon as, until, before, after) gelecek anlamında bile "will" gelmez.<br>*Türkçesi:* Sonuçları alır almaz lütfen beni ara.
+11. **D** · "used to + V1" bırakılmış eski alışkanlık. "be used to + Ving" alışkın olmak.<br>*Türkçesi:* Büyükbabam gençken işe bisikletle giderdi ama şimdi otobüse biniyor.
+12. **B** · "It is the first time..." kalıbı present perfect ister. "It was the first time..." olsaydı past perfect olurdu.<br>*Türkçesi:* Bu, onun yurt dışına ilk kez tek başına çıkışı.
 
 </details>
 
