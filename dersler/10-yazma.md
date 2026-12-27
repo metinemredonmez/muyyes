@@ -61,7 +61,7 @@ Kalıp iskelettir, not getiren şey aradaki **senin** cümlelerindir. Hazır par
 
 ## Kendine puan ver
 
-Marmara puanlama ölçütünü yayımlamıyor. Bu tablo tahmini bir rehberdir.
+Bu sınav için resmî bir puanlama tablosu doğrulanamadı. Aşağıdaki tabloyla dört ölçütün puanını toplayarak 100 üzerinden tahmini bir not verebilirsin.
 
 | Ölçüt | 25 | 15 | 5 |
 |---|---|---|---|
@@ -74,11 +74,11 @@ Marmara puanlama ölçütünü yayımlamıyor. Bu tablo tahmini bir rehberdir.
 
 | Gün | Konu |
 |---|---|
-| 28 Aralık | Do you think that school uniforms are necessary? (`Writing.pdf`) |
-| 2 Ocak | What are the causes and/or effects of global warming? (`Writing.pdf`) |
-| 7 Ocak | Should universities allow students to use AI tools in coursework? |
-| 10 Ocak | 2. denemedeki iki konudan biri |
-| 13 Ocak | Do the advantages of online learning outweigh its disadvantages? |
+| 28 Aralık | Do you think that school uniforms are necessary? Discuss your opinion.<br>Sence okul üniforması gerekli mi? Görüşünü gerekçeleriyle açıkla. (`Writing.pdf`) |
+| 2 Ocak | What are the causes and/or effects of global warming?<br>Küresel ısınmanın nedenleri, sonuçları ya da her ikisi nelerdir? (`Writing.pdf`) |
+| 7 Ocak | Should universities allow students to use AI tools in coursework? Give reasons and examples.<br>Üniversiteler öğrencilerin ders çalışmalarında yapay zekâ araçları kullanmasına izin vermeli mi? Gerekçelerini ve örneklerini ver. |
+| 10 Ocak | [2. denemedeki iki konudan biri](12-deneme-2.md#writing-50-dk-en-az-250-kelime) |
+| 13 Ocak | Do the advantages of online learning outweigh its disadvantages?<br>Çevrimiçi eğitimin avantajları dezavantajlarından daha mı ağır basıyor? |
 
 ## Örnek essay'ler
 
@@ -99,6 +99,18 @@ Some people believe that uniforms prevent young people from expressing themselve
 In conclusion, although uniforms limit personal choice for a few hours a day, their benefits are greater. They make schools fairer and mornings simpler, and for these reasons I believe that they should be kept.
 <!-- /essay -->
 
+**Türkçesi**
+
+Birçok ülkede öğrenciler okulda aynı kıyafetleri giyerken bazı ülkelerde ne giyeceklerine kendileri karar verebilir. Bazı insanlar üniformaları eski moda bulur. Bence okul üniforması gereklidir çünkü öğrenciler üzerindeki toplumsal baskıyı azaltır ve ailelerin günlük hayatını kolaylaştırır.
+
+İlk neden, üniformanın gelir farklarını daha az görünür kılmasıdır. Gençler çoğu zaman birbirlerini kıyafetlerine göre değerlendirir. Tanınmış markaları almaya gücü yetmeyenler kendilerini dışlanmış hissedebilir. Herkes aynı sade gömlek ve pantolonu giydiğinde bu baskı azalır. Örneğin anne babası işini kaybetmiş bir öğrenci, geçen yılki ayakkabılarını neden giydiğini açıklamak zorunda kalmaz. Böylece derslerine ve arkadaşlarına odaklanabilir.
+
+Diğer önemli neden, üniformanın zamandan ve paradan tasarruf sağlamasıdır. Üniforma olmadığında öğrenciler pek çok farklı kıyafete ihtiyaç duyar. Her sabah aralarından birini seçmek evde tartışmalara yol açabilir. Üniforma bu sorunu çözer. Annem, neredeyse iki yıl boyunca haftada beş gün giydiğim için üniformamın dolabımdaki en hesaplı kıyafet olduğunu söylerdi.
+
+Bazıları üniformanın gençlerin kendilerini ifade etmelerini engellediğini düşünüyor. Bu anlaşılır bir kaygı. Ancak giyim, kim olduğumuzu göstermenin yollarından yalnızca biri. Öğrenciler kişiliklerini müzik, spor, sanat ve sınıfta paylaştıkları fikirlerle de ifade edebilir. Üstelik okuldan sonra ve hafta sonları istediklerini giymekte özgürler.
+
+Sonuç olarak üniformalar günde birkaç saatliğine kişisel tercihleri sınırlasa da yararları daha ağır basıyor. Okulları daha adil hâle getiriyor ve sabahları işleri kolaylaştırıyor. Bu nedenlerle üniforma uygulamasının sürmesi gerektiğine inanıyorum.
+
 </details>
 
 <details>
@@ -115,6 +127,18 @@ Fortunately, the situation is not hopeless. Governments can invest in solar and 
 
 In conclusion, global warming is largely caused by burning fossil fuels and cutting down forests, and it threatens both human life and nature. If we do not act now, the next generation will have to pay a much higher price.
 <!-- /essay -->
+
+**Türkçesi**
+
+Dünya’nın ortalama sıcaklığı artıyor. Bilim insanları bunun başlıca sorumlusunun insan faaliyetleri olduğu konusunda hemfikir. Bu yazıda küresel ısınmanın iki temel nedenini ve insanlar ile doğa üzerindeki ciddi etkilerini ele alacağım.
+
+Küresel ısınmanın başlıca nedenlerinden biri kömür, petrol ve doğal gaz kullanımıdır. Elektrik üretmek, evlerimizi ısıtmak ve arabalarımızı çalıştırmak için bu yakıtları yakarız. Yandıklarında ısıyı atmosferde tutan karbondioksit açığa çıkar. Bir diğer neden ormanların yok edilmesidir. Ağaçlar karbondioksiti emer. Bu yüzden tarım veya inşaat amacıyla geniş ormanlık alanlar temizlendiğinde bu gazın daha büyük bir kısmı havada kalır. Başka bir deyişle hem daha fazla karbondioksit üretiyor hem de onu ortamdan uzaklaştırabilecek unsurlardan birini yok ediyoruz.
+
+Etkiler şimdiden dünyanın her yerinde görülüyor. Buzlar eridikçe deniz seviyesi yükseliyor ve kıyıya yakın yaşayanlar evlerini kaybetme tehlikesiyle karşılaşıyor. Ayrıca aşırı hava olayları giderek yaygınlaşıyor. Örneğin Türkiye’de yazlar daha sıcak geçmeye başladı. Uzun kurak dönemler hem tarımı hem de orman yangınlarını kontrol altına almayı zorlaştırıyor. Bu da gıda fiyatlarını artırıyor ve fiyat artışlarından en çok yoksul aileler etkileniyor. Hayvanlar da zarar görüyor çünkü birçoğu yeni koşullara yeterince hızlı uyum sağlayamıyor.
+
+Neyse ki durum umutsuz değil. Hükûmetler güneş ve rüzgâr enerjisine yatırım yapabilir. Bireyler de toplu taşıma kullanabilir, daha az yiyecek israf edebilir ve evde elektrik tasarrufu yapabilir.
+
+Sonuç olarak küresel ısınmanın büyük ölçüde fosil yakıtların yakılmasından ve ormanların kesilmesinden kaynaklandığını söyleyebiliriz. Bu durum hem insan hayatını hem de doğayı tehdit ediyor. Şimdi harekete geçmezsek gelecek nesil çok daha ağır bir bedel ödemek zorunda kalacak.
 
 </details>
 

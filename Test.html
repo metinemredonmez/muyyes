@@ -137,7 +137,7 @@ function deneme(){
   const isle=()=>{clearInterval(tik);const f=()=>{const t=Math.max(0,Math.ceil((son-Date.now())/1000));say.textContent=t?Math.floor(t/60)+':'+String(t%60).padStart(2,'0')+' kaldı · Use of English 20 dk, Reading 40 dk':'Süre bitti, Listening’e geç';bs.disabled=t>0;if(!t)clearInterval(tik)};tik=setInterval(f,500);f()}
   bs.onclick=()=>{sureyiKaydet(Date.now()+36e5);isle()}
   ana.append(say,el('section',{},el('h2',{},'2. deneme'),el('p',{},'1. Önce Writing: 50 dakika, en az 250 kelime. Sayaç ve kelime sayacı için ',el('a',{href:'Basla.html',target:'_blank'},'çalışma defterini'),' aç. Bir konu seç:'),
-    el('ul',{},el('li',{},'Some people think that university students should work part-time while they are studying. Do you agree or disagree?'),el('li',{},'What are the causes and/or effects of stress among young people?')),
+    el('ul',{},el('li',{},el('span',{lang:'en'},'Some people think that university students should work part-time while they are studying. Do you agree or disagree?'),turkce('Bazıları üniversite öğrencilerinin okurken yarı zamanlı çalışması gerektiğini düşünüyor. Bu görüşe katılıyor musun?',false)),el('li',{},el('span',{lang:'en'},'What are the causes and/or effects of stress among young people?'),turkce('Gençlerde stresin nedenleri, sonuçları ya da her ikisi nelerdir?',false))),
     el('p',{},'2. Sonra Use of English ve Reading: 60 dakika. 3. En son Listening. Sınavda Listening başlayınca geri dönülmez.'),bs))
   const kutular=[]
   for(const [ad1,idler] of DENEME){let no=1;for(const id of idler){const s=ad[id],k=testKutusu(kayit,'deneme2',s,no,true);no+=s.sorular.length;kutular.push([ad1,s,k]);ana.append(k)}}

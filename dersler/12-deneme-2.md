@@ -10,8 +10,8 @@ En iyisi `Test.html` sayfasında çözmek: dinleme kayıtları orada okunur ve p
 
 Bir konu seç:
 
-- Some people think that university students should work part-time while they are studying. Do you agree or disagree?
-- What are the causes and/or effects of stress among young people?
+- Some people think that university students should work part-time while they are studying. Do you agree or disagree?<br>Bazıları üniversite öğrencilerinin okurken yarı zamanlı çalışması gerektiğini düşünüyor. Bu görüşe katılıyor musun?
+- What are the causes and/or effects of stress among young people?<br>Gençlerde stresin nedenleri, sonuçları ya da her ikisi nelerdir?
 
 ## Use of English
 
