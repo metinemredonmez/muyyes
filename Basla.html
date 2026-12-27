@@ -17,9 +17,12 @@ Sınav 15 Ocak 2027 Cuma · Baraj 60/100 · Çalışma hedefi 70 · <a href="#pl
 <script>
 const names=['Use of English · s. 1–3','Reading · s. 4–9','Listening · s. 10–12'], keys=['ACBCDABCBBCDBBDACADC', 'BADCCCDCDBDBAADDACCD', 'ABCBAACBTCBCAACACBCC']
 const picks=[]
-names.forEach((n,i)=>{let box=document.createElement('section');box.innerHTML='<h2>0'+(i+2)+'　'+n+'</h2>';tests.append(box);picks[i]=[]
-for(let j=0;j<20;j++){if(i===2&&[0,6,14].includes(j)){let a=j===0?'A':j===6?'B':'C';let d=document.createElement('div');d.innerHTML=a+' • '+(j+1)+'–'+(j===0?6:j===6?14:20)+'<audio controls preload="none" src="'+a+'.mp3"></audio>';box.append(d)}
+names.forEach((n,i)=>{let box=document.createElement('section');box.innerHTML='<h2>0'+(i+2)+'　'+n+'</h2>';if(i===2)box.id='dinleme';tests.append(box);picks[i]=[]
+for(let j=0;j<20;j++){if(i===2&&[0,6,14].includes(j)){let a=j===0?'A':j===6?'B':'C';let d=document.createElement('div');d.innerHTML=a+' • '+(j+1)+'–'+(j===0?6:j===6?14:20)+'<audio controls aria-label="Kayıt '+a+'" preload="none" src="'+a+'.mp3"></audio>';box.append(d)}
 let l=document.createElement('label');l.innerText=(j+1)+' ';let s=document.createElement('select');s.add(new Option('—',''));for(let v of (i!==2?'ABCD':j===8?'TF':'ABC'))s.add(new Option(v==='T'?'True':v==='F'?'False':v,v));l.append(s);box.append(l);picks[i].push(s)}box.append(document.createElement('output'))})
+tests.addEventListener('play',e=>{
+  tests.querySelectorAll('audio').forEach(a=>{if(a!==e.target)a.pause()})
+},true)
 function grade(){if(!writing.validity.valid){result.innerText='0–100 arasında not gir.';return}let sum=0;keys.forEach((k,i)=>{let bad=[];picks[i].forEach((s,j)=>{if(s.value!==k[j])bad.push((j+1)+' → '+(k[j]==='T'?'True':k[j]))});let score=100-5*bad.length;sum+=score;tests.children[i].querySelector('output').innerText=score+'/100 • '+(bad.join(', ')||'Tümü doğru')});let need=n=>n>100?'100 puanla bile yetmiyor':Math.max(0,n);result.innerText=writing.value===''?'60 için gereken Writing puanı '+need(240-sum)+' • 70 için '+need(280-sum):writing.valueAsNumber>=0&&writing.valueAsNumber<=100?'Tahmini ortalama '+(sum+writing.valueAsNumber)/4:'0–100 arasında not gir.'}
 // İlk denemenin cevapları yalnızca bu sayfada kalır.
 tests.onchange=writing.oninput=()=>{if(result.innerText)grade()}

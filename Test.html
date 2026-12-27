@@ -1,5 +1,5 @@
 <!doctype html><html lang=tr><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>MÜYYES • Testler</title>
-<style>body{background:#edf3f6;color:#132d43;font:17px/1.55 system-ui;margin:24px auto;max-width:920px;padding:0 12px}section,header{background:white;padding:22px;border-radius:15px;margin-bottom:15px}header{background:#123755;color:white}h1,h2,h3,p{margin:0 0 12px}a{color:#08635e;font-weight:650}header a{color:#aff5de}button,input{font:inherit;padding:7px 12px;border-radius:6px;border:1px solid #789}button{background:#07675f;color:white;cursor:pointer;margin:0 6px 6px 0}button.ikinci{background:white;color:#07675f}:focus-visible{outline:3px solid #bf7000;outline-offset:2px}small{letter-spacing:1px}
+<style>audio{display:block;width:100%;margin:5px 0 12px}summary{cursor:pointer;font-weight:650}body{background:#edf3f6;color:#132d43;font:17px/1.55 system-ui;margin:24px auto;max-width:920px;padding:0 12px}section,header{background:white;padding:22px;border-radius:15px;margin-bottom:15px}header{background:#123755;color:white}h1,h2,h3,p{margin:0 0 12px}a{color:#08635e;font-weight:650}header a{color:#aff5de}button,input{font:inherit;padding:7px 12px;border-radius:6px;border:1px solid #789}button{background:#07675f;color:white;cursor:pointer;margin:0 6px 6px 0}button.ikinci{background:white;color:#07675f}:focus-visible{outline:3px solid #bf7000;outline-offset:2px}small{letter-spacing:1px}
 .liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}.liste a{display:block;padding:12px;border:1px solid #c6d3da;border-radius:10px;text-decoration:none}.liste span{display:block;font-weight:400;font-size:15px;color:#46606f}
 fieldset{border:0;border-top:1px solid #d5dfe5;padding:14px 0 4px;margin:0;min-width:0}legend{float:left;width:100%;font-weight:650;white-space:pre-line;margin-bottom:6px}legend+*{clear:both}fieldset label{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}fieldset label:hover{background:#f0f6f5}
 label.dogru{background:#dcf3e6}label.yanlis{background:#fbe3df}.neden{margin:6px 0 10px;padding:8px 10px;background:#f4f7f9;border-radius:8px;font-size:16px}.metin{background:#f8fafb;border-left:4px solid #9bb8c4;padding:12px 14px;margin-bottom:14px}.sonuc{font-weight:650}.uyari{background:#fff4dc;padding:10px 12px;border-radius:8px}#sayac{position:sticky;top:0;background:#123755;color:white;padding:8px 14px;border-radius:0 0 10px 10px;margin-bottom:12px;z-index:1}button.kucuk{background:white;color:#07675f;font-size:15px;padding:3px 10px}.tr{background:#eef6ff;border-radius:8px;padding:8px 10px;margin:2px 0 10px;font-size:16px}[hidden]{display:none!important}</style>
@@ -37,10 +37,28 @@ function yaz(id,k){
 try{localStorage.setItem('muyyes-dene','1');localStorage.removeItem('muyyes-dene')}catch{saklanmiyor()}
 const TUM=DENEME.flatMap(d=>d[1])
 
+function resmiKayitlar(){
+  const kutu=el('details',{},el('summary',{},'1. deneme · Resmî dinleme kayıtları'),
+    el('p',{},'Her kaydı iki kez dinle. ',el('a',{href:'Deneme.pdf',target:'_blank'},'Soruları aç (s. 10–12)'),
+      ' · ',el('a',{href:'Basla.html#dinleme'},'Cevapları işaretle')))
+  for(const ad of ['A · 1–6','B · 7–14','C · 15–20']){
+    const ses=el('audio',{controls:true,preload:'none',src:ad[0]+'.mp3'})
+    ses.setAttribute('aria-label',ad)
+    ses.onerror=()=>ses.replaceWith(el('p',{className:'uyari'},ad[0]+'.mp3 açılamadı. Dosyayı Test.html ile aynı klasörde tut.'))
+    kutu.append(ad,ses)
+  }
+  kutu.ontoggle=()=>{if(!kutu.open)kutu.querySelectorAll('audio').forEach(a=>a.pause())}
+  return el('section',{},kutu)
+}
+function kayitlariDuraklat(haric){
+  ana.querySelectorAll('audio').forEach(a=>{if(a!==haric)a.pause()})
+}
+ana.addEventListener('play',e=>kayitlariDuraklat(e.target),true)
 function liste(){
   const konu=SETLER.filter(s=>!s.id.startsWith('d2-')), d=el('div',{className:'liste'}), d2=oku('deneme2',TUM).puan
   for(const s of konu){const p=oku(s.id).puan;d.append(el('a',{href:'#'+s.id},s.baslik,el('span',{},s.sorular.length+' soru'+(p===null?'':' · en iyi '+p+'/100'))))}
   ana.append(el('section',{},el('h2',{},'Konu testleri'),d),
+    resmiKayitlar(),
     el('section',{},el('h2',{},'2. deneme'),el('p',{},'60 soru ve bir essay. 10 Ocak için ayrıldı, önceden açma.'),el('div',{className:'liste'},el('a',{href:'#deneme2'},'2. denemeyi aç',el('span',{},d2===null?'Use of English, Reading, Listening, Writing':'son ortalama '+d2+'/100')))))
 }
 // "Türkçesi" düğmesi. Denemede (sinav) sonuç görülene kadar gizlidir.
@@ -74,10 +92,10 @@ function dur(mesaj){oynayan++;konus?.cancel();if(aktif)aktif.textContent=mesaj||
 async function sesler(){if(!konus)return [];const al=()=>konus.getVoices().filter(v=>/^en([-_]|$)/i.test(v.lang));for(let i=0;i<10&&!al().length;i++)await new Promise(r=>setTimeout(r,150));return al()}
 const iyi=['Samantha','Daniel','Google UK English Female','Google UK English Male','Google US English','Microsoft Aria','Microsoft Guy','Microsoft Zira','Microsoft David','Kate','Serena','Arthur','Alex']
 async function dinlet(s,durum){
-  dur();const ben=oynayan,v=await sesler()
+  dur();aktif=durum;durum.textContent='İngilizce ses hazırlanıyor…'
+  const ben=oynayan,v=await sesler()
   if(ben!==oynayan)return
-  if(!v.length){durum.textContent='Bu cihazda İngilizce ses bulunamadı. Başka bir tarayıcı dene ya da Ders 9’daki kayıtları kullan.';return}
-  aktif=durum
+  if(!v.length||typeof SpeechSynthesisUtterance!=='function'){dur('Bu cihazda İngilizce ses bulunamadı. Başka bir tarayıcı dene ya da Ders 9’daki kayıtları kullan.');return}
   // macOS'taki şaka sesleri (Bells, Boing...) karışmasın: bilinen sesler yoksa yalnız cihazın varsayılan İngilizce sesi
   const bilinen=iyi.map(n=>v.find(x=>x.name.startsWith(n))).filter(Boolean), secilen=bilinen.length?bilinen.slice(0,2):[v.find(x=>x.default)||v[0]]
   const kisi=[...new Set(s.dinle.map(l=>l.split(':')[0]))], bekle=ms=>new Promise(r=>setTimeout(r,ms))
@@ -148,6 +166,6 @@ function deneme(){
   ana.append(el('section',{},el('h2',{},'Sonuç'),el('p',{},'Writing notunu Ders 10’daki tabloyla kendin ver, bilmiyorsan boş bırak. ',w),b,y,out))
   if(kayit.bitti)goster();else if(son)isle()
 }
-function ciz(){dur();clearInterval(tik);ana.replaceChildren();const h=location.hash.slice(1);acik=h;h==='deneme2'?deneme():ad[h]&&!h.startsWith('d2-')?tek(ad[h]):liste();scrollTo(0,0)}
+function ciz(){dur();kayitlariDuraklat();clearInterval(tik);ana.replaceChildren();const h=location.hash.slice(1);acik=h;h==='deneme2'?deneme():ad[h]&&!h.startsWith('d2-')?tek(ad[h]):liste();scrollTo(0,0)}
 addEventListener('hashchange',ciz);addEventListener('pagehide',()=>dur());addEventListener('storage',e=>{if(e.key==='muyyes-test-'+acik||(!acik&&e.key?.startsWith('muyyes-test-')))ciz()});ciz()
 </script></html>

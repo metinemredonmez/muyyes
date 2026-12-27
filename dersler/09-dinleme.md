@@ -10,7 +10,7 @@ Resmi örnekteki kayıtlar bir **söyleşi**, bir **belgesel** ve bir **film ele
 2. **İlk dinleme:** emin olduğunu işaretle, takıldığını geç.
 3. **İkinci dinleme:** yalnız boş kalanlara odaklan.
 4. Kaçırdığın soruda kalma, sıradakini de kaçırırsın.
-5. Sonda cevapları aktarman için 2 dakika var.
+5. Güz 2026 yönergesinde dinleme cevaplarını aktarmak için kaydın sonunda iki dakika ayrılmıştı. Kış sınavında gözetmenin ve kaydın talimatlarını izle.
 
 ## Şıktaki kelimeyi duyman yetmez
 
@@ -46,5 +46,7 @@ Bir kayıtla 25 dakika:
 | [A lecture about an experiment](https://learnenglish.britishcouncil.org/free-resources/listening/b2/lecture-about-experiment) | B2 | belgesel |
 | [Film reviews](https://learnenglish.britishcouncil.org/free-resources/listening/b2/film-reviews) | B2 | eleştiri |
 | [A digital detox podcast](https://learnenglish.britishcouncil.org/free-resources/listening/b2/digital-detox-podcast) | B2 | söyleşi |
+
+Birinci deneme için `Basla.html` veya `Test.html` listesindeki **1. deneme · Resmî dinleme kayıtları** bölümünü aç. A, B ve C dosyalarını birer kez daha oynat. Cevaplarını `Basla.html` sayfasına işaretle.
 
 İkinci denemenin üç kaydı `Test.html` içinde bilgisayar sesiyle okunur. Gerçek sınavda insan sesi olacağı için British Council kayıtlarını da mutlaka dinle.
