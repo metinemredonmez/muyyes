@@ -171,7 +171,7 @@ const DESTELER = [
   "id": "use-of-english",
   "baslik": "Use of English",
   "taktik": [
-   "20 soru, 20 dakika. Takıldığın soruya 1 dakikadan fazla verme.",
+   "Örnek sınavda 20 soru. Hedefin 20 dakika. Takıldığın soruya 1 dakikadan fazla verme.",
    "Önce boşluktan sonrasına bak: cümle mi, isim mi, fiil mi?",
    "Yakın anlam sorusunda \"oldu mu, olmadı mı?\" diye sor."
   ],
@@ -202,7 +202,7 @@ const DESTELER = [
    ],
    [
     "however",
-    "ancak (yeni cümle başlatır)",
+    "ancak (iki cümleyi tek başına bağlamaz: nokta koy)",
     "The flat is small. However, it is cheap.",
     "Daire küçük. Ancak ucuz."
    ],
@@ -220,7 +220,7 @@ const DESTELER = [
    ],
    [
     "therefore",
-    "bu yüzden (yeni cümle başlatır)",
+    "bu yüzden (iki cümleyi tek başına bağlamaz: nokta koy)",
     "He was ill. Therefore, he didn't come.",
     "Hastaydı. Bu yüzden gelmedi."
    ],
@@ -374,7 +374,7 @@ const DESTELER = [
   "id": "reading",
   "baslik": "Reading",
   "taktik": [
-   "3 metin, 20 soru, 40 dakika. Metin başına 13 dakika.",
+   "Örnek sınavda 3 metin, 20 soru. Hedefin 40 dakika, metin başına 13.",
    "Önce soruları oku, sonra metni. Doğru şık aynı şeyi başka kelimelerle söyler.",
    "all, only, always, never geçen şıktan şüphelen."
   ],
@@ -407,7 +407,7 @@ const DESTELER = [
     "It can be inferred from paragraph 4 that ...",
     "4. paragraftan ... çıkarılabilir",
     "",
-    "Yazmaz ama yazandan kesin çıkar."
+    "Doğrudan yazmaz. Metindeki ipuçlarının en güçlü desteklediği şıkkı bul."
    ],
    [
     "The writer suggests that ...",
@@ -525,9 +525,9 @@ const DESTELER = [
    ],
    [
     "take something for granted",
-    "bir şeyi sıradan görmek",
+    "bir şeyin değerini bilmemek, hep var sanmak",
     "We take clean water for granted.",
-    "Temiz suyu sıradan bir şey gibi görüyoruz."
+    "Temiz suyu hep var sanıp kıymetini bilmiyoruz."
    ],
    [
     "the consequences of",
@@ -553,9 +553,9 @@ const DESTELER = [
   "id": "listening",
   "baslik": "Listening",
   "taktik": [
-   "3 kayıt, 20 soru, her kayıt iki kez. Kayıt başlamadan soruların altını çiz.",
+   "Örnek sınavda 3 kayıt, 20 soru. Her kayıt iki kez çalınır. Kayıt başlamadan soruların altını çiz.",
    "İlk dinlemede emin olduklarını, ikincide kalanları işaretle.",
-   "but, actually, in fact duyunca dikkat: asıl cevap ondan sonra gelir."
+   "but, actually, in fact duyunca dikkat et: çoğu zaman önceki bilgiyi düzeltir."
   ],
   "kartlar": [
    [
@@ -584,7 +584,7 @@ const DESTELER = [
    ],
    [
     "Actually, ...",
-    "Aslında ... (asıl cevap geliyor)",
+    "Aslında ... (önceki bilgiyi düzeltebilir)",
     "People think I'm shy. Actually, I love parties.",
     "İnsanlar utangaç olduğumu sanıyor. Aslında partileri çok severim."
    ],
@@ -674,7 +674,7 @@ const DESTELER = [
    ],
    [
     "end up + Ving",
-    "sonunda ... yapmak zorunda kalmak",
+    "sonunda kendini ... yaparken bulmak",
     "We ended up sleeping at the airport.",
     "Sonunda havaalanında uyuduk."
    ],

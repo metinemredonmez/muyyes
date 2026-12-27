@@ -39,7 +39,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 
 ## Use of English
 
-- 20 soru, 20 dakika. Takıldığın soruya 1 dakikadan fazla verme.
+- Örnek sınavda 20 soru. Hedefin 20 dakika. Takıldığın soruya 1 dakikadan fazla verme.
 - Önce boşluktan sonrasına bak: cümle mi, isim mi, fiil mi?
 - Yakın anlam sorusunda "oldu mu, olmadı mı?" diye sor.
 
@@ -49,10 +49,10 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **Choose the sentence closest in meaning.** | Anlamca en yakın cümleyi seç. | Kelimelere değil anlama bak. |
 | **although + cümle** | -e rağmen | Although it was late, he kept working.<br>Geç olmasına rağmen çalışmaya devam etti. |
 | **despite / in spite of + isim** | -e rağmen | Despite the rain, we went out.<br>Yağmura rağmen dışarı çıktık. |
-| **however** | ancak (yeni cümle başlatır) | The flat is small. However, it is cheap.<br>Daire küçük. Ancak ucuz. |
+| **however** | ancak (iki cümleyi tek başına bağlamaz: nokta koy) | The flat is small. However, it is cheap.<br>Daire küçük. Ancak ucuz. |
 | **whereas** | oysa, ise | I like tea, whereas my wife prefers coffee.<br>Ben çay severim, eşim ise kahveyi tercih eder. |
 | **because of / due to + isim** | yüzünden | We stayed at home because of the cold.<br>Soğuk yüzünden evde kaldık. |
-| **therefore** | bu yüzden (yeni cümle başlatır) | He was ill. Therefore, he didn't come.<br>Hastaydı. Bu yüzden gelmedi. |
+| **therefore** | bu yüzden (iki cümleyi tek başına bağlamaz: nokta koy) | He was ill. Therefore, he didn't come.<br>Hastaydı. Bu yüzden gelmedi. |
 | **so that + cümle** | -sin diye | Speak slowly so that everyone understands.<br>Herkes anlasın diye yavaş konuş. |
 | **unless** | -mezse, -medikçe | We'll be late unless we run.<br>Koşmazsak geç kalırız. |
 | **in case** | olur da ... diye | Take some money in case you need it.<br>İhtiyacın olur diye biraz para al. |
@@ -80,7 +80,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 
 ## Reading
 
-- 3 metin, 20 soru, 40 dakika. Metin başına 13 dakika.
+- Örnek sınavda 3 metin, 20 soru. Hedefin 40 dakika, metin başına 13.
 - Önce soruları oku, sonra metni. Doğru şık aynı şeyi başka kelimelerle söyler.
 - all, only, always, never geçen şıktan şüphelen.
 
@@ -90,7 +90,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **What is the main purpose of the text?** | Metnin ana amacı nedir? | Yazar ne yapıyor: anlatıyor mu, uyarıyor mu, karşılaştırıyor mu? |
 | **What would be the best title?** | En iyi başlık hangisi olur? | Tek paragrafı anlatan başlık yanlıştır. |
 | **According to paragraph 2, ...** | 2. paragrafa göre ... | Yalnız o paragrafa bak. |
-| **It can be inferred from paragraph 4 that ...** | 4. paragraftan ... çıkarılabilir | Yazmaz ama yazandan kesin çıkar. |
+| **It can be inferred from paragraph 4 that ...** | 4. paragraftan ... çıkarılabilir | Doğrudan yazmaz. Metindeki ipuçlarının en güçlü desteklediği şıkkı bul. |
 | **The writer suggests that ...** | Yazar ... düşündürüyor, ima ediyor | Doğrudan yazmayabilir, tona bak. |
 | **The word "it" refers to ...** | "it" kelimesi ... gösterir | Şıkkı "it" yerine koyup oku. |
 | **is closest in meaning to ...** | anlamca en yakın olan ... | Kelimeyi bilmesen de cümledeki sebep ve sonuçtan çıkar. |
@@ -110,16 +110,16 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **on average** | ortalama olarak | On average, people sleep seven hours.<br>İnsanlar ortalama olarak yedi saat uyur. |
 | **a considerable number of** | hatırı sayılır sayıda | A considerable number of shops closed.<br>Hatırı sayılır sayıda dükkân kapandı. |
 | **be at risk** | risk altında olmak | Many animals are at risk.<br>Birçok hayvan risk altında. |
-| **take something for granted** | bir şeyi sıradan görmek | We take clean water for granted.<br>Temiz suyu sıradan bir şey gibi görüyoruz. |
+| **take something for granted** | bir şeyin değerini bilmemek, hep var sanmak | We take clean water for granted.<br>Temiz suyu hep var sanıp kıymetini bilmiyoruz. |
 | **the consequences of** | -in sonuçları | They didn't think about the consequences of their decision.<br>Kararlarının sonuçlarını düşünmediler. |
 | **in the long term** | uzun vadede | It is cheaper in the long term.<br>Uzun vadede daha ucuz. |
 | **fail to + V1** | -ememek, -memek | The plan failed to solve the problem.<br>Plan sorunu çözemedi. |
 
 ## Listening
 
-- 3 kayıt, 20 soru, her kayıt iki kez. Kayıt başlamadan soruların altını çiz.
+- Örnek sınavda 3 kayıt, 20 soru. Her kayıt iki kez çalınır. Kayıt başlamadan soruların altını çiz.
 - İlk dinlemede emin olduklarını, ikincide kalanları işaretle.
-- but, actually, in fact duyunca dikkat: asıl cevap ondan sonra gelir.
+- but, actually, in fact duyunca dikkat et: çoğu zaman önceki bilgiyi düzeltir.
 
 | İngilizce | Türkçe | Örnek ya da taktik |
 |---|---|---|
@@ -127,7 +127,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **What did the reviewer NOT like about it?** | Eleştirmen nesini BEĞENMEDİ? | "the only weak point", "unfortunately" gibi sözleri bekle. |
 | **What does she want to do next?** | Bundan sonra ne yapmak istiyor? | "I'd like to", "I'm planning to" sözlerini bekle. |
 | **be best known for** | en çok ... ile tanınmak | She is best known for her comedies.<br>En çok komedileriyle tanınıyor. |
-| **Actually, ...** | Aslında ... (asıl cevap geliyor) | People think I'm shy. Actually, I love parties.<br>İnsanlar utangaç olduğumu sanıyor. Aslında partileri çok severim. |
+| **Actually, ...** | Aslında ... (önceki bilgiyi düzeltebilir) | People think I'm shy. Actually, I love parties.<br>İnsanlar utangaç olduğumu sanıyor. Aslında partileri çok severim. |
 | **Not at all.** | Hiç de değil. | Was it difficult? Not at all.<br>Zor muydu? Hiç de değil. |
 | **at first** | ilk başta (sonra değişti) | At first I hated the job.<br>İlk başta işten nefret ettim. |
 | **in the end** | sonunda | In the end, we took the train.<br>Sonunda trene bindik. |
@@ -142,7 +142,7 @@ Her bölümden önce 10 dakika oku. Kartlı hali: `Hizli.html` (bilgisayarda aç
 | **handle** | üstesinden gelmek | She can handle difficult customers.<br>Zor müşterilerle baş edebilir. |
 | **warn somebody about** | birini ... konusunda uyarmak | They warned us about the storm.<br>Bizi fırtına konusunda uyardılar. |
 | **turn out to be** | ... çıkmak | The story turned out to be true.<br>Hikâye doğru çıktı. |
-| **end up + Ving** | sonunda ... yapmak zorunda kalmak | We ended up sleeping at the airport.<br>Sonunda havaalanında uyuduk. |
+| **end up + Ving** | sonunda kendini ... yaparken bulmak | We ended up sleeping at the airport.<br>Sonunda havaalanında uyuduk. |
 | **be based on** | -e dayanmak | The film is based on a true story.<br>Film gerçek bir hikâyeye dayanıyor. |
 | **be set in** | (hikâye) ...'de geçmek | The series is set in London.<br>Dizi Londra'da geçiyor. |
 | **it's worth + Ving** | -meye değer | It's worth watching.<br>İzlemeye değer. |
